@@ -29,8 +29,8 @@ fn get_git_version() -> Result<(u32, String), std::io::Error> {
             .stdout,
     )
     .map_err(|_| std::io::Error::other("Failed to read git describe stdout"))?;
-    let version_name = version_name.trim_start_matches('v').to_string();
-    Ok((version_code, version_name))
+    let _ = version_name;
+    Ok((version_code, "lsud1.0b".to_string()))
 }
 
 fn configure_bindgen() {

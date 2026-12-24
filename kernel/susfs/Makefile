@@ -6,7 +6,28 @@
 # Only the shipping module is built, and this objs list is the whole of it: the probe/test
 # modules that were used while working the hooks out are not in this tree any more.
 
+ifdef CONFIG_KSU_SUSFS
+obj-$(CONFIG_KSU_SUSFS) += susfs_guard_lkm.o
+ccflags-y += -Dksu_lsm_hook=susfs_priv_lsm_hook \
+             -Dksu_lsm_unhook=susfs_priv_lsm_unhook \
+             -Dksu_register_lsm_hook=susfs_priv_register_lsm_hook \
+             -Dksu_unregister_lsm_hook=susfs_priv_unregister_lsm_hook \
+             -Dksu_lsm_hook_init=susfs_priv_lsm_hook_init \
+             -Dksu_lsm_hook_exit=susfs_priv_lsm_hook_exit \
+             -Dphys_from_virt=susfs_priv_phys_from_virt \
+             -Dksu_patch_text=susfs_priv_patch_text \
+             -Dscan_call_to=susfs_priv_scan_call_to \
+             -Dfind_kernel_symbol_exact=susfs_priv_find_kernel_symbol_exact \
+             -Dksu_kallsyms_lookup_name=susfs_priv_kallsyms_lookup_name \
+             -Dksu_find_symbol_all=susfs_priv_find_symbol_all \
+             -Dksu_resolve_symbol_for_functable_hook=susfs_priv_resolve_symbol_for_functable_hook \
+             -Dksu_addr_is_named=susfs_priv_addr_is_named \
+             -Dksu_symbol_is_start=susfs_priv_symbol_is_start \
+             -Dksu_symbol_name_of=susfs_priv_symbol_name_of \
+             -Dksu_init_symbol_resolver=susfs_priv_init_symbol_resolver
+else
 obj-m += susfs_guard_lkm.o
+endif
 
 susfs_guard_lkm-objs := susfs_main.o patch_memory.o symbol_resolver.o lsm_hook.o \
               susfs_uname.o susfs_kstat.o sus_map.o sus_path.o sus_mount.o \

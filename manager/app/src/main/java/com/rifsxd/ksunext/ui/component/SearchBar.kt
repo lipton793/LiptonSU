@@ -1,10 +1,15 @@
 package com.rifsxd.ksunext.ui.component
 
+import androidx.compose.ui.graphics.Color
+import com.rifsxd.ksunext.ui.theme.LocalUiThemeStyle
+import com.rifsxd.ksunext.ui.theme.UiThemeStyle
+
 import android.util.Log
 import androidx.compose.animation.AnimatedVisibility
 import androidx.compose.animation.fadeIn
 import androidx.compose.animation.fadeOut
 import androidx.compose.foundation.layout.*
+import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.foundation.text.KeyboardActions
 import androidx.compose.foundation.text.KeyboardOptions
 import androidx.compose.material.icons.Icons
@@ -52,6 +57,7 @@ fun SearchAppBar(
     }
 
     TopAppBar(
+        colors = TopAppBarDefaults.topAppBarColors(containerColor = if (LocalUiThemeStyle.current == UiThemeStyle.LIQUID_GLASS) Color.Transparent else MaterialTheme.colorScheme.background, scrolledContainerColor = if (LocalUiThemeStyle.current == UiThemeStyle.LIQUID_GLASS) Color.Transparent else MaterialTheme.colorScheme.surfaceContainer),
         title = {
             Box {
                 AnimatedVisibility(
@@ -67,7 +73,15 @@ fun SearchAppBar(
                     enter = fadeIn(),
                     exit = fadeOut()
                 ) {
+                    val isMiuiSearch = LocalUiThemeStyle.current == UiThemeStyle.MIUI
                     OutlinedTextField(
+                        shape = if (isMiuiSearch) RoundedCornerShape(24.dp) else OutlinedTextFieldDefaults.shape,
+                        colors = if (isMiuiSearch) OutlinedTextFieldDefaults.colors(
+                            focusedContainerColor = MaterialTheme.colorScheme.surfaceVariant,
+                            unfocusedContainerColor = MaterialTheme.colorScheme.surfaceVariant,
+                            focusedBorderColor = Color.Transparent,
+                            unfocusedBorderColor = Color.Transparent
+                        ) else OutlinedTextFieldDefaults.colors(),
                         modifier = Modifier
                             .fillMaxWidth()
                             .padding(top = 2.dp, bottom = 2.dp, end = if (onBackClick != null) 0.dp else 14.dp)

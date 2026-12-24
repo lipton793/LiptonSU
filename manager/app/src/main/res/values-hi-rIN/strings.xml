@@ -376,4 +376,327 @@
   <string name="susfs_unload_in_progress">Unloading SUSFS LKM</string>
   <string name="susfs_unload_success">SUSFS LKM unloaded</string>
   <string name="susfs_unload_failed">Failed to unload SUSFS LKM</string>
+
+    <!-- LiptonSU Workbench localization. Automatic translation draft; keep indexed format arguments and technical terms. -->
+    <string name="workbench_completed" formatted="false">"पूरा हुआ"</string>
+    <string name="workbench_not_completed" formatted="false">"पूरा नहीं हुआ"</string>
+    <string name="workbench_no_completion_confirmation" formatted="false">"पूर्ण होने की कोई पुष्टि नहीं"</string>
+    <string name="workbench_failed_to_check_result" formatted="false">"परिणाम जांचने में विफल"</string>
+    <string name="workbench_configuration_accepted" formatted="false">"कॉन्फ़िगरेशन स्वीकार किया गया"</string>
+    <string name="workbench_previous_configuration_restored" formatted="false">"पिछला कॉन्फ़िगरेशन पुनर्स्थापित किया गया"</string>
+    <string name="workbench_mounting" formatted="false">"माउंट करना"</string>
+    <string name="workbench_unmount" formatted="false">"अनमाउंट करें"</string>
+    <string name="workbench_system_properties" formatted="false">"सिस्टम गुण"</string>
+    <string name="workbench_android_settings" formatted="false">"एंड्रॉइड सेटिंग्स"</string>
+    <string name="workbench_network_commands" formatted="false">"नेटवर्क कमांड"</string>
+    <string name="workbench_starting_su" formatted="false">"su प्रारंभ हो रहा है"</string>
+    <string name="workbench_deleting_files" formatted="false">"फ़ाइलें हटाना"</string>
+    <string name="workbench_raw_writes" formatted="false">"रॉ लिखते हैं"</string>
+    <string name="workbench_loading_a_kernel_module" formatted="false">"एक कर्नेल मॉड्यूल लोड हो रहा है"</string>
+    <string name="workbench_selinux_changes" formatted="false">"SELinux परिवर्तन"</string>
+    <string name="workbench_dynamic_execution" formatted="false">"गतिशील निष्पादन"</string>
+    <string name="workbench_files_changed_after_the_preview_the_task_was" formatted="false">"पूर्वावलोकन के बाद फ़ाइलें बदल गईं। कार्य नहीं चलाया गया. परिवर्तनों की दोबारा समीक्षा करें."</string>
+    <string name="workbench_the_files_have_already_changed_since_the_session" formatted="false">"सत्र के बाद से फ़ाइलें पहले ही बदल चुकी हैं। नए डेटा को ओवरराइट करने से बचने के लिए, पुनर्स्थापना रद्द कर दी गई थी।"</string>
+    <string name="workbench_the_liptonsu_service_update_is_incomplete_select_finish" formatted="false">"LiptonSU सेवा अद्यतन अधूरा है। \"अपडेट करना समाप्त करें\" चुनें, फिर पुनः प्रयास करें।"</string>
+    <string name="workbench_there_are_no_changes_to_revert_in_this" formatted="false">"इस सत्र में वापस करने के लिए कोई बदलाव नहीं है।"</string>
+    <string name="workbench_the_file_was_not_found_in_the_selected" formatted="false">"फ़ाइल चयनित कार्यशील फ़ोल्डर में नहीं मिली। किसी मौजूदा फ़ाइल का चयन करें या पहले एक फ़ाइल बनाएं।"</string>
+    <string name="workbench_required_isolation_could_not_be_established_on_this" formatted="false">"इस उपकरण पर आवश्यक अलगाव स्थापित नहीं किया जा सका। कार्य अप्रतिबंधित root के साथ नहीं चलाया गया था. विवरण के लिए रिपोर्ट देखें."</string>
+    <string name="workbench_zip_data_failed_the_integrity_check_no_module" formatted="false">"ZIP डेटा अखंडता जांच में विफल रहा। कोई मॉड्यूल फ़ाइल निष्पादित नहीं की गई. संग्रह की दूसरी प्रति डाउनलोड करें."</string>
+    <string name="workbench_zip_does_not_contain_a_valid_module_description" formatted="false">"ZIP में वैध मॉड्यूल विवरण नहीं है। सुनिश्चित करें कि मॉड्यूल का इंस्टॉलेशन संग्रह चयनित है, न कि स्रोत संग्रह।"</string>
+    <string name="workbench_the_zip_contains_unsupported_paths_links_or_duplicate" formatted="false">"ZIP में असमर्थित पथ, लिंक या डुप्लिकेट नाम शामिल हैं। प्रसंस्करण से इनकार कर दिया गया था; कोई फ़ाइल निष्पादित नहीं की गई."</string>
+    <string name="workbench_the_task_has_timed_out_the_executor_is" formatted="false">"कार्य का समय समाप्त हो गया है। निष्पादक को रोक दिया गया है; पहले से किए गए परिवर्तन इतिहास में दिखाए जाते हैं।"</string>
+    <string name="workbench_a_module_includes_custom_init_commands_this_version" formatted="false">"एक मॉड्यूल में कस्टम इनिट कमांड शामिल होते हैं। यह संस्करण उन कमांड वाले मॉड्यूल सेट को सुरक्षित रूप से स्विच नहीं कर सकता है।"</string>
+    <string name="workbench_first_complete_the_already_prepared_installation_update_or" formatted="false">"सबसे पहले, पहले से तैयार मॉड्यूल की स्थापना, अद्यतन या हटाने को पूरा करें।"</string>
+    <string name="workbench_a_module_set_switch_is_already_scheduled_wait" formatted="false">"एक मॉड्यूल-सेट स्विच पहले से ही निर्धारित है। इसके समाप्त होने तक प्रतीक्षा करें या लंबित स्विच को रद्द करें।"</string>
+    <string name="workbench_the_installed_modules_have_changed_reopen_the_module" formatted="false">"स्थापित मॉड्यूल बदल गए हैं। मॉड्यूल सेट को दोबारा खोलें और इसकी समीक्षा करें।"</string>
+    <string name="workbench_storage_limit_reached_nothing_was_deleted_automatically_save" formatted="false">"भंडारण सीमा पूरी हो गई। कुछ भी स्वचालित रूप से हटाया नहीं गया था; इतिहास को मैन्युअल रूप से संग्रहीत करने से पहले उसे सहेजें।"</string>
+    <string name="workbench_the_file_was_created_outside_of_this_tool" formatted="false">"फ़ाइल इस टूल के बाहर बनाई गई थी और इसमें असमर्थित अनुमतियाँ हैं। इसकी सामग्री नहीं बदली है."</string>
+    <string name="workbench_the_operation_was_not_completed">"ऑपरेशन पूरा नहीं हुआ। %1$s"</string>
+    <string name="workbench_no_time_specified" formatted="false">"कोई समय निर्दिष्ट नहीं है"</string>
+    <string name="workbench_file_does_not_exist" formatted="false">"फ़ाइल मौजूद नहीं है"</string>
+    <string name="workbench_empty_file" formatted="false">"खाली फ़ाइल"</string>
+    <string name="workbench_collapse_content" formatted="false">"सामग्री को संक्षिप्त करें"</string>
+    <string name="workbench_show_in_full_characters">"पूरा दिखाएं (%1$s अक्षर)"</string>
+    <string name="workbench_error_code">"त्रुटि कोड %1$s"</string>
+    <string name="workbench_hide_technical_data" formatted="false">"तकनीकी डेटा छुपाएं"</string>
+    <string name="workbench_technical_data" formatted="false">"तकनीकी डेटा"</string>
+    <string name="workbench_before" formatted="false">"पहले"</string>
+    <string name="workbench_after" formatted="false">"के बाद"</string>
+    <string name="workbench_static_analysis_is_complete_the_module_itself_was" formatted="false">"स्थैतिक विश्लेषण पूरा हो गया है। मॉड्यूल स्वयं निष्पादित नहीं किया गया था."</string>
+    <string name="workbench_files_read_size_after_unpacking_mb">"फ़ाइलें पढ़ी गईं: %1$s। अनपैकिंग के बाद आकार: %2$s एमबी।"</string>
+    <string name="workbench_archive_data_was_read_and_checked_for_zip" formatted="false">"✓ पुरालेख डेटा को ZIP त्रुटियों के लिए पढ़ा और जांचा गया।"</string>
+    <string name="workbench_no_overlapping_files_with_enabled_modules_were_found" formatted="false">"किए गए जांच में सक्षम मॉड्यूल वाली कोई ओवरलैपिंग फ़ाइल नहीं पाई गई।"</string>
+    <string name="workbench_overlapping_files_with_enabled_modules_review_them_before">"सक्षम मॉड्यूल के साथ ओवरलैपिंग फ़ाइलें: %1$s। स्थापना से पहले उनकी समीक्षा करें."</string>
+    <string name="workbench_this_is_not_a_guarantee_of_compatibility_or" formatted="false">"यह अनुकूलता की गारंटी या सुरक्षा का बयान नहीं है।"</string>
+    <string name="workbench_save_report" formatted="false">"रिपोर्ट सहेजें"</string>
+    <string name="workbench_what_commands_were_found" formatted="false">"क्या आदेश मिले"</string>
+    <string name="workbench_these_are_commands_in_the_text_of_the" formatted="false">"ये स्क्रिप्ट के पाठ में कमांड हैं, न कि देखी गई क्रियाएं या कमजोरियों की सूची।"</string>
+    <string name="workbench_no_known_commands_found_unknown_methods_of_execution" formatted="false">"कोई ज्ञात आदेश नहीं मिला। निष्पादन के अज्ञात तरीके अभी भी संभव हैं."</string>
+    <string name="workbench_scripts_containing_variables_or_dynamic_constructs_their_results">"वेरिएबल या गतिशील निर्माण वाली स्क्रिप्ट: %1$s। उनके परिणामों का मूल्यांकन नहीं किया गया."</string>
+    <string name="workbench_contains_selinux_rules" formatted="false">"• इसमें SELinux नियम शामिल हैं।"</string>
+    <string name="workbench_contains_custom_init_commands" formatted="false">"• इसमें कस्टम इनिट कमांड शामिल हैं।"</string>
+    <string name="workbench_native_files" formatted="false">"मूल फ़ाइलें: "</string>
+    <string name="workbench_hide_script_lines" formatted="false">"स्क्रिप्ट पंक्तियाँ छिपाएँ"</string>
+    <string name="workbench_show_where_it_was_found" formatted="false">"दिखाएँ कि यह कहाँ पाया गया था"</string>
+    <string name="workbench_scripts_in_the_archive">"संग्रह में स्क्रिप्ट: %1$s।"</string>
+    <string name="workbench_overlapping_files" formatted="false">"ओवरलैपिंग फ़ाइलें"</string>
+    <string name="workbench_enabled" formatted="false">"सक्षम"</string>
+    <string name="workbench_disabled" formatted="false">"अक्षम"</string>
+    <string name="workbench_additional_file_overlaps_are_listed_in_the_full" formatted="false">"अतिरिक्त फ़ाइल ओवरलैप पूरी रिपोर्ट में सूचीबद्ध हैं।"</string>
+    <string name="workbench_test_run" formatted="false">"टेस्ट रन"</string>
+    <string name="workbench_the_module_includes_a_supported_test_only_that" formatted="false">"मॉड्यूल में एक समर्थित परीक्षण शामिल है। केवल वह परीक्षण एक अलग खाली कार्यशील फ़ोल्डर में चलेगा, बिना नेटवर्क एक्सेस, shell निष्पादन या मॉड्यूल इंस्टॉलेशन के।"</string>
+    <string name="workbench_run_isolated_test" formatted="false">"पृथक परीक्षण चलाएँ"</string>
+    <string name="workbench_only_static_analysis_is_available_for_this_zip" formatted="false">"इस ZIP के लिए केवल स्थैतिक विश्लेषण उपलब्ध है।"</string>
+    <string name="workbench_ordinary_shell_scripts_require_an_android_environment_this" formatted="false">"साधारण shell स्क्रिप्ट के लिए Android वातावरण की आवश्यकता होती है। यह परीक्षण वातावरण उन्हें निष्पादित नहीं करता है."</string>
+    <string name="workbench_the_author_did_not_include_a_supported_lipton" formatted="false">"लेखक ने समर्थित lipton-lab.json परीक्षण मैनिफ़ेस्ट शामिल नहीं किया है।"</string>
+    <string name="workbench_the_attached_test_contains_unsupported_or_incorrect_operations" formatted="false">"संलग्न परीक्षण में असमर्थित या गलत संचालन शामिल हैं।"</string>
+    <string name="workbench_unrestricted_root_was_not_used_as_a_fallback" formatted="false">"अप्रतिबंधित root को अलगाव के लिए फ़ॉलबैक के रूप में उपयोग नहीं किया गया था।"</string>
+    <string name="workbench_games" formatted="false">"खेल"</string>
+    <string name="workbench_report_saved" formatted="false">"रिपोर्ट सहेजी गई।"</string>
+    <string name="workbench_failed_to_save_report" formatted="false">"रिपोर्ट सहेजने में विफल।"</string>
+    <string name="workbench_the_operation_finished_but_the_list_could_not" formatted="false">"ऑपरेशन समाप्त हो गया, लेकिन सूची ताज़ा नहीं की जा सकी। \"ताज़ा करें\" चुनें।"</string>
+    <string name="workbench_unknown_error" formatted="false">"अज्ञात त्रुटि"</string>
+    <string name="workbench_task_completed_the_result_is_saved_in_history" formatted="false">"कार्य पूरा हुआ। परिणाम इतिहास में सहेजा गया है."</string>
+    <string name="workbench_result_not_confirmed" formatted="false">"परिणाम की पुष्टि नहीं हुई"</string>
+    <string name="workbench_cannot_communicate_with_lsud" formatted="false">"lsud के साथ संचार नहीं कर सकता"</string>
+    <string name="workbench_failed_to_read_history" formatted="false">"इतिहास पढ़ने में असफल"</string>
+    <string name="workbench_the_selected_file_could_not_be_opened" formatted="false">"चयनित फ़ाइल खोली नहीं जा सकी"</string>
+    <string name="workbench_zip_size_exceeds_64_mb" formatted="false">"ZIP का आकार 64 एमबी से अधिक है"</string>
+    <string name="workbench_selected_zip" formatted="false">"चयनित ZIP"</string>
+    <string name="workbench_failed_to_check_zip" formatted="false">"ZIP की जाँच करने में विफल"</string>
+    <string name="workbench_back" formatted="false">"वापस"</string>
+    <string name="workbench_updated" formatted="false">"अद्यतन किया गया।"</string>
+    <string name="workbench_refresh" formatted="false">"ताज़ा करें"</string>
+    <string name="workbench_module_sets" formatted="false">"मॉड्यूल सेट"</string>
+    <string name="workbench_tasks" formatted="false">"कार्य"</string>
+    <string name="workbench_check_zip" formatted="false">"ZIP जांचें"</string>
+    <string name="workbench_history" formatted="false">"इतिहास"</string>
+    <string name="workbench_could_not_complete_the_operation" formatted="false">"कार्रवाई पूरी नहीं हो सकी"</string>
+    <string name="workbench_finish_updating_liptonsu" formatted="false">"LiptonSU को अपडेट करना समाप्त करें"</string>
+    <string name="workbench_to_switch_sets_on_boot_the_installed_service" formatted="false">"बूट पर सेट स्विच करने के लिए, स्थापित सेवा को इस एप्लिकेशन बिल्ड से मेल खाना चाहिए। कर्नेल और मॉड्यूल फ़्लैश नहीं होते हैं."</string>
+    <string name="workbench_service_has_been_updated_no_reboot_was_performed" formatted="false">"सेवा अद्यतन कर दी गई है। कोई रिबूट नहीं किया गया."</string>
+    <string name="workbench_finish_updating" formatted="false">"अद्यतन करना समाप्त करें"</string>
+    <string name="workbench_recovery_needs_attention" formatted="false">"पुनर्प्राप्ति पर ध्यान देने की आवश्यकता है"</string>
+    <string name="workbench_previous_activation_has_not_been_fully_restored_the" formatted="false">"पिछला सक्रियण पूरी तरह से बहाल नहीं किया गया है। मॉड्यूल स्क्रिप्ट का लॉन्च अवरुद्ध है ताकि आंशिक रूप से संशोधित सेट का उपयोग न किया जा सके।"</string>
+    <string name="workbench_switchover_scheduled" formatted="false">"स्विचओवर शेड्यूल किया गया"</string>
+    <string name="workbench_the_module_set_is_being_checked_during_boot" formatted="false">"बूट के दौरान मॉड्यूल सेट की जाँच की जा रही है"</string>
+    <string name="workbench_module_set" formatted="false">"मॉड्यूल सेट"</string>
+    <string name="workbench_the_app_does_not_reboot_your_phone_an" formatted="false">"ऐप आपके फ़ोन को रीबूट नहीं करता है। यदि डेमॉन प्रारंभ हो सकता है तो एक अपुष्ट सक्रियण को बाद के बूट पर वापस लाया जाता है।"</string>
+    <string name="workbench_delayed_switching_cancelled" formatted="false">"विलंबित स्विचिंग रद्द कर दी गई।"</string>
+    <string name="workbench_cancel_switching" formatted="false">"स्विचिंग रद्द करें"</string>
+    <string name="workbench_select_set" formatted="false">"सेट का चयन करें"</string>
+    <string name="workbench_work" formatted="false">"कार्य"</string>
+    <string name="workbench_no_modules" formatted="false">"कोई मॉड्यूल नहीं"</string>
+    <string name="workbench_select_modules_for_the_next_boot_module_data" formatted="false">"अगले बूट के लिए मॉड्यूल का चयन करें। मॉड्यूल डेटा हटाया या पुनर्स्थापित नहीं किया जाता है."</string>
+    <string name="workbench_there_are_no_installed_modules_yet" formatted="false">"अभी तक कोई स्थापित मॉड्यूल नहीं है।"</string>
+    <string name="workbench_currently_enabled" formatted="false">"वर्तमान में सक्षम"</string>
+    <string name="workbench_currently_disabled" formatted="false">"वर्तमान में अक्षम है"</string>
+    <string name="workbench_set_name" formatted="false">"नाम सेट करें"</string>
+    <string name="workbench_will_be_enabled_disabled">"सक्षम किया जाएगा: %1$s · अक्षम: %2$s"</string>
+    <string name="workbench_apply_after_next_reboot">"अगले रीबूट के बाद \"%1$s\" लागू करें?\n\n"</string>
+    <string name="workbench_enable">"सक्षम करें: %1$s\n"</string>
+    <string name="workbench_disable">"अक्षम करें: %1$s\n"</string>
+    <string name="workbench_the_states_of_the_modules_will_not_change" formatted="false">"मॉड्यूल की स्थिति नहीं बदलेगी।\n"</string>
+    <string name="workbench_reboot_manually_when_ready_rollback_restores_enable_disable" formatted="false">"\nतैयार होने पर मैन्युअल रूप से रीबूट करें। रोलबैक सक्षम/अक्षम फ़्लैग को पुनर्स्थापित करता है, मॉड्यूल द्वारा किए गए मनमाने लेखन को नहीं।"</string>
+    <string name="workbench_the_set_is_saved_and_scheduled_the_phone" formatted="false">"सेट सहेजा और शेड्यूल किया गया है। फ़ोन रीबूट नहीं हुआ."</string>
+    <string name="workbench_apply_after_reboot" formatted="false">"रीबूट के बाद आवेदन करें"</string>
+    <string name="workbench_module_set_saved_nothing_has_been_switched" formatted="false">"मॉड्यूल सेट सहेजा गया। कुछ भी स्विच नहीं किया गया है."</string>
+    <string name="workbench_save_only" formatted="false">"केवल सहेजें"</string>
+    <string name="workbench_saved_module_sets" formatted="false">"सहेजे गए मॉड्यूल सेट"</string>
+    <string name="workbench_modules">"%1$s · मॉड्यूल: %2$s"</string>
+    <string name="workbench_root_access_only_for_the_selected_task" formatted="false">"रूट एक्सेस केवल चयनित कार्य के लिए"</string>
+    <string name="workbench_works_only_with_files_in_a_managed_working" formatted="false">"केवल प्रबंधित कार्यशील फ़ोल्डर में फ़ाइलों के साथ काम करता है। कोई shell निष्पादन, नेटवर्क एक्सेस, माउंटिंग या चाइल्ड प्रोसेस नहीं। सिस्टम निर्देशिकाएँ और अन्य ऐप्स का डेटा उजागर नहीं होता है।"</string>
+    <string name="workbench_isolation_test_passed_a_separate_worker_created_read" formatted="false">"अलगाव परीक्षण उत्तीर्ण: एक अलग कार्यकर्ता ने इसकी परीक्षण फ़ाइल बनाई, पढ़ी और हटा दी। यह सामान्य shell मॉड्यूल का परीक्षण नहीं करता है."</string>
+    <string name="workbench_check_the_isolation_on_this_phone" formatted="false">"इस फोन पर आइसोलेशन की जांच करें"</string>
+    <string name="workbench_the_test_uses_only_its_temporary_file_in" formatted="false">"परीक्षण एक अलग कार्यशील फ़ोल्डर में केवल इसकी अस्थायी फ़ाइल का उपयोग करता है।"</string>
+    <string name="workbench_personal_folder" formatted="false">"व्यक्तिगत फ़ोल्डर"</string>
+    <string name="workbench_working_folder_a_new_folder_will_be_created">"कार्यशील फ़ोल्डर: %1$s। पुष्टि के बाद एक नया फ़ोल्डर बनाया जाएगा."</string>
+    <string name="workbench_hide_folder_setting" formatted="false">"फ़ोल्डर सेटिंग छुपाएं"</string>
+    <string name="workbench_another_working_folder" formatted="false">"एक अन्य कार्यशील फ़ोल्डर"</string>
+    <string name="workbench_new_folder_name" formatted="false">"नया फ़ोल्डर नाम"</string>
+    <string name="workbench_use_latin_letters_numbers_and_hyphens_other_apps" formatted="false">"लैटिन अक्षरों, संख्याओं और हाइफ़न का उपयोग करें। अन्य ऐप्स के फ़ोल्डर उजागर नहीं होते हैं."</string>
+    <string name="workbench_select_file_from_folder" formatted="false">"फ़ोल्डर से फ़ाइल का चयन करें"</string>
+    <string name="workbench_the_folder_is_empty_or_has_not_yet" formatted="false">"फ़ोल्डर खाली है या अभी तक नहीं बनाया गया है।"</string>
+    <string name="workbench_some_files_are_of_unsupported_file_type_size" formatted="false">"कुछ फ़ाइलें असमर्थित फ़ाइल प्रकार, आकार या अनुमतियों की हैं। एप्लिकेशन उन्हें स्वचालित रूप से नहीं बदलता है."</string>
+    <string name="workbench_bytes">"%1$s · %2$s बाइट्स"</string>
+    <string name="workbench_write" formatted="false">"लिखें"</string>
+    <string name="workbench_read" formatted="false">"पढ़ें"</string>
+    <string name="workbench_delete" formatted="false">"हटाएं"</string>
+    <string name="workbench_file_name" formatted="false">"फ़ाइल का नाम"</string>
+    <string name="workbench_new_content" formatted="false">"नई सामग्री"</string>
+    <string name="workbench_16384_bytes">"%1$s / 16384 बाइट्स"</string>
+    <string name="workbench_time_limit" formatted="false">"समय सीमा"</string>
+    <string name="workbench_s">"%1$s एस"</string>
+    <string name="workbench_review_task" formatted="false">"कार्य की समीक्षा करें"</string>
+    <string name="workbench_check_and_execute" formatted="false">"जांचें और निष्पादित करें"</string>
+    <string name="workbench_nothing_runs_until_you_confirm_expiry_does_not" formatted="false">"जब तक आप पुष्टि नहीं करते, कुछ भी नहीं चलता। समाप्ति उन लेखों को पूर्ववत नहीं करती जो पहले ही पूरे हो चुके हैं।"</string>
+    <string name="workbench_the_session_has_been_saved_in_history" formatted="false">"सत्र इतिहास में सहेजा गया है।"</string>
+    <string name="workbench_written_bytes">"लिखित: %1$s · %2$s बाइट्स"</string>
+    <string name="workbench_delete_2">"हटाएं: %1$s"</string>
+    <string name="workbench_open_history" formatted="false">"इतिहास खोलें"</string>
+    <string name="workbench_check_module_before_installation" formatted="false">"इंस्टॉलेशन से पहले मॉड्यूल की जांच करें"</string>
+    <string name="workbench_choose_a_zip_the_app_checks_its_archive" formatted="false">"एक ZIP चुनें। ऐप अपने संग्रह डेटा की जांच करता है, ज्ञात स्क्रिप्ट कमांड की तलाश करता है, और ओवरलैपिंग फ़ाइलों की तुलना करता है।"</string>
+    <string name="workbench_select_zip" formatted="false">"ZIP चुनें"</string>
+    <string name="workbench_select_another_zip" formatted="false">"कोई अन्य ZIP चुनें"</string>
+    <string name="workbench_to_retest_select_zip_again" formatted="false">"पुनः परीक्षण करने के लिए, फिर से ZIP चुनें।"</string>
+    <string name="workbench_run_only_the_attached_test_in_a_new" formatted="false">"केवल संलग्न परीक्षण को नये पृथक फ़ोल्डर में चलाएँ? मॉड्यूल इंस्टॉल नहीं होगा, इसकी shell स्क्रिप्ट नहीं चलेंगी।"</string>
+    <string name="workbench_technical_data_2" formatted="false">"\n\nतकनीकी डेटा\n"</string>
+    <string name="workbench_history_of_root_operations" formatted="false">"root संचालन का इतिहास"</string>
+    <string name="workbench_managed_tasks_and_available_root_grant_events_appear" formatted="false">"प्रबंधित कार्य और उपलब्ध रूट-अनुदान ईवेंट यहां दिखाई देते हैं। यह सामान्य root ऐप्स की हर गतिविधि को ट्रैक नहीं करता है।"</string>
+    <string name="workbench_load_history" formatted="false">"इतिहास लोड करें"</string>
+    <string name="workbench_sessions">"सत्र: %1$s"</string>
+    <string name="workbench_save_history" formatted="false">"इतिहास सहेजें"</string>
+    <string name="workbench_exports_a_list_of_sessions_not_a_backup" formatted="false">"सत्रों की सूची निर्यात करता है, सभी फ़ाइलों का बैकअप नहीं। किसी विशिष्ट परिवर्तन की सामग्री को उसके कार्ड से सहेजा जा सकता है।"</string>
+    <string name="workbench_no_tasks_yet_the_result_of_the_first" formatted="false">"अभी तक कोई कार्य नहीं। पहले पूर्ण किए गए कार्य का परिणाम यहां स्वचालित रूप से दिखाई देगा।"</string>
+    <string name="workbench_folder_operations">"फ़ोल्डर: %1$s · संचालन: %2$s"</string>
+    <string name="workbench_module_label">"मॉड्यूल लेबल: %1$s"</string>
+    <string name="workbench_task_label">"कार्य लेबल: %1$s"</string>
+    <string name="workbench_these_changes_have_already_been_undone" formatted="false">"ये परिवर्तन पहले ही पूर्ववत किए जा चुके हैं।"</string>
+    <string name="workbench_nothing_to_undo_file_contents_did_not_change" formatted="false">"पूर्ववत करने के लिए कुछ भी नहीं: फ़ाइल सामग्री नहीं बदली।"</string>
+    <string name="workbench_the_files_changed_later_automatic_rollback_is_not" formatted="false">"फ़ाइलें बाद में बदल गईं। स्वचालित रोलबैक उपलब्ध नहीं है."</string>
+    <string name="workbench_no_full_snapshot_of_the_result_automatic_rollback" formatted="false">"परिणाम का कोई पूर्ण स्नैपशॉट नहीं। स्वचालित रोलबैक उपलब्ध नहीं है."</string>
+    <string name="workbench_supported_changes_can_be_reverted" formatted="false">"समर्थित परिवर्तनों को पूर्ववत किया जा सकता है।"</string>
+    <string name="workbench_what_has_changed" formatted="false">"क्या बदल गया है"</string>
+    <string name="workbench_restore_preview" formatted="false">"पूर्वावलोकन पुनर्स्थापित करें"</string>
+    <string name="workbench_revert_changes" formatted="false">"परिवर्तन पूर्ववत करें"</string>
+    <string name="workbench_show_more_now_of">"अधिक दिखाएं · अब %2$s में से %1$s"</string>
+    <string name="workbench_root_grants_kernel_events" formatted="false">"रूट अनुदान · कर्नेल इवेंट"</string>
+    <string name="workbench_pid_code">"%1$s · PID %2$s · कोड %3$s"</string>
+    <string name="workbench_kernel_events_require_the_existing_sulog_feature_the" formatted="false">"कर्नेल इवेंट के लिए मौजूदा sulog सुविधा की आवश्यकता होती है। ऐप आपकी जानकारी के बिना इसे सक्षम नहीं करता है।"</string>
+    <string name="workbench_working_folder">"कार्यशील फ़ोल्डर: %1$s"</string>
+    <string name="workbench_a_new_empty_working_folder_will_be_created" formatted="false">"एक नया खाली कार्यशील फ़ोल्डर बनाया जाएगा।"</string>
+    <string name="workbench_now" formatted="false">"अभी"</string>
+    <string name="workbench_restore" formatted="false">"पुनर्स्थापित करें"</string>
+    <string name="workbench_the_file_will_be_read">"फ़ाइल \"%1$s\" पढ़ी जाएगी।"</string>
+    <string name="workbench_planned" formatted="false">"योजनाबद्ध"</string>
+    <string name="workbench_time_limit_s_no_network_shell_execution_or">"समय सीमा: %1$s s. कोई नेटवर्क नहीं, shell निष्पादन, या चाइल्ड प्रक्रियाएँ।"</string>
+    <string name="workbench_files_are_checked_again_before_writing_changes_made" formatted="false">"लिखने से पहले फाइलों की दोबारा जांच की जाती है। पूर्वावलोकन के बाद किए गए परिवर्तन अधिलेखित नहीं हैं।"</string>
+    <string name="workbench_restore_2" formatted="false">"पुनर्स्थापित करें"</string>
+    <string name="workbench_execute" formatted="false">"निष्पादित करें"</string>
+    <string name="workbench_cancel" formatted="false">"रद्द करें"</string>
+    <string name="workbench_what_happened" formatted="false">"क्या हुआ"</string>
+    <string name="workbench_no_file_content_changes_were_recorded" formatted="false">"कोई फ़ाइल-सामग्री परिवर्तन रिकॉर्ड नहीं किया गया।"</string>
+    <string name="workbench_there_is_no_confirmed_result_for">"%1$s के लिए कोई पुष्ट परिणाम नहीं है।"</string>
+    <string name="workbench_liptonsu_session_information" formatted="false">"LiptonSU · सत्र की जानकारी\n"</string>
+    <string name="workbench_save_change_details" formatted="false">"परिवर्तन विवरण सहेजें"</string>
+    <string name="workbench_close" formatted="false">"बंद करें"</string>
+    <string name="workbench_confirmation" formatted="false">"पुष्टि"</string>
+    <string name="workbench_continue" formatted="false">"जारी रखें"</string>
+    <string name="workbench_liptonsu_checking_module">"LiptonSU · जाँच मॉड्यूल %1$s"</string>
+    <string name="workbench_the_module_was_not_executed_or_installed" formatted="false">"मॉड्यूल निष्पादित या स्थापित नहीं किया गया था।"</string>
+    <string name="workbench_files_size_bytes">"फ़ाइलें: %1$s; आकार: %2$s बाइट्स."</string>
+    <string name="workbench_commands_found_by_heuristics_not_observed_actions" formatted="false">"अनुमानों द्वारा पाए गए आदेश, नहीं देखी गई गतिविधियां:"</string>
+    <string name="workbench_overlapping_files_2">"ओवरलैपिंग फ़ाइलें: %1$s."</string>
+    <string name="workbench_a_supported_isolated_test_is_available" formatted="false">"एक समर्थित पृथक परीक्षण उपलब्ध है।"</string>
+    <string name="workbench_a_full_trial_run_of_this_module_is" formatted="false">"इस मॉड्यूल का पूर्ण परीक्षण समर्थित नहीं है।"</string>
+    <string name="workbench_liptonsu_history_of_managed_root_tasks" formatted="false">"LiptonSU · प्रबंधित root कार्यों का इतिहास"</string>
+    <string name="workbench_this_is_not_a_complete_log_of_all" formatted="false">"यह सभी Android परिवर्तनों का संपूर्ण लॉग नहीं है।"</string>
+    <string name="workbench_folder_session">"फ़ोल्डर: %1$s; सत्र: %2$s"</string>
+    <string name="flight_recorder_general_script" formatted="false">"सामान्य स्क्रिप्ट"</string>
+    <string name="flight_recorder_script_started">"%1$s: स्क्रिप्ट प्रारंभ%2$s"</string>
+    <string name="flight_recorder_background_launch_completion_was_not_tracked">"%1$s: बैकग्राउंड लॉन्च%2$s; पूर्णता को ट्रैक नहीं किया गया"</string>
+    <string name="flight_recorder_script_exited">"%1$s: स्क्रिप्ट बाहर निकल गई · %2$s"</string>
+    <string name="flight_recorder_launch_or_wait_error">"%1$s: लॉन्च या प्रतीक्षा करने में त्रुटि · %2$s"</string>
+    <string name="flight_recorder_timed_out_this_does_not_confirm_that_the">"%1$s: समय समाप्त; यह पुष्टि नहीं करता कि स्क्रिप्ट बंद हो गई है"</string>
+    <string name="flight_recorder_stage_error">"स्टेज त्रुटि %1$s · %2$s"</string>
+    <string name="flight_recorder_stage">"स्टेज %1$s: "</string>
+    <string name="flight_recorder_new_processes">"नई प्रक्रियाएं %1$s, "</string>
+    <string name="flight_recorder_mounts_added">"माउंट %1$s जोड़ा गया, "</string>
+    <string name="flight_recorder_removed">"%1$s हटा दिया गया।"</string>
+    <string name="flight_recorder_this_is_a_general_snapshot_not_proof_of" formatted="false">"\nयह एक सामान्य स्नैपशॉट है, किसी विशिष्ट मॉड्यूल के कार्यों का प्रमाण नहीं।"</string>
+    <string name="flight_recorder_added" formatted="false">"जोड़ा गया"</string>
+    <string name="flight_recorder_removed_2" formatted="false">"हटाया गया"</string>
+    <string name="flight_recorder_limited_task_started_folder">"सीमित कार्य प्रारंभ · फ़ोल्डर %1$s"</string>
+    <string name="flight_recorder_limited_task_ended">"सीमित कार्य %1$s समाप्त हो गया"</string>
+    <string name="flight_recorder_module_set">"मॉड्यूल सेट: %1$s"</string>
+    <string name="flight_recorder_module_set_switch_scheduled" formatted="false">"मॉड्यूल-सेट स्विच शेड्यूल किया गया"</string>
+    <string name="flight_recorder_workbench_event">"Workbench इवेंट · %1$s"</string>
+    <string name="flight_recorder_log_unavailable_perhaps_the_daemon_has_not_yet" formatted="false">"लॉग अनुपलब्ध। शायद डेमॉन को अभी तक अपडेट नहीं किया गया है।"</string>
+    <string name="flight_recorder_failed_to_read_log" formatted="false">"लॉग पढ़ने में विफल"</string>
+    <string name="flight_recorder_what_the_modules_did" formatted="false">"मॉड्यूल ने क्या किया"</string>
+    <string name="flight_recorder_script_launches_errors_and_boot_observations_recording_is" formatted="false">"स्क्रिप्ट लॉन्च, त्रुटियां और बूट अवलोकन। रिकॉर्डिंग ऑप्ट-इन है और प्रत्येक मॉड्यूल कार्रवाई को कैप्चर नहीं करती है।"</string>
+    <string name="flight_recorder_reading" formatted="false">"पढ़ रहा हूं..."</string>
+    <string name="flight_recorder_recording_enabled" formatted="false">"रिकॉर्डिंग सक्षम"</string>
+    <string name="flight_recorder_recording_disabled" formatted="false">"रिकॉर्डिंग अक्षम"</string>
+    <string name="flight_recorder_events">"%1$s · घटनाएँ: %2$s"</string>
+    <string name="flight_recorder_log_unavailable" formatted="false">"लॉग अनुपलब्ध"</string>
+    <string name="flight_recorder_failed_to_change_recording_setting" formatted="false">"रिकॉर्डिंग सेटिंग बदलने में विफल"</string>
+    <string name="flight_recorder_see_what_happened" formatted="false">"देखें क्या हुआ"</string>
+    <string name="flight_recorder_what_happened" formatted="false">"क्या हुआ"</string>
+    <string name="flight_recorder_these_are_available_observations_not_complete_change_tracing" formatted="false">"ये उपलब्ध अवलोकन हैं, पूर्ण परिवर्तन अनुरेखण नहीं। सूची में कई बूटों के ईवेंट शामिल हो सकते हैं।"</string>
+    <string name="flight_recorder_no_events_yet_enable_recording_to_capture_future" formatted="false">"अभी तक कोई इवेंट नहीं। भविष्य के संचालन और बूट चरणों को कैप्चर करने के लिए रिकॉर्डिंग सक्षम करें।"</string>
+    <string name="flight_recorder_the_last_50_events_are_shown_the_rest" formatted="false">"पिछले 50 इवेंट दिखाए गए हैं। बाकी को एक रिपोर्ट में सहेजा जा सकता है।"</string>
+    <string name="flight_recorder_liptonsu_module_monitoring_not_a_complete_log_of" formatted="false">"LiptonSU · मॉड्यूल मॉनिटरिंग\nसभी परिवर्तनों का पूरा लॉग नहीं।\n\n"</string>
+    <string name="workbench_liptonsu_tools" formatted="false">"LiptonSU टूल"</string>
+    <string name="settings_theme_style" formatted="false">थीम शैली</string>
+    <string name="theme_material3_expressive" formatted="false">Material 3 Expressive</string>
+    <string name="theme_material3_summary" formatted="false">डिवाइस के डायनामिक रंग और आधुनिक आकार</string>
+    <string name="theme_liquid_glass" formatted="false">Liquid Glass</string>
+    <string name="theme_glass_summary" formatted="false">डिवाइस एक्सेंट रंग के साथ लाइव ब्लर फ्रॉस्टेड ग्लास</string>
+    <string name="theme_miui" formatted="false">MIUI / HyperOS</string>
+    <string name="theme_miui_summary" formatted="false">फ्लैट समूहित कार्ड और MIUI बॉटम बार</string>
+    <string name="workbench_title">टूल्स</string>
+    <string name="overlay_status_title_builtin" formatted="false">LiptonSU इनबिल्ट OverlayFS</string>
+    <string name="overlay_status_title_metamodule" formatted="false">बाहरी मेटामॉड्यूल सक्रिय</string>
+    <string name="overlay_status_title_disabled" formatted="false">इनबिल्ट OverlayFS अक्षम</string>
+    <string name="overlay_status_title_checking" formatted="false">OverlayFS की जाँच हो रही है…</string>
+    <string name="overlay_status_title_pending" formatted="false">इनबिल्ट OverlayFS (अपडेट पूरा करें)</string>
+    <string name="overlay_status_sub_active">सक्रिय • %1$d मॉड्यूल, %2$d माउंट — meta-overlayfs की आवश्यकता नहीं</string>
+    <string name="overlay_status_sub_ready" formatted="false">तैयार • माउंट करने के लिए कोई मॉड्यूल नहीं</string>
+    <string name="overlay_status_sub_metamodule" formatted="false">इंस्टॉल किए गए मेटामॉड्यूल द्वारा प्रबंधित</string>
+    <string name="overlay_status_sub_disabled" formatted="false">/data/adb/ksu/.disable_builtin_mount द्वारा अक्षम</string>
+    <string name="overlay_status_sub_checking" formatted="false">माउंट स्थिति पढ़ी जा रही है…</string>
+    <string name="overlay_status_sub_pending" formatted="false">LiptonSU टूल्स खोलें और अपडेट पूरा करें</string>
+    <string name="flight_recorder_clear" formatted="false">लॉग साफ़ करें</string>
+    <string name="flight_recorder_cleared" formatted="false">लॉग साफ़ हो गया</string>
+    <string name="flight_recorder_toggled_on" formatted="false">रिकॉर्डर चालू किया गया</string>
+    <string name="flight_recorder_root_event">रूट इवेंट: %1$s · PID %2$d</string>
+    <string name="workbench_delete_set" formatted="false">मॉड्यूल सेट हटाएँ</string>
+    <string name="workbench_set_deleted" formatted="false">मॉड्यूल सेट हटा दिया गया</string>
+    <string name="workbench_contains_symlinks">%1$d सिंबॉलिक लिंक शामिल हैं (आइसोलेटेड टेस्ट अक्षम)।</string>
+    <string name="theme_style_miui">HyperOS / MIUI</string>
+    <string name="theme_style_miui_summary">Pure black/light surfaces, glowing Security shield, 2x2 bento &amp; colourful badges</string>
+    <string name="hyper_tile_active">सक्रिय</string>
+    <string name="hyper_tile_builtin">कर्नेल इनबिल्ट</string>
+    <string name="wb_tab_guard">सुरक्षा</string>
+    <string name="wb_tab_verify">जाँच</string>
+    <string name="wb_tab_rollback">रोलबैक</string>
+    <string name="wb_daemon_sync_needed">Update lsud boot binary to activate changes</string>
+    <string name="wb_bp_status_line">Failed boots: %1$d / %2$d</string>
+    <string name="wb_bp_quarantined">Quarantined modules: %1$s</string>
+    <string name="wb_bp_restore_btn">Restore modules</string>
+    <string name="wb_bp_restored">Quarantined modules re-enabled</string>
+    <string name="wb_bp_mode_smart">Smart isolate</string>
+    <string name="wb_bp_mode_all">Disable all</string>
+    <string name="wb_bp_threshold">Boot threshold</string>
+    <string name="wb_bp_timeout">Watchdog timeout</string>
+    <string name="wb_oneshot_sub">Grant root once, then revoke automatically</string>
+    <string name="wb_oneshot_grant_btn">1 बार दें</string>
+    <string name="wb_idcheck_sub">SHA-256, CRC32, manifest, ELF ABI &amp; script scan</string>
+    <string name="wb_idcheck_expected_hint">Expected SHA-256 (optional)</string>
+    <string name="wb_idcheck_pick_zip">ZIP जाँचें</string>
+    <string name="wb_verdict_verified">Verified</string>
+    <string name="wb_verdict_clean">Clean</string>
+    <string name="wb_verdict_warning">Warning</string>
+    <string name="wb_verdict_failed">Failed</string>
+    <string name="wb_warn_author_changed">Author differs from installed module</string>
+    <string name="wb_warn_downgrade">Lower versionCode than installed module</string>
+    <string name="wb_installed_check_title">Installed modules integrity</string>
+    <string name="wb_check_btn">जाँचें</string>
+    <string name="wb_baseline_btn">Save baseline</string>
+    <string name="wb_rollback_sub">Multi-version snapshots per module</string>
+    <string name="wb_snapshot_btn">Snapshot all</string>
+    <string name="wb_snapshot_saved">Snapshots updated</string>
+    <string name="wb_no_snapshots_yet">No saved versions yet</string>
+    <string name="wb_current_badge">Current</string>
+    <string name="wb_rollback_btn">वापस लाएँ</string>
+    <string name="wb_rollback_staged_reboot">Rollback to %1$s staged for reboot</string>
+    <string name="workbench_no_modules_installed">No modules installed</string>
+    <string name="workbench_set_saved">Module set saved</string>
+    <string name="workbench_save_set">Save set</string>
+    <string name="workbench_done_the_set_will_activate_on_the">Set queued for next reboot</string>
+    <string name="workbench_apply_on_next_boot">Apply</string>
+    <string name="workbench_no_recorded_operations_yet">No recorded events yet</string>
+    <string name="workbench_changes_reverted">Changes reverted</string>
+    <string name="workbench_undo">Undo</string>
 </resources>

@@ -6,7 +6,6 @@
   <string name="issue_report_github">Сообщить на GitHub</string>
   <string name="issue_report_telegram">Связаться в Telegram</string>
   <string name="issue_report_github_link">https://github.com/KernelSU-Next/KernelSU-Next/issues</string>
-  <string name="issue_report_telegram_link">https://t.me/ksunext</string>
   <string name="confirm">Подтвердить</string>
   <string name="home">Главная</string>
   <string name="home_not_installed">Не установлен</string>
@@ -376,4 +375,373 @@
   <string name="susfs_unload_in_progress">Unloading SUSFS LKM</string>
   <string name="susfs_unload_success">SUSFS LKM unloaded</string>
   <string name="susfs_unload_failed">Failed to unload SUSFS LKM</string>
+
+    <!-- LiptonSU Workbench localization. English source / Russian reviewed source. -->
+    <string name="workbench_completed" formatted="false">"Выполнено"</string>
+    <string name="workbench_not_completed" formatted="false">"Не выполнено"</string>
+    <string name="workbench_no_completion_confirmation" formatted="false">"Нет подтверждения завершения"</string>
+    <string name="workbench_failed_to_check_result" formatted="false">"Не удалось проверить результат"</string>
+    <string name="workbench_configuration_accepted" formatted="false">"Конфигурация принята"</string>
+    <string name="workbench_previous_configuration_restored" formatted="false">"Восстановлена предыдущая конфигурация"</string>
+    <string name="workbench_mounting" formatted="false">"Монтирование"</string>
+    <string name="workbench_unmount" formatted="false">"Размонтирование"</string>
+    <string name="workbench_system_properties" formatted="false">"Системные свойства"</string>
+    <string name="workbench_android_settings" formatted="false">"Настройки Android"</string>
+    <string name="workbench_network_commands" formatted="false">"Сетевые команды"</string>
+    <string name="workbench_starting_su" formatted="false">"Запуск su"</string>
+    <string name="workbench_deleting_files" formatted="false">"Удаление файлов"</string>
+    <string name="workbench_raw_writes" formatted="false">"Побайтовая запись"</string>
+    <string name="workbench_loading_a_kernel_module" formatted="false">"Загрузка модуля ядра"</string>
+    <string name="workbench_selinux_changes" formatted="false">"Изменение SELinux"</string>
+    <string name="workbench_dynamic_execution" formatted="false">"Динамическое выполнение"</string>
+    <string name="workbench_files_changed_after_the_preview_the_task_was" formatted="false">"Файлы изменились после предпросмотра. Задача не выполнялась — проверь изменения ещё раз."</string>
+    <string name="workbench_the_files_have_already_changed_since_the_session" formatted="false">"Файлы уже изменились после сеанса. Чтобы не затереть новые данные, восстановление отменено."</string>
+    <string name="workbench_the_liptonsu_service_update_is_incomplete_select_finish" formatted="false">"Установка службы LiptonSU не завершена. Нажми «Завершить обновление», затем повтори операцию."</string>
+    <string name="workbench_there_are_no_changes_to_revert_in_this" formatted="false">"В этом сеансе нет изменений, которые нужно возвращать."</string>
+    <string name="workbench_the_file_was_not_found_in_the_selected" formatted="false">"Файл не найден в выбранной рабочей папке. Выбери существующий файл или сначала создай его."</string>
+    <string name="workbench_required_isolation_could_not_be_established_on_this" formatted="false">"На устройстве не удалось создать требуемую изоляцию. Задача не запущена с обычным неограниченным root. Подробности доступны в отчёте."</string>
+    <string name="workbench_zip_data_failed_the_integrity_check_no_module" formatted="false">"Данные ZIP не прошли проверку целостности. Файлы модуля не запускались; загрузи другую копию архива."</string>
+    <string name="workbench_zip_does_not_contain_a_valid_module_description" formatted="false">"ZIP не содержит корректного описания модуля. Проверь, что выбран именно установочный архив модуля, а не архив исходников."</string>
+    <string name="workbench_the_zip_contains_unsupported_paths_links_or_duplicate" formatted="false">"В ZIP есть неподдерживаемые пути, ссылки или повторяющиеся имена. Приложение отказалось его обрабатывать; файлы не запускались."</string>
+    <string name="workbench_the_task_has_timed_out_the_executor_is" formatted="false">"Время задачи истекло. Исполнитель остановлен; уже сделанные изменения показаны в истории."</string>
+    <string name="workbench_a_module_includes_custom_init_commands_this_version" formatted="false">"В одном из модулей есть собственные init-команды. Эта версия не умеет безопасно переключать такие наборы."</string>
+    <string name="workbench_first_complete_the_already_prepared_installation_update_or" formatted="false">"Сначала заверши уже подготовленную установку, обновление или удаление модулей."</string>
+    <string name="workbench_a_module_set_switch_is_already_scheduled_wait" formatted="false">"Уже запланировано переключение набора. Дождись его завершения или отмени отложенную операцию."</string>
+    <string name="workbench_the_installed_modules_have_changed_reopen_the_module" formatted="false">"Состав установленных модулей изменился. Открой набор заново и проверь его."</string>
+    <string name="workbench_storage_limit_reached_nothing_was_deleted_automatically_save" formatted="false">"Достигнут лимит хранения. Ничего не удалялось автоматически; сохрани историю перед её ручной архивацией."</string>
+    <string name="workbench_the_file_was_created_outside_of_this_tool" formatted="false">"Файл создан вне этого инструмента и имеет неподдерживаемые права доступа. Его содержимое не менялось."</string>
+    <string name="workbench_the_operation_was_not_completed">"Операция не завершена. %1$s"</string>
+    <string name="workbench_no_time_specified" formatted="false">"Время не указано"</string>
+    <string name="workbench_file_does_not_exist" formatted="false">"Файла нет"</string>
+    <string name="workbench_empty_file" formatted="false">"Пустой файл"</string>
+    <string name="workbench_collapse_content" formatted="false">"Свернуть содержимое"</string>
+    <string name="workbench_show_in_full_characters">"Показать полностью (%1$s символов)"</string>
+    <string name="workbench_error_code">"Код ошибки %1$s"</string>
+    <string name="workbench_hide_technical_data" formatted="false">"Скрыть технические данные"</string>
+    <string name="workbench_technical_data" formatted="false">"Технические данные"</string>
+    <string name="workbench_before" formatted="false">"До"</string>
+    <string name="workbench_after" formatted="false">"После"</string>
+    <string name="workbench_static_analysis_is_complete_the_module_itself_was" formatted="false">"Статическая проверка завершена. Сам модуль не запускался."</string>
+    <string name="workbench_files_read_size_after_unpacking_mb">"Прочитано файлов: %1$s. Размер после распаковки: %2$s МБ."</string>
+    <string name="workbench_archive_data_was_read_and_checked_for_zip" formatted="false">"✓ Данные архива прочитаны и проверены на ошибки ZIP."</string>
+    <string name="workbench_no_overlapping_files_with_enabled_modules_were_found" formatted="false">"Пересечения с включёнными модулями не найдены в пределах проверки."</string>
+    <string name="workbench_overlapping_files_with_enabled_modules_review_them_before">"Есть пересечения с включёнными модулями: %1$s. Проверь их перед установкой."</string>
+    <string name="workbench_this_is_not_a_guarantee_of_compatibility_or" formatted="false">"Это не гарантия совместимости и не заключение о безопасности."</string>
+    <string name="workbench_save_report" formatted="false">"Сохранить отчёт"</string>
+    <string name="workbench_what_commands_were_found" formatted="false">"Какие команды найдены"</string>
+    <string name="workbench_these_are_commands_in_the_text_of_the" formatted="false">"Это команды в тексте скриптов, а не наблюдавшиеся действия и не список уязвимостей."</string>
+    <string name="workbench_no_known_commands_found_unknown_methods_of_execution" formatted="false">"Известных команд не найдено. Неизвестные способы выполнения всё равно возможны."</string>
+    <string name="workbench_scripts_containing_variables_or_dynamic_constructs_their_results">"В %1$s скриптах есть переменные или динамические конструкции. Их результат не вычислялся."</string>
+    <string name="workbench_contains_selinux_rules" formatted="false">"• Есть правила SELinux."</string>
+    <string name="workbench_contains_custom_init_commands" formatted="false">"• Есть собственные init-команды."</string>
+    <string name="workbench_native_files" formatted="false">"Нативные файлы: "</string>
+    <string name="workbench_hide_script_lines" formatted="false">"Скрыть строки скриптов"</string>
+    <string name="workbench_show_where_it_was_found" formatted="false">"Показать, где это найдено"</string>
+    <string name="workbench_scripts_in_the_archive">"Скриптов в архиве: %1$s."</string>
+    <string name="workbench_overlapping_files" formatted="false">"Пересечения файлов"</string>
+    <string name="workbench_enabled" formatted="false">"включён"</string>
+    <string name="workbench_disabled" formatted="false">"выключен"</string>
+    <string name="workbench_additional_file_overlaps_are_listed_in_the_full" formatted="false">"Остальные пересечения доступны в полном отчёте."</string>
+    <string name="workbench_test_run" formatted="false">"Пробный запуск"</string>
+    <string name="workbench_the_module_includes_a_supported_test_only_that" formatted="false">"В модуле есть поддерживаемый тест. Он выполнится в отдельной пустой рабочей папке, без сети, shell и установки модуля."</string>
+    <string name="workbench_run_isolated_test" formatted="false">"Проверить в изоляции"</string>
+    <string name="workbench_only_static_analysis_is_available_for_this_zip" formatted="false">"Для этого ZIP доступен только статический разбор."</string>
+    <string name="workbench_ordinary_shell_scripts_require_an_android_environment_this" formatted="false">"Обычные shell-скрипты требуют Android-окружения. В текущем стенде они не выполняются."</string>
+    <string name="workbench_the_author_did_not_include_a_supported_lipton" formatted="false">"Автор не приложил поддерживаемый тест lipton-lab.json."</string>
+    <string name="workbench_the_attached_test_contains_unsupported_or_incorrect_operations" formatted="false">"Приложенный тест содержит неподдерживаемые или некорректные операции."</string>
+    <string name="workbench_unrestricted_root_was_not_used_as_a_fallback" formatted="false">"Полный root вместо изоляции не использовался."</string>
+    <string name="workbench_games" formatted="false">"Игры"</string>
+    <string name="workbench_report_saved" formatted="false">"Отчёт сохранён."</string>
+    <string name="workbench_failed_to_save_report" formatted="false">"Не удалось сохранить отчёт."</string>
+    <string name="workbench_the_operation_finished_but_the_list_could_not" formatted="false">"Операция закончилась, но список не обновился. Нажми «Обновить»."</string>
+    <string name="workbench_unknown_error" formatted="false">"Неизвестная ошибка"</string>
+    <string name="workbench_task_completed_the_result_is_saved_in_history" formatted="false">"Задача выполнена. Результат сохранён в истории."</string>
+    <string name="workbench_result_not_confirmed" formatted="false">"Результат не подтверждён"</string>
+    <string name="workbench_cannot_communicate_with_lsud" formatted="false">"Нет связи с lsud"</string>
+    <string name="workbench_failed_to_read_history" formatted="false">"Не удалось прочитать историю"</string>
+    <string name="workbench_the_selected_file_could_not_be_opened" formatted="false">"Не удалось открыть выбранный файл"</string>
+    <string name="workbench_zip_size_exceeds_64_mb" formatted="false">"Размер ZIP превышает 64 МБ"</string>
+    <string name="workbench_selected_zip" formatted="false">"Выбранный ZIP"</string>
+    <string name="workbench_failed_to_check_zip" formatted="false">"Не удалось проверить ZIP"</string>
+    <string name="workbench_back" formatted="false">"Назад"</string>
+    <string name="workbench_updated" formatted="false">"Обновлено."</string>
+    <string name="workbench_refresh" formatted="false">"Обновить"</string>
+    <string name="workbench_module_sets" formatted="false">"Наборы"</string>
+    <string name="workbench_tasks" formatted="false">"Задачи"</string>
+    <string name="workbench_check_zip" formatted="false">"Проверка ZIP"</string>
+    <string name="workbench_history" formatted="false">"История"</string>
+    <string name="workbench_could_not_complete_the_operation" formatted="false">"Не получилось"</string>
+    <string name="workbench_finish_updating_liptonsu" formatted="false">"Заверши обновление LiptonSU"</string>
+    <string name="workbench_to_switch_sets_on_boot_the_installed_service" formatted="false">"Чтобы переключать наборы при загрузке, установленная служба должна совпадать с этой сборкой приложения. Ядро и модули не прошиваются."</string>
+    <string name="workbench_service_has_been_updated_no_reboot_was_performed" formatted="false">"Служба обновлена. Перезагрузка не выполнялась."</string>
+    <string name="workbench_finish_updating" formatted="false">"Завершить обновление"</string>
+    <string name="workbench_recovery_needs_attention" formatted="false">"Нужно проверить восстановление"</string>
+    <string name="workbench_previous_activation_has_not_been_fully_restored_the" formatted="false">"Предыдущая активация не восстановлена полностью. Запуск скриптов модулей заблокирован, чтобы не использовать частично изменённый набор."</string>
+    <string name="workbench_switchover_scheduled" formatted="false">"Переключение запланировано"</string>
+    <string name="workbench_the_module_set_is_being_checked_during_boot" formatted="false">"Набор проверяется при загрузке"</string>
+    <string name="workbench_module_set" formatted="false">"Набор модулей"</string>
+    <string name="workbench_the_app_does_not_reboot_your_phone_an" formatted="false">"Приложение само не перезагружает телефон. Неудачная активация восстанавливается на следующей загрузке, если daemon сможет запуститься."</string>
+    <string name="workbench_delayed_switching_cancelled" formatted="false">"Отложенное переключение отменено."</string>
+    <string name="workbench_cancel_switching" formatted="false">"Отменить переключение"</string>
+    <string name="workbench_select_set" formatted="false">"Выбери набор"</string>
+    <string name="workbench_work" formatted="false">"Работа"</string>
+    <string name="workbench_no_modules" formatted="false">"Без модулей"</string>
+    <string name="workbench_select_modules_for_the_next_boot_module_data" formatted="false">"Отметь модули для следующей загрузки. Личные данные модулей не удаляются и не восстанавливаются."</string>
+    <string name="workbench_there_are_no_installed_modules_yet" formatted="false">"Установленных модулей пока нет."</string>
+    <string name="workbench_currently_enabled" formatted="false">"Сейчас включён"</string>
+    <string name="workbench_currently_disabled" formatted="false">"Сейчас выключен"</string>
+    <string name="workbench_set_name" formatted="false">"Название набора"</string>
+    <string name="workbench_will_be_enabled_disabled">"Будут включены: %1$s · выключены: %2$s"</string>
+    <string name="workbench_apply_after_next_reboot">"Применить «%1$s» после следующей перезагрузки?\n\n"</string>
+    <string name="workbench_enable">"Включить: %1$s\n"</string>
+    <string name="workbench_disable">"Выключить: %1$s\n"</string>
+    <string name="workbench_the_states_of_the_modules_will_not_change" formatted="false">"Состояния модулей не изменятся.\n"</string>
+    <string name="workbench_reboot_manually_when_ready_rollback_restores_enable_disable" formatted="false">"\nПерезагрузка — только вручную. Откат относится к флагам включения, не к произвольным записям модулей."</string>
+    <string name="workbench_the_set_is_saved_and_scheduled_the_phone" formatted="false">"Набор сохранён и запланирован. Телефон не перезагружался."</string>
+    <string name="workbench_apply_after_reboot" formatted="false">"Применить после перезагрузки"</string>
+    <string name="workbench_module_set_saved_nothing_has_been_switched" formatted="false">"Набор сохранён. Сейчас ничего не переключалось."</string>
+    <string name="workbench_save_only" formatted="false">"Только сохранить"</string>
+    <string name="workbench_saved_module_sets" formatted="false">"Сохранённые наборы"</string>
+    <string name="workbench_modules">"%1$s · модулей: %2$s"</string>
+    <string name="workbench_root_access_only_for_the_selected_task" formatted="false">"Root только для выбранной задачи"</string>
+    <string name="workbench_works_only_with_files_in_a_managed_working" formatted="false">"Работает с файлами отдельной рабочей папки. Без shell, сети, монтирования и дочерних процессов. Системные каталоги и данные других приложений не открываются."</string>
+    <string name="workbench_isolation_test_passed_a_separate_worker_created_read" formatted="false">"Изоляция проверена: тестовый файл создан, прочитан и удалён отдельным исполнителем. Обычные shell-модули этим тестом не проверяются."</string>
+    <string name="workbench_check_the_isolation_on_this_phone" formatted="false">"Проверить изоляцию на этом телефоне"</string>
+    <string name="workbench_the_test_uses_only_its_temporary_file_in" formatted="false">"Тест использует только свой временный файл в отдельной рабочей папке."</string>
+    <string name="workbench_personal_folder" formatted="false">"Личная папка"</string>
+    <string name="workbench_working_folder_a_new_folder_will_be_created">"Рабочая папка: %1$s. Новая папка создастся после подтверждения."</string>
+    <string name="workbench_hide_folder_setting" formatted="false">"Скрыть настройку папки"</string>
+    <string name="workbench_another_working_folder" formatted="false">"Другая рабочая папка"</string>
+    <string name="workbench_new_folder_name" formatted="false">"Имя новой папки"</string>
+    <string name="workbench_use_latin_letters_numbers_and_hyphens_other_apps" formatted="false">"Латинские буквы, цифры и дефис. Папки других приложений не открываются."</string>
+    <string name="workbench_select_file_from_folder" formatted="false">"Выбрать файл из папки"</string>
+    <string name="workbench_the_folder_is_empty_or_has_not_yet" formatted="false">"Папка пустая или ещё не создана."</string>
+    <string name="workbench_some_files_are_of_unsupported_file_type_size" formatted="false">"Некоторые файлы имеют неподдерживаемый тип, размер или права. Приложение не меняет их автоматически."</string>
+    <string name="workbench_bytes">"%1$s · %2$s байт"</string>
+    <string name="workbench_write" formatted="false">"Записать"</string>
+    <string name="workbench_read" formatted="false">"Прочитать"</string>
+    <string name="workbench_delete" formatted="false">"Удалить"</string>
+    <string name="workbench_file_name" formatted="false">"Имя файла"</string>
+    <string name="workbench_new_content" formatted="false">"Новое содержимое"</string>
+    <string name="workbench_16384_bytes">"%1$s / 16384 байт"</string>
+    <string name="workbench_time_limit" formatted="false">"Ограничение времени"</string>
+    <string name="workbench_s">"%1$s с"</string>
+    <string name="workbench_review_task" formatted="false">"Проверь задачу"</string>
+    <string name="workbench_check_and_execute" formatted="false">"Проверить и выполнить"</string>
+    <string name="workbench_nothing_runs_until_you_confirm_expiry_does_not" formatted="false">"Ничего не выполнится до подтверждения. Уже завершённые записи не отменяются истечением времени."</string>
+    <string name="workbench_the_session_has_been_saved_in_history" formatted="false">"Сеанс сохранён в истории."</string>
+    <string name="workbench_written_bytes">"Записано: %1$s · %2$s байт"</string>
+    <string name="workbench_delete_2">"Удаление: %1$s"</string>
+    <string name="workbench_open_history" formatted="false">"Открыть историю"</string>
+    <string name="workbench_check_module_before_installation" formatted="false">"Проверить модуль до установки"</string>
+    <string name="workbench_choose_a_zip_the_app_checks_its_archive" formatted="false">"Выбери ZIP — приложение само проверит архив, найдёт известные команды в скриптах и пересечения файлов."</string>
+    <string name="workbench_select_zip" formatted="false">"Выбрать ZIP"</string>
+    <string name="workbench_select_another_zip" formatted="false">"Выбрать другой ZIP"</string>
+    <string name="workbench_to_retest_select_zip_again" formatted="false">"Для повторного испытания выбери ZIP заново."</string>
+    <string name="workbench_run_only_the_attached_test_in_a_new" formatted="false">"Запустить только приложенный тест в новой изолированной папке? Модуль не установится, его shell-скрипты не запустятся."</string>
+    <string name="workbench_technical_data_2" formatted="false">"\n\nТехнические данные\n"</string>
+    <string name="workbench_history_of_root_operations" formatted="false">"История root-операций"</string>
+    <string name="workbench_managed_tasks_and_available_root_grant_events_appear" formatted="false">"Здесь — задачи этого инструмента и доступные события выдачи root. Не все действия обычных root-приложений отслеживаются."</string>
+    <string name="workbench_load_history" formatted="false">"Загрузить историю"</string>
+    <string name="workbench_sessions">"Сеансов: %1$s"</string>
+    <string name="workbench_save_history" formatted="false">"Сохранить историю"</string>
+    <string name="workbench_exports_a_list_of_sessions_not_a_backup" formatted="false">"Экспортирует список сеансов, не резервную копию всех файлов. Содержимое конкретного изменения можно сохранить из его карточки."</string>
+    <string name="workbench_no_tasks_yet_the_result_of_the_first" formatted="false">"Пока нет задач. Результат первой выполненной задачи появится здесь автоматически."</string>
+    <string name="workbench_folder_operations">"Папка: %1$s · операций: %2$s"</string>
+    <string name="workbench_module_label">"Метка модуля: %1$s"</string>
+    <string name="workbench_task_label">"Метка задачи: %1$s"</string>
+    <string name="workbench_these_changes_have_already_been_undone" formatted="false">"Изменения уже возвращены."</string>
+    <string name="workbench_nothing_to_undo_file_contents_did_not_change" formatted="false">"Возвращать нечего: содержимое не менялось."</string>
+    <string name="workbench_the_files_changed_later_automatic_rollback_is_not" formatted="false">"Файлы изменились позже. Автоматический откат недоступен."</string>
+    <string name="workbench_no_full_snapshot_of_the_result_automatic_rollback" formatted="false">"Нет полного снимка результата. Автоматический откат недоступен."</string>
+    <string name="workbench_supported_changes_can_be_reverted" formatted="false">"Поддерживаемые изменения можно вернуть."</string>
+    <string name="workbench_what_has_changed" formatted="false">"Что изменилось"</string>
+    <string name="workbench_restore_preview" formatted="false">"Предпросмотр восстановления"</string>
+    <string name="workbench_revert_changes" formatted="false">"Вернуть изменения"</string>
+    <string name="workbench_show_more_now_of">"Показать ещё · сейчас %1$s из %2$s"</string>
+    <string name="workbench_root_grants_kernel_events" formatted="false">"Выдача root · события ядра"</string>
+    <string name="workbench_pid_code">"%1$s · PID %2$s · код %3$s"</string>
+    <string name="workbench_kernel_events_require_the_existing_sulog_feature_the" formatted="false">"События ядра появятся, если включён существующий sulog. Приложение не включает его молча."</string>
+    <string name="workbench_working_folder">"Рабочая папка: %1$s"</string>
+    <string name="workbench_a_new_empty_working_folder_will_be_created" formatted="false">"Будет создана новая пустая рабочая папка."</string>
+    <string name="workbench_now" formatted="false">"Сейчас"</string>
+    <string name="workbench_restore" formatted="false">"Вернуть"</string>
+    <string name="workbench_the_file_will_be_read">"Будет прочитан файл «%1$s»."</string>
+    <string name="workbench_planned" formatted="false">"Будет"</string>
+    <string name="workbench_time_limit_s_no_network_shell_execution_or">"Время: %1$s с. Без сети, shell и дочерних процессов."</string>
+    <string name="workbench_files_are_checked_again_before_writing_changes_made" formatted="false">"Перед записью файлы будут проверены ещё раз; изменения после предпросмотра не перезаписываются."</string>
+    <string name="workbench_restore_2" formatted="false">"Восстановить"</string>
+    <string name="workbench_execute" formatted="false">"Выполнить"</string>
+    <string name="workbench_cancel" formatted="false">"Отмена"</string>
+    <string name="workbench_what_happened" formatted="false">"Что произошло"</string>
+    <string name="workbench_no_file_content_changes_were_recorded" formatted="false">"Изменения содержимого не зарегистрированы."</string>
+    <string name="workbench_there_is_no_confirmed_result_for">"Для %1$s нет подтверждённого результата."</string>
+    <string name="workbench_liptonsu_session_information" formatted="false">"LiptonSU · сведения о сеансе\n"</string>
+    <string name="workbench_save_change_details" formatted="false">"Сохранить сведения об изменениях"</string>
+    <string name="workbench_close" formatted="false">"Закрыть"</string>
+    <string name="workbench_confirmation" formatted="false">"Подтверждение"</string>
+    <string name="workbench_continue" formatted="false">"Продолжить"</string>
+    <string name="workbench_liptonsu_checking_module">"LiptonSU · проверка модуля %1$s"</string>
+    <string name="workbench_the_module_was_not_executed_or_installed" formatted="false">"Модуль не запускался и не устанавливался."</string>
+    <string name="workbench_files_size_bytes">"Файлов: %1$s; размер: %2$s байт."</string>
+    <string name="workbench_commands_found_by_heuristics_not_observed_actions" formatted="false">"Найденные команды — эвристика, не доказанные действия:"</string>
+    <string name="workbench_overlapping_files_2">"Пересечений файлов: %1$s."</string>
+    <string name="workbench_a_supported_isolated_test_is_available" formatted="false">"Поддерживаемый изолированный тест доступен."</string>
+    <string name="workbench_a_full_trial_run_of_this_module_is" formatted="false">"Полноценный пробный запуск этого модуля не поддерживается."</string>
+    <string name="workbench_liptonsu_history_of_managed_root_tasks" formatted="false">"LiptonSU · история управляемых root-задач"</string>
+    <string name="workbench_this_is_not_a_complete_log_of_all" formatted="false">"Это не полный журнал всех изменений Android."</string>
+    <string name="workbench_folder_session">"Папка: %1$s; сеанс: %2$s"</string>
+    <string name="flight_recorder_general_script" formatted="false">"Общий скрипт"</string>
+    <string name="flight_recorder_script_started">"%1$s: скрипт запущен%2$s"</string>
+    <string name="flight_recorder_background_launch_completion_was_not_tracked">"%1$s: фоновый запуск%2$s; завершение не отслеживалось"</string>
+    <string name="flight_recorder_script_exited">"%1$s: скрипт завершился · %2$s"</string>
+    <string name="flight_recorder_launch_or_wait_error">"%1$s: ошибка запуска или ожидания · %2$s"</string>
+    <string name="flight_recorder_timed_out_this_does_not_confirm_that_the">"%1$s: время ожидания вышло; это не подтверждает остановку скрипта"</string>
+    <string name="flight_recorder_stage_error">"Ошибка этапа %1$s · %2$s"</string>
+    <string name="flight_recorder_stage">"Этап %1$s: "</string>
+    <string name="flight_recorder_new_processes">"новых процессов %1$s, "</string>
+    <string name="flight_recorder_mounts_added">"монтирований добавлено %1$s, "</string>
+    <string name="flight_recorder_removed">"убрано %1$s."</string>
+    <string name="flight_recorder_this_is_a_general_snapshot_not_proof_of" formatted="false">"\nЭто общий снимок, не доказательство действий конкретного модуля."</string>
+    <string name="flight_recorder_added" formatted="false">"Добавлено"</string>
+    <string name="flight_recorder_removed_2" formatted="false">"Убрано"</string>
+    <string name="flight_recorder_limited_task_started_folder">"Начата ограниченная задача · папка %1$s"</string>
+    <string name="flight_recorder_limited_task_ended">"Ограниченная задача закончилась · %1$s"</string>
+    <string name="flight_recorder_module_set">"Набор модулей: %1$s"</string>
+    <string name="flight_recorder_module_set_switch_scheduled" formatted="false">"Запланировано переключение набора"</string>
+    <string name="flight_recorder_workbench_event">"Событие Workbench · %1$s"</string>
+    <string name="flight_recorder_log_unavailable_perhaps_the_daemon_has_not_yet" formatted="false">"Журнал недоступен. Возможно, daemon ещё не обновился."</string>
+    <string name="flight_recorder_failed_to_read_log" formatted="false">"Не удалось прочитать журнал"</string>
+    <string name="flight_recorder_what_the_modules_did" formatted="false">"Что делали модули"</string>
+    <string name="flight_recorder_script_launches_errors_and_boot_observations_recording_is" formatted="false">"Запуски скриптов, ошибки и наблюдения при загрузке. Запись включается вручную и не охватывает все действия модулей."</string>
+    <string name="flight_recorder_reading" formatted="false">"Читаю…"</string>
+    <string name="flight_recorder_recording_enabled" formatted="false">"Запись включена"</string>
+    <string name="flight_recorder_recording_disabled" formatted="false">"Запись выключена"</string>
+    <string name="flight_recorder_events">"%1$s · событий: %2$s"</string>
+    <string name="flight_recorder_log_unavailable" formatted="false">"Журнал недоступен"</string>
+    <string name="flight_recorder_failed_to_change_recording_setting" formatted="false">"Не удалось изменить настройку записи"</string>
+    <string name="flight_recorder_see_what_happened" formatted="false">"Посмотреть, что происходило"</string>
+    <string name="flight_recorder_what_happened" formatted="false">"Что происходило"</string>
+    <string name="flight_recorder_these_are_available_observations_not_complete_change_tracing" formatted="false">"Это доступные наблюдения, а не полный перехват изменений. В списке могут быть события нескольких загрузок."</string>
+    <string name="flight_recorder_no_events_yet_enable_recording_to_capture_future" formatted="false">"Пока пусто. Включи запись: будут сохраняться следующие операции и этапы загрузки."</string>
+    <string name="flight_recorder_the_last_50_events_are_shown_the_rest" formatted="false">"Показаны последние 50 событий. Остальные можно сохранить в отчёт."</string>
+    <string name="flight_recorder_liptonsu_module_monitoring_not_a_complete_log_of" formatted="false">"LiptonSU · наблюдения за модулями\nНе полный журнал всех изменений.\n\n"</string>
+    <string name="workbench_liptonsu_tools" formatted="false">"Инструменты LiptonSU"</string>
+    <string name="settings_theme_style" formatted="false">Стиль интерфейса</string>
+    <string name="theme_material3_expressive" formatted="false">Material 3 Expressive</string>
+    <string name="theme_material3_summary" formatted="false">Динамические цвета устройства и выразительные формы</string>
+    <string name="theme_liquid_glass" formatted="false">Liquid Glass</string>
+    <string name="theme_glass_summary" formatted="false">Живое матовое стекло с размытием и акцентом устройства</string>
+    <string name="theme_miui" formatted="false">MIUI / HyperOS</string>
+    <string name="theme_miui_summary" formatted="false">Плоские сгруппированные карточки и нижняя панель MIUI</string>
+    <string name="workbench_title">Инструменты</string>
+    <string name="overlay_status_title_builtin" formatted="false">Встроенный OverlayFS LiptonSU</string>
+    <string name="overlay_status_title_metamodule" formatted="false">Активен внешний метамодуль</string>
+    <string name="overlay_status_title_disabled" formatted="false">Встроенный OverlayFS отключён</string>
+    <string name="overlay_status_title_checking" formatted="false">Проверка OverlayFS…</string>
+    <string name="overlay_status_title_pending" formatted="false">Встроенный OverlayFS (нужно обновление)</string>
+    <string name="overlay_status_sub_active">Активно • модулей: %1$d, точек: %2$d — meta-overlayfs не нужен</string>
+    <string name="overlay_status_sub_ready" formatted="false">Готово • Нет модулей для монтирования</string>
+    <string name="overlay_status_sub_metamodule" formatted="false">Используется установленный метамодуль</string>
+    <string name="overlay_status_sub_disabled" formatted="false">Отключено файлом /data/adb/ksu/.disable_builtin_mount</string>
+    <string name="overlay_status_sub_checking" formatted="false">Чтение статуса монтирования…</string>
+    <string name="overlay_status_sub_pending" formatted="false">Откройте «Инструменты LiptonSU» и нажмите «Завершить обновление»</string>
+    <string name="flight_recorder_clear" formatted="false">Очистить журнал</string>
+    <string name="flight_recorder_cleared" formatted="false">Журнал очищен</string>
+    <string name="flight_recorder_toggled_on" formatted="false">Запись Flight Recorder включена</string>
+    <string name="flight_recorder_root_event">Root-событие: %1$s · PID %2$d</string>
+    <string name="workbench_delete_set" formatted="false">Удалить набор модулей</string>
+    <string name="workbench_set_deleted" formatted="false">Набор модулей удалён</string>
+    <string name="workbench_contains_symlinks">Содержит симлинков: %1$d (изолированный тест отключён).</string>
+    <string name="theme_style_miui">HyperOS / MIUI</string>
+    <string name="theme_style_miui_summary">Чистый фон HyperOS, щит Безопасности, плитки 2×2 и цветные иконки</string>
+    <string name="hyper_tile_active">Активно</string>
+    <string name="hyper_tile_builtin">Встроено в ядро</string>
+    <string name="wb_tab_guard">Защита</string>
+    <string name="wb_tab_verify">Проверка</string>
+    <string name="wb_tab_rollback">Откат</string>
+    <string name="wb_daemon_sync_needed">Обновите демон lsud для работы при загрузке</string>
+    <string name="wb_bp_status_line">Сбоев загрузки: %1$d из %2$d</string>
+    <string name="wb_bp_quarantined">Отключены защитой: %1$s</string>
+    <string name="wb_bp_restore_btn">Восстановить</string>
+    <string name="wb_bp_restored">Отключённые модули снова включены</string>
+    <string name="wb_bp_mode_smart">Умная изоляция</string>
+    <string name="wb_bp_mode_all">Отключать все</string>
+    <string name="wb_bp_threshold">Порог сбоев</string>
+    <string name="wb_bp_timeout">Таймаут загрузки</string>
+    <string name="wb_oneshot_sub">Однократная выдача root с автоотзывом</string>
+    <string name="wb_oneshot_grant_btn">Выдать 1 раз</string>
+    <string name="wb_idcheck_sub">SHA-256, CRC32, подпись, ELF arm64 и скрипты</string>
+    <string name="wb_idcheck_expected_hint">Ожидаемый SHA-256 (необязательно)</string>
+    <string name="wb_idcheck_pick_zip">Проверить ZIP-модуль</string>
+    <string name="wb_verdict_verified">Подтверждён</string>
+    <string name="wb_verdict_clean">Чист</string>
+    <string name="wb_verdict_warning">Внимание</string>
+    <string name="wb_verdict_failed">Ошибка</string>
+    <string name="wb_warn_author_changed">Автор отличается от установленного модуля</string>
+    <string name="wb_warn_downgrade">Версия ниже уже установленной</string>
+    <string name="wb_installed_check_title">Целостность установленных</string>
+    <string name="wb_check_btn">Проверить</string>
+    <string name="wb_baseline_btn">Снять эталон</string>
+    <string name="wb_rollback_sub">История версий для быстрого отката</string>
+    <string name="wb_snapshot_btn">Снимок всех</string>
+    <string name="wb_snapshot_saved">Точки отката сохранены</string>
+    <string name="wb_no_snapshots_yet">Сохранённых версий пока нет</string>
+    <string name="wb_current_badge">Текущая</string>
+    <string name="wb_rollback_btn">Откатить</string>
+    <string name="wb_rollback_staged_reboot">Откат на %1$s подготовлен (перезагрузите)</string>
+    <string name="workbench_no_modules_installed">Модули не установлены</string>
+    <string name="workbench_set_saved">Набор модулей сохранён</string>
+    <string name="workbench_save_set">Сохранить</string>
+    <string name="workbench_done_the_set_will_activate_on_the">Набор применится при следующей перезагрузке</string>
+    <string name="workbench_apply_on_next_boot">Применить</string>
+    <string name="workbench_no_recorded_operations_yet">Записей пока нет</string>
+    <string name="workbench_changes_reverted">Изменения отменены</string>
+    <string name="workbench_undo">Отменить</string>
+    <string name="cust_dark_mode_title" formatted="false">Цветовой режим</string>
+    <string name="cust_mode_dark" formatted="false">Тёмный</string>
+    <string name="cust_mode_light" formatted="false">Светлый</string>
+    <string name="cust_accent_title" formatted="false">Акцентная палитра</string>
+    <string name="cust_custom_title_label" formatted="false">Свой заголовок на главном экране</string>
+    <string name="cust_motion_section" formatted="false">Анимации и физика</string>
+    <string name="cust_replay_btn" formatted="false">Тест</string>
+    <string name="cust_page_transition_title" formatted="false">Анимация переходов между экранами</string>
+    <string name="cust_trans_spring_slide" formatted="false">Пружинный слайд</string>
+    <string name="cust_trans_zoom_depth" formatted="false">Глубина (Zoom)</string>
+    <string name="cust_trans_liquid_float" formatted="false">Плавное всплытие</string>
+    <string name="cust_trans_cube_3d" formatted="false">3D-перспектива</string>
+    <string name="cust_trans_vertical" formatted="false">Вертикальный каскад</string>
+    <string name="cust_trans_instant" formatted="false">Мгновенно</string>
+    <string name="cust_card_entrance_title" formatted="false">Анимация появления карточек</string>
+    <string name="cust_card_spring_cascade" formatted="false">Пружинный каскад</string>
+    <string name="cust_card_scale_pop" formatted="false">Упругий Pop</string>
+    <string name="cust_card_lateral_glide" formatted="false">Боковое скольжение</string>
+    <string name="cust_card_tilt_3d" formatted="false">3D-наклон</string>
+    <string name="cust_anim_off" formatted="false">Выкл.</string>
+    <string name="cust_splash_title" formatted="false">Анимация запуска</string>
+    <string name="cust_splash_pulse" formatted="false">Пульс-свечение</string>
+    <string name="cust_splash_ripple" formatted="false">Жидкая волна</string>
+    <string name="cust_splash_spin" formatted="false">Классическое вращение</string>
+    <string name="cust_anim_speed_title" formatted="false">Скорость анимаций</string>
+    <string name="cust_press_bounce_title" formatted="false">Упругий отклик при нажатии</string>
+    <string name="cust_press_bounce_summary" formatted="false">Пружинное сжатие карточек, плиток и вкладок при касании</string>
+    <string name="cust_hero_pulse_title" formatted="false">Живое свечение и счётчики</string>
+    <string name="cust_hero_pulse_summary" formatted="false">Дышащий ореол щита, живая аврора Liquid Glass и прокрутка чисел</string>
+    <string name="cust_haptics_title" formatted="false">Тактильная виброотдача</string>
+    <string name="cust_haptics_summary" formatted="false">Мягкий отклик при свайпах, переключении вкладок и нажатиях</string>
+    <string name="cust_geometry_section" formatted="false">Геометрия, стекло и панель</string>
+    <string name="cust_corner_radius_title" formatted="false">Скругление углов карточек</string>
+    <string name="cust_default_short" formatted="false">По умолч.</string>
+    <string name="cust_reset_short" formatted="false">Сброс</string>
+    <string name="cust_glass_blur_title" formatted="false">Сила размытия Liquid Glass</string>
+    <string name="cust_dock_style_title" formatted="false">Стиль нижней панели навигации</string>
+    <string name="cust_dock_compact_pill" formatted="false">Компактная капсула</string>
+    <string name="cust_dock_floating" formatted="false">Парящий док</string>
+    <string name="cust_dock_bar" formatted="false">Сплошная панель</string>
+    <string name="cust_reset_all_title" formatted="false">Сбросить оформление и анимации</string>
+    <string name="cust_reset_all_summary" formatted="false">Вернуть стандартную палитру, геометрию углов, док и настройки движения</string>
+    <string name="cust_preview_hint" formatted="false">Нажми на карточку для проверки пружины и анимаций</string>
+    <string name="settings_authors" formatted="false">Авторы</string>
+    <string name="settings_authors_summary" formatted="false">Оригинальные разработчики KernelSU и KernelSU-Next</string>
+    <string name="issue_report_telegram_link" formatted="false">https://lztlarp.t.me</string>
 </resources>

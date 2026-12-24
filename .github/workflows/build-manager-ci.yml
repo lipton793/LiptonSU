@@ -142,9 +142,9 @@ jobs:
           mkdir -p app/src/main/jniLibs/arm64-v8a
           mkdir -p app/src/main/jniLibs/x86_64
           mkdir -p app/src/main/jniLibs/riscv64
-          cp -f ../aarch64-linux-android/release/ksud ../manager/app/src/main/jniLibs/arm64-v8a/libksud.so
-          cp -f ../x86_64-linux-android/release/ksud ../manager/app/src/main/jniLibs/x86_64/libksud.so
-          cp -f ../riscv64-linux-android/release/ksud ../manager/app/src/main/jniLibs/riscv64/libksud.so
+          cp -f ../aarch64-linux-android/release/lsud ../manager/app/src/main/jniLibs/arm64-v8a/liblsud.so
+          cp -f ../x86_64-linux-android/release/lsud ../manager/app/src/main/jniLibs/x86_64/liblsud.so
+          cp -f ../riscv64-linux-android/release/lsud ../manager/app/src/main/jniLibs/riscv64/liblsud.so
 
       - name: Build with Gradle
         run: ./gradlew clean assembleRelease

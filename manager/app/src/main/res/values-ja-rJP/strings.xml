@@ -376,4 +376,327 @@
   <string name="susfs_unload_in_progress">Unloading SUSFS LKM</string>
   <string name="susfs_unload_success">SUSFS LKM unloaded</string>
   <string name="susfs_unload_failed">Failed to unload SUSFS LKM</string>
+
+    <!-- LiptonSU Workbench localization. Automatic translation draft; keep indexed format arguments and technical terms. -->
+    <string name="workbench_completed" formatted="false">"完了しました"</string>
+    <string name="workbench_not_completed" formatted="false">"未完了"</string>
+    <string name="workbench_no_completion_confirmation" formatted="false">"完了確認なし"</string>
+    <string name="workbench_failed_to_check_result" formatted="false">"結果の確認に失敗しました"</string>
+    <string name="workbench_configuration_accepted" formatted="false">"構成が受け入れられました"</string>
+    <string name="workbench_previous_configuration_restored" formatted="false">"以前の構成が復元されました"</string>
+    <string name="workbench_mounting" formatted="false">"取り付け"</string>
+    <string name="workbench_unmount" formatted="false">"アンマウント"</string>
+    <string name="workbench_system_properties" formatted="false">"システムプロパティ"</string>
+    <string name="workbench_android_settings" formatted="false">"Android 設定"</string>
+    <string name="workbench_network_commands" formatted="false">"ネットワークコマンド"</string>
+    <string name="workbench_starting_su" formatted="false">"su を開始しています"</string>
+    <string name="workbench_deleting_files" formatted="false">"ファイルを削除しています"</string>
+    <string name="workbench_raw_writes" formatted="false">"生の書き込み"</string>
+    <string name="workbench_loading_a_kernel_module" formatted="false">"カーネルモジュールのロード"</string>
+    <string name="workbench_selinux_changes" formatted="false">"SELinux の変更"</string>
+    <string name="workbench_dynamic_execution" formatted="false">"動的実行"</string>
+    <string name="workbench_files_changed_after_the_preview_the_task_was" formatted="false">"プレビュー後にファイルが変更されました。タスクは実行されませんでした。変更内容をもう一度確認します。"</string>
+    <string name="workbench_the_files_have_already_changed_since_the_session" formatted="false">"ファイルはセッション以降、すでに変更されています。新しいデータの上書きを避けるため、復元はキャンセルされました。"</string>
+    <string name="workbench_the_liptonsu_service_update_is_incomplete_select_finish" formatted="false">"LiptonSU サービスの更新は不完全です。 「アップデートを完了する」を選択して、もう一度お試しください。"</string>
+    <string name="workbench_there_are_no_changes_to_revert_in_this" formatted="false">"このセッションでは元に戻せる変更はありません。"</string>
+    <string name="workbench_the_file_was_not_found_in_the_selected" formatted="false">"選択した作業フォルダーにファイルが見つかりませんでした。既存のファイルを選択するか、最初にファイルを作成します。"</string>
+    <string name="workbench_required_isolation_could_not_be_established_on_this" formatted="false">"このデバイスでは必要な分離を確立できませんでした。タスクは無制限の root では実行されませんでした。詳細についてはレポートを参照してください。"</string>
+    <string name="workbench_zip_data_failed_the_integrity_check_no_module" formatted="false">"ZIP データは整合性チェックに失敗しました。モジュール ファイルは実行されませんでした。アーカイブの別のコピーをダウンロードします。"</string>
+    <string name="workbench_zip_does_not_contain_a_valid_module_description" formatted="false">"ZIP には有効なモジュールの説明が含まれていません。ソース アーカイブではなく、モジュールのインストール アーカイブが選択されていることを確認してください。"</string>
+    <string name="workbench_the_zip_contains_unsupported_paths_links_or_duplicate" formatted="false">"ZIP には、サポートされていないパス、リンク、または重複した名前が含まれています。処理が拒否されました。ファイルは実行されませんでした。"</string>
+    <string name="workbench_the_task_has_timed_out_the_executor_is" formatted="false">"タスクがタイムアウトしました。エグゼキュータは停止しています。すでに行われた変更は履歴に表示されます。"</string>
+    <string name="workbench_a_module_includes_custom_init_commands_this_version" formatted="false">"モジュールにはカスタム init コマンドが含まれています。このバージョンでは、これらのコマンドを含むモジュール セットを安全に切り替えることができません。"</string>
+    <string name="workbench_first_complete_the_already_prepared_installation_update_or" formatted="false">"まず、すでに準備されているモジュールのインストール、更新、または削除を完了します。"</string>
+    <string name="workbench_a_module_set_switch_is_already_scheduled_wait" formatted="false">"モジュールセットの切り替えはすでにスケジュールされています。完了するまで待つか、保留中の切り替えをキャンセルしてください。"</string>
+    <string name="workbench_the_installed_modules_have_changed_reopen_the_module" formatted="false">"インストールされているモジュールが変更されました。モジュール セットを再度開いて確認します。"</string>
+    <string name="workbench_storage_limit_reached_nothing_was_deleted_automatically_save" formatted="false">"ストレージ制限に達しました。何も自動的に削除されることはありません。手動でアーカイブする前に履歴を保存してください。"</string>
+    <string name="workbench_the_file_was_created_outside_of_this_tool" formatted="false">"ファイルはこのツールの外部で作成されており、サポートされていない権限が与えられています。その内容は変わっていません。"</string>
+    <string name="workbench_the_operation_was_not_completed">"操作は完了しませんでした。 %1$s"</string>
+    <string name="workbench_no_time_specified" formatted="false">"時間指定なし"</string>
+    <string name="workbench_file_does_not_exist" formatted="false">"ファイルが存在しません"</string>
+    <string name="workbench_empty_file" formatted="false">"空のファイル"</string>
+    <string name="workbench_collapse_content" formatted="false">"コンテンツを折りたたむ"</string>
+    <string name="workbench_show_in_full_characters">"全文表示 (%1$s 文字)"</string>
+    <string name="workbench_error_code">"エラー コード %1$s"</string>
+    <string name="workbench_hide_technical_data" formatted="false">"技術データを隠す"</string>
+    <string name="workbench_technical_data" formatted="false">"技術データ"</string>
+    <string name="workbench_before" formatted="false">"前"</string>
+    <string name="workbench_after" formatted="false">"後"</string>
+    <string name="workbench_static_analysis_is_complete_the_module_itself_was" formatted="false">"静的解析が完了しました。モジュール自体は実行されませんでした。"</string>
+    <string name="workbench_files_read_size_after_unpacking_mb">"ファイルが読み取られました: %1$s。解凍後のサイズ: %2$s MB。"</string>
+    <string name="workbench_archive_data_was_read_and_checked_for_zip" formatted="false">"✓ アーカイブ データが読み取られ、ZIP エラーがないかチェックされました。"</string>
+    <string name="workbench_no_overlapping_files_with_enabled_modules_were_found" formatted="false">"実行されたチェックでは、有効なモジュールと重複するファイルは見つかりませんでした。"</string>
+    <string name="workbench_overlapping_files_with_enabled_modules_review_them_before">"有効なモジュールと重複しているファイル: %1$s。インストールする前にそれらを確認してください。"</string>
+    <string name="workbench_this_is_not_a_guarantee_of_compatibility_or" formatted="false">"これは、互換性の保証や安全性の表明ではありません。"</string>
+    <string name="workbench_save_report" formatted="false">"レポートの保存"</string>
+    <string name="workbench_what_commands_were_found" formatted="false">"見つかったコマンド"</string>
+    <string name="workbench_these_are_commands_in_the_text_of_the" formatted="false">"これらはスクリプトのテキスト内のコマンドであり、観察されたアクションや脆弱性のリストではありません。"</string>
+    <string name="workbench_no_known_commands_found_unknown_methods_of_execution" formatted="false">"既知のコマンドが見つかりません。未知の実行方法が依然として存在する可能性があります。"</string>
+    <string name="workbench_scripts_containing_variables_or_dynamic_constructs_their_results">"変数または動的構造を含むスクリプト: %1$s。彼らの結果は評価されなかった。"</string>
+    <string name="workbench_contains_selinux_rules" formatted="false">"• SELinux ルールが含まれます。"</string>
+    <string name="workbench_contains_custom_init_commands" formatted="false">"• カスタムの init コマンドが含まれています。"</string>
+    <string name="workbench_native_files" formatted="false">"ネイティブ ファイル: "</string>
+    <string name="workbench_hide_script_lines" formatted="false">"スクリプト行を非表示にする"</string>
+    <string name="workbench_show_where_it_was_found" formatted="false">"見つかった場所を表示する"</string>
+    <string name="workbench_scripts_in_the_archive">"アーカイブ内のスクリプト: %1$s。"</string>
+    <string name="workbench_overlapping_files" formatted="false">"重複するファイル"</string>
+    <string name="workbench_enabled" formatted="false">"が有効になりました"</string>
+    <string name="workbench_disabled" formatted="false">"無効"</string>
+    <string name="workbench_additional_file_overlaps_are_listed_in_the_full" formatted="false">"追加のファイルの重複が完全なレポートにリストされます。"</string>
+    <string name="workbench_test_run" formatted="false">"テスト実行"</string>
+    <string name="workbench_the_module_includes_a_supported_test_only_that" formatted="false">"モジュールにはサポートされているテストが含まれています。そのテストのみが、ネットワーク アクセス、shell の実行、モジュールのインストールなしで、別の空の作業フォルダーで実行されます。"</string>
+    <string name="workbench_run_isolated_test" formatted="false">"分離テストを実行する"</string>
+    <string name="workbench_only_static_analysis_is_available_for_this_zip" formatted="false">"この ZIP では静的分析のみが利用可能です。"</string>
+    <string name="workbench_ordinary_shell_scripts_require_an_android_environment_this" formatted="false">"通常の shell スクリプトには Android 環境が必要です。このテスト環境ではそれらは実行されません。"</string>
+    <string name="workbench_the_author_did_not_include_a_supported_lipton" formatted="false">"作成者は、サポートされている lipton-lab.json テスト マニフェストを含めていませんでした。"</string>
+    <string name="workbench_the_attached_test_contains_unsupported_or_incorrect_operations" formatted="false">"添付されたテストには、サポートされていない操作または正しくない操作が含まれています。"</string>
+    <string name="workbench_unrestricted_root_was_not_used_as_a_fallback" formatted="false">"無制限の root は分離のためのフォールバックとして使用されませんでした。"</string>
+    <string name="workbench_games" formatted="false">"ゲーム"</string>
+    <string name="workbench_report_saved" formatted="false">"レポートが保存されました。"</string>
+    <string name="workbench_failed_to_save_report" formatted="false">"レポートの保存に失敗しました。"</string>
+    <string name="workbench_the_operation_finished_but_the_list_could_not" formatted="false">"操作は終了しましたが、リストを更新できませんでした。 「更新」を選択します。"</string>
+    <string name="workbench_unknown_error" formatted="false">"不明なエラー"</string>
+    <string name="workbench_task_completed_the_result_is_saved_in_history" formatted="false">"タスクが完了しました。結果は履歴に保存されます。"</string>
+    <string name="workbench_result_not_confirmed" formatted="false">"結果は未確認"</string>
+    <string name="workbench_cannot_communicate_with_lsud" formatted="false">"lsud と通信できません"</string>
+    <string name="workbench_failed_to_read_history" formatted="false">"履歴の読み取りに失敗しました"</string>
+    <string name="workbench_the_selected_file_could_not_be_opened" formatted="false">"選択したファイルを開けませんでした"</string>
+    <string name="workbench_zip_size_exceeds_64_mb" formatted="false">"ZIP サイズが 64 MB を超えています"</string>
+    <string name="workbench_selected_zip" formatted="false">"選択済み ZIP"</string>
+    <string name="workbench_failed_to_check_zip" formatted="false">"ZIP のチェックに失敗しました"</string>
+    <string name="workbench_back" formatted="false">"戻る"</string>
+    <string name="workbench_updated" formatted="false">"更新されました。"</string>
+    <string name="workbench_refresh" formatted="false">"リフレッシュ"</string>
+    <string name="workbench_module_sets" formatted="false">"モジュールセット"</string>
+    <string name="workbench_tasks" formatted="false">"タスク"</string>
+    <string name="workbench_check_zip" formatted="false">"ZIP をチェックしてください"</string>
+    <string name="workbench_history" formatted="false">"歴史"</string>
+    <string name="workbench_could_not_complete_the_operation" formatted="false">"操作を完了できませんでした"</string>
+    <string name="workbench_finish_updating_liptonsu" formatted="false">"LiptonSU の更新を終了"</string>
+    <string name="workbench_to_switch_sets_on_boot_the_installed_service" formatted="false">"起動時にセットを切り替えるには、インストールされているサービスがこのアプリケーション ビルドと一致する必要があります。カーネルとモジュールはフラッシュされません。"</string>
+    <string name="workbench_service_has_been_updated_no_reboot_was_performed" formatted="false">"サービスが更新されました。再起動は実行されませんでした。"</string>
+    <string name="workbench_finish_updating" formatted="false">"更新を終了します"</string>
+    <string name="workbench_recovery_needs_attention" formatted="false">"回復には注意が必要です"</string>
+    <string name="workbench_previous_activation_has_not_been_fully_restored_the" formatted="false">"以前のアクティベーションは完全には復元されていません。部分的に変更されたセットを使用しないように、モジュール スクリプトの起動はブロックされます。"</string>
+    <string name="workbench_switchover_scheduled" formatted="false">"スイッチオーバーがスケジュールされました"</string>
+    <string name="workbench_the_module_set_is_being_checked_during_boot" formatted="false">"モジュール セットは起動中にチェックされています"</string>
+    <string name="workbench_module_set" formatted="false">"モジュールセット"</string>
+    <string name="workbench_the_app_does_not_reboot_your_phone_an" formatted="false">"アプリは携帯電話を再起動しません。デーモンが起動できる場合、未確認のアクティベーションは後の起動時にロールバックされます。"</string>
+    <string name="workbench_delayed_switching_cancelled" formatted="false">"遅延切り替えがキャンセルされました。"</string>
+    <string name="workbench_cancel_switching" formatted="false">"切り替えをキャンセル"</string>
+    <string name="workbench_select_set" formatted="false">"セットを選択してください"</string>
+    <string name="workbench_work" formatted="false">"仕事"</string>
+    <string name="workbench_no_modules" formatted="false">"モジュールがありません"</string>
+    <string name="workbench_select_modules_for_the_next_boot_module_data" formatted="false">"次回の起動用のモジュールを選択します。モジュールデータは削除または復元されません。"</string>
+    <string name="workbench_there_are_no_installed_modules_yet" formatted="false">"インストールされているモジュールはまだありません。"</string>
+    <string name="workbench_currently_enabled" formatted="false">"現在有効です"</string>
+    <string name="workbench_currently_disabled" formatted="false">"現在無効になっています"</string>
+    <string name="workbench_set_name" formatted="false">"セット名"</string>
+    <string name="workbench_will_be_enabled_disabled">"有効になります: %1$s · 無効になります: %2$s"</string>
+    <string name="workbench_apply_after_next_reboot">"次回の再起動後に「%1$s」を適用しますか?\n\n"</string>
+    <string name="workbench_enable">"有効: %1$s\n"</string>
+    <string name="workbench_disable">"無効化: %1$s\n"</string>
+    <string name="workbench_the_states_of_the_modules_will_not_change" formatted="false">"モジュールの状態は変わりません。\n"</string>
+    <string name="workbench_reboot_manually_when_ready_rollback_restores_enable_disable" formatted="false">"\n準備ができたら手動で再起動します。ロールバックは、モジュールによって行われた任意の書き込みではなく、有効化/無効化フラグを復元します。"</string>
+    <string name="workbench_the_set_is_saved_and_scheduled_the_phone" formatted="false">"セットが保存され、スケジュールされます。電話機は再起動しませんでした。"</string>
+    <string name="workbench_apply_after_reboot" formatted="false">"再起動後に適用"</string>
+    <string name="workbench_module_set_saved_nothing_has_been_switched" formatted="false">"モジュールセットが保存されました。何も切り替えられていません。"</string>
+    <string name="workbench_save_only" formatted="false">"保存のみ"</string>
+    <string name="workbench_saved_module_sets" formatted="false">"保存されたモジュールセット"</string>
+    <string name="workbench_modules">"%1$s · モジュール: %2$s"</string>
+    <string name="workbench_root_access_only_for_the_selected_task" formatted="false">"選択したタスクに対する root アクセスのみ"</string>
+    <string name="workbench_works_only_with_files_in_a_managed_working" formatted="false">"管理された作業フォルダー内のファイルでのみ機能します。 shell の実行、ネットワーク アクセス、マウント、または子プロセスはありません。システム ディレクトリや他のアプリのデータは公開されません。"</string>
+    <string name="workbench_isolation_test_passed_a_separate_worker_created_read" formatted="false">"分離テストに合格しました: 別のワーカーがテスト ファイルを作成、読み取り、削除しました。これは通常の shell モジュールをテストしません。"</string>
+    <string name="workbench_check_the_isolation_on_this_phone" formatted="false">"この電話の絶縁を確認してください"</string>
+    <string name="workbench_the_test_uses_only_its_temporary_file_in" formatted="false">"テストでは、別の作業フォルダー内の一時ファイルのみが使用されます。"</string>
+    <string name="workbench_personal_folder" formatted="false">"個人フォルダ"</string>
+    <string name="workbench_working_folder_a_new_folder_will_be_created">"作業フォルダー: %1$s。確認後、新しいフォルダーが作成されます。"</string>
+    <string name="workbench_hide_folder_setting" formatted="false">"フォルダー設定を非表示にする"</string>
+    <string name="workbench_another_working_folder" formatted="false">"別の作業フォルダー"</string>
+    <string name="workbench_new_folder_name" formatted="false">"新しいフォルダー名"</string>
+    <string name="workbench_use_latin_letters_numbers_and_hyphens_other_apps" formatted="false">"ラテン文字、数字、ハイフンを使用してください。他のアプリのフォルダーは公開されません。"</string>
+    <string name="workbench_select_file_from_folder" formatted="false">"フォルダーからファイルを選択"</string>
+    <string name="workbench_the_folder_is_empty_or_has_not_yet" formatted="false">"フォルダーが空であるか、まだ作成されていません。"</string>
+    <string name="workbench_some_files_are_of_unsupported_file_type_size" formatted="false">"一部のファイルは、サポートされていないファイル タイプ、サイズ、またはアクセス許可です。アプリケーションはそれらを自動的に変更しません。"</string>
+    <string name="workbench_bytes">"%1$s · %2$s バイト"</string>
+    <string name="workbench_write" formatted="false">"書く"</string>
+    <string name="workbench_read" formatted="false">"読む"</string>
+    <string name="workbench_delete" formatted="false">"削除"</string>
+    <string name="workbench_file_name" formatted="false">"ファイル名"</string>
+    <string name="workbench_new_content" formatted="false">"新しいコンテンツ"</string>
+    <string name="workbench_16384_bytes">"%1$s / 16384 バイト"</string>
+    <string name="workbench_time_limit" formatted="false">"制限時間"</string>
+    <string name="workbench_s">"%1$s"</string>
+    <string name="workbench_review_task" formatted="false">"レビュータスク"</string>
+    <string name="workbench_check_and_execute" formatted="false">"確認して実行"</string>
+    <string name="workbench_nothing_runs_until_you_confirm_expiry_does_not" formatted="false">"確認するまでは何も実行されません。期限切れでは、すでに完了した書き込みは取り消されません。"</string>
+    <string name="workbench_the_session_has_been_saved_in_history" formatted="false">"セッションは履歴に保存されました。"</string>
+    <string name="workbench_written_bytes">"書き込まれた: %1$s · %2$s バイト"</string>
+    <string name="workbench_delete_2">"削除: %1$s"</string>
+    <string name="workbench_open_history" formatted="false">"履歴を開く"</string>
+    <string name="workbench_check_module_before_installation" formatted="false">"インストール前にモジュールを確認してください"</string>
+    <string name="workbench_choose_a_zip_the_app_checks_its_archive" formatted="false">"ZIP を選択します。アプリはアーカイブ データをチェックし、既知のスクリプト コマンドを探して、重複するファイルを比較します。"</string>
+    <string name="workbench_select_zip" formatted="false">"ZIP を選択してください"</string>
+    <string name="workbench_select_another_zip" formatted="false">"別の ZIP を選択してください"</string>
+    <string name="workbench_to_retest_select_zip_again" formatted="false">"再テストするには、ZIP を再度選択します。"</string>
+    <string name="workbench_run_only_the_attached_test_in_a_new" formatted="false">"添付されたテストのみを新しい分離フォルダーで実行しますか?モジュールはインストールされず、その shell スクリプトは実行されません。"</string>
+    <string name="workbench_technical_data_2" formatted="false">"\n\n技術データ\n"</string>
+    <string name="workbench_history_of_root_operations" formatted="false">"root 操作の履歴"</string>
+    <string name="workbench_managed_tasks_and_available_root_grant_events_appear" formatted="false">"管理対象タスクと利用可能な root-grant イベントがここに表示されます。これは、通常の root アプリのすべてのアクションを追跡するわけではありません。"</string>
+    <string name="workbench_load_history" formatted="false">"履歴のロード"</string>
+    <string name="workbench_sessions">"セッション: %1$s"</string>
+    <string name="workbench_save_history" formatted="false">"履歴の保存"</string>
+    <string name="workbench_exports_a_list_of_sessions_not_a_backup" formatted="false">"すべてのファイルのバックアップではなく、セッションのリストをエクスポートします。特定の変更内容をカードから保存できます。"</string>
+    <string name="workbench_no_tasks_yet_the_result_of_the_first" formatted="false">"タスクはまだありません。最初に完了したタスクの結果がここに自動的に表示されます。"</string>
+    <string name="workbench_folder_operations">"フォルダー: %1$s · 操作: %2$s"</string>
+    <string name="workbench_module_label">"モジュール ラベル: %1$s"</string>
+    <string name="workbench_task_label">"タスク ラベル: %1$s"</string>
+    <string name="workbench_these_changes_have_already_been_undone" formatted="false">"これらの変更はすでに元に戻されています。"</string>
+    <string name="workbench_nothing_to_undo_file_contents_did_not_change" formatted="false">"元に戻すことはできません: ファイルの内容は変更されませんでした。"</string>
+    <string name="workbench_the_files_changed_later_automatic_rollback_is_not" formatted="false">"ファイルは後で変更されました。自動ロールバックは利用できません。"</string>
+    <string name="workbench_no_full_snapshot_of_the_result_automatic_rollback" formatted="false">"結果の完全なスナップショットはありません。自動ロールバックは利用できません。"</string>
+    <string name="workbench_supported_changes_can_be_reverted" formatted="false">"サポートされている変更は元に戻すことができます。"</string>
+    <string name="workbench_what_has_changed" formatted="false">"何が変わったのか"</string>
+    <string name="workbench_restore_preview" formatted="false">"プレビューを復元"</string>
+    <string name="workbench_revert_changes" formatted="false">"変更を元に戻す"</string>
+    <string name="workbench_show_more_now_of">"さらに表示 · 現在 %1$s / %2$s"</string>
+    <string name="workbench_root_grants_kernel_events" formatted="false">"ルート許可 · カーネル イベント"</string>
+    <string name="workbench_pid_code">"%1$s · PID %2$s · コード %3$s"</string>
+    <string name="workbench_kernel_events_require_the_existing_sulog_feature_the" formatted="false">"カーネル イベントには、既存の sulog 機能が必要です。アプリはユーザーの知らないうちにそれを有効にすることはできません。"</string>
+    <string name="workbench_working_folder">"作業フォルダー: %1$s"</string>
+    <string name="workbench_a_new_empty_working_folder_will_be_created" formatted="false">"新しい空の作業フォルダーが作成されます。"</string>
+    <string name="workbench_now" formatted="false">"今"</string>
+    <string name="workbench_restore" formatted="false">"復元"</string>
+    <string name="workbench_the_file_will_be_read">"ファイル \"%1$s\" が読み取られます。"</string>
+    <string name="workbench_planned" formatted="false">"計画中"</string>
+    <string name="workbench_time_limit_s_no_network_shell_execution_or">"制限時間: %1$s 秒。ネットワーク、shell の実行、または子プロセスはありません。"</string>
+    <string name="workbench_files_are_checked_again_before_writing_changes_made" formatted="false">"ファイルは書き込む前に再度チェックされます。プレビュー後に加えられた変更は上書きされません。"</string>
+    <string name="workbench_restore_2" formatted="false">"復元"</string>
+    <string name="workbench_execute" formatted="false">"実行"</string>
+    <string name="workbench_cancel" formatted="false">"キャンセル"</string>
+    <string name="workbench_what_happened" formatted="false">"何が起こったのか"</string>
+    <string name="workbench_no_file_content_changes_were_recorded" formatted="false">"ファイル内容の変更は記録されませんでした。"</string>
+    <string name="workbench_there_is_no_confirmed_result_for">"%1$s について確認された結果はありません。"</string>
+    <string name="workbench_liptonsu_session_information" formatted="false">"LiptonSU · セッション情報\n"</string>
+    <string name="workbench_save_change_details" formatted="false">"変更の詳細を保存する"</string>
+    <string name="workbench_close" formatted="false">"閉じる"</string>
+    <string name="workbench_confirmation" formatted="false">"確認"</string>
+    <string name="workbench_continue" formatted="false">"続行"</string>
+    <string name="workbench_liptonsu_checking_module">"LiptonSU · モジュール %1$s をチェックしています"</string>
+    <string name="workbench_the_module_was_not_executed_or_installed" formatted="false">"モジュールは実行またはインストールされませんでした。"</string>
+    <string name="workbench_files_size_bytes">"ファイル: %1$s;サイズ: %2$s バイト。"</string>
+    <string name="workbench_commands_found_by_heuristics_not_observed_actions" formatted="false">"観察されたアクションではなく、ヒューリスティックによって見つかったコマンド:"</string>
+    <string name="workbench_overlapping_files_2">"重複しているファイル: %1$s。"</string>
+    <string name="workbench_a_supported_isolated_test_is_available" formatted="false">"サポートされている分離テストが利用可能です。"</string>
+    <string name="workbench_a_full_trial_run_of_this_module_is" formatted="false">"このモジュールの完全な試用実行はサポートされていません。"</string>
+    <string name="workbench_liptonsu_history_of_managed_root_tasks" formatted="false">"LiptonSU · 管理対象 root タスクの履歴"</string>
+    <string name="workbench_this_is_not_a_complete_log_of_all" formatted="false">"これは、Android のすべての変更の完全なログではありません。"</string>
+    <string name="workbench_folder_session">"フォルダー: %1$s;セッション: %2$s"</string>
+    <string name="flight_recorder_general_script" formatted="false">"一般的なスクリプト"</string>
+    <string name="flight_recorder_script_started">"%1$s: スクリプトが開始されました%2$s"</string>
+    <string name="flight_recorder_background_launch_completion_was_not_tracked">"%1$s: バックグラウンド起動%2$s;完了は追跡されませんでした"</string>
+    <string name="flight_recorder_script_exited">"%1$s: スクリプトが終了しました · %2$s"</string>
+    <string name="flight_recorder_launch_or_wait_error">"%1$s: 起動または待機エラー · %2$s"</string>
+    <string name="flight_recorder_timed_out_this_does_not_confirm_that_the">"%1$s: タイムアウトしました。これはスクリプトが停止したことを確認するものではありません"</string>
+    <string name="flight_recorder_stage_error">"ステージ エラー %1$s · %2$s"</string>
+    <string name="flight_recorder_stage">"ステージ %1$s: "</string>
+    <string name="flight_recorder_new_processes">"新しいプロセス %1$s、 "</string>
+    <string name="flight_recorder_mounts_added">"マウントは %1$s を追加しました、 "</string>
+    <string name="flight_recorder_removed">"が %1$s を削除しました。"</string>
+    <string name="flight_recorder_this_is_a_general_snapshot_not_proof_of" formatted="false">"\nこれは一般的なスナップショットであり、特定のモジュールのアクションの証拠ではありません。"</string>
+    <string name="flight_recorder_added" formatted="false">"追加"</string>
+    <string name="flight_recorder_removed_2" formatted="false">"削除されました"</string>
+    <string name="flight_recorder_limited_task_started_folder">"制限付きタスクが開始されました · フォルダー %1$s"</string>
+    <string name="flight_recorder_limited_task_ended">"制限付きタスクが終了しました %1$s"</string>
+    <string name="flight_recorder_module_set">"モジュール セット: %1$s"</string>
+    <string name="flight_recorder_module_set_switch_scheduled" formatted="false">"モジュールセットの切り替えがスケジュールされました"</string>
+    <string name="flight_recorder_workbench_event">"Workbench イベント · %1$s"</string>
+    <string name="flight_recorder_log_unavailable_perhaps_the_daemon_has_not_yet" formatted="false">"ログは利用できません。おそらくデーモンがまだ更新されていない可能性があります。"</string>
+    <string name="flight_recorder_failed_to_read_log" formatted="false">"ログの読み取りに失敗しました"</string>
+    <string name="flight_recorder_what_the_modules_did" formatted="false">"モジュールが行ったこと"</string>
+    <string name="flight_recorder_script_launches_errors_and_boot_observations_recording_is" formatted="false">"スクリプトの起動、エラー、ブートの観察。記録はオプトインであり、すべてのモジュール アクションをキャプチャするわけではありません。"</string>
+    <string name="flight_recorder_reading" formatted="false">"読書中..."</string>
+    <string name="flight_recorder_recording_enabled" formatted="false">"録音が有効になりました"</string>
+    <string name="flight_recorder_recording_disabled" formatted="false">"録画が無効になっています"</string>
+    <string name="flight_recorder_events">"%1$s · イベント: %2$s"</string>
+    <string name="flight_recorder_log_unavailable" formatted="false">"ログは利用できません"</string>
+    <string name="flight_recorder_failed_to_change_recording_setting" formatted="false">"録画設定の変更に失敗しました"</string>
+    <string name="flight_recorder_see_what_happened" formatted="false">"何が起こったか見てみましょう"</string>
+    <string name="flight_recorder_what_happened" formatted="false">"何が起こったのか"</string>
+    <string name="flight_recorder_these_are_available_observations_not_complete_change_tracing" formatted="false">"これらは利用可能な観察であり、完全な変更追跡ではありません。リストには、複数のブートからのイベントが含まれる場合があります。"</string>
+    <string name="flight_recorder_no_events_yet_enable_recording_to_capture_future" formatted="false">"イベントはまだありません。記録を有効にして、将来の操作とブートステージをキャプチャします。"</string>
+    <string name="flight_recorder_the_last_50_events_are_shown_the_rest" formatted="false">"最新の 50 件のイベントが表示されます。残りはレポートに保存できます。"</string>
+    <string name="flight_recorder_liptonsu_module_monitoring_not_a_complete_log_of" formatted="false">"LiptonSU · モジュール監視\nすべての変更の完全なログではありません。\n\n"</string>
+    <string name="workbench_liptonsu_tools" formatted="false">"LiptonSU ツール"</string>
+    <string name="settings_theme_style" formatted="false">テーマスタイル</string>
+    <string name="theme_material3_expressive" formatted="false">Material 3 Expressive</string>
+    <string name="theme_material3_summary" formatted="false">端末のダイナミックカラーと表現力豊かな形状</string>
+    <string name="theme_liquid_glass" formatted="false">Liquid Glass</string>
+    <string name="theme_glass_summary" formatted="false">端末アクセント色のリアルタイム背景ぼかしすりガラス</string>
+    <string name="theme_miui" formatted="false">MIUI / HyperOS</string>
+    <string name="theme_miui_summary" formatted="false">フラットなグループカードと MIUI ボトムバー</string>
+    <string name="workbench_title">ツール</string>
+    <string name="overlay_status_title_builtin" formatted="false">LiptonSU 内蔵 OverlayFS</string>
+    <string name="overlay_status_title_metamodule" formatted="false">外部メタモジュール有効</string>
+    <string name="overlay_status_title_disabled" formatted="false">内蔵 OverlayFS 無効</string>
+    <string name="overlay_status_title_checking" formatted="false">OverlayFS を確認中…</string>
+    <string name="overlay_status_title_pending" formatted="false">内蔵 OverlayFS（更新の完了が必要）</string>
+    <string name="overlay_status_sub_active">有効 • モジュール %1$d 個、マウント %2$d 件 — meta-overlayfs 不要</string>
+    <string name="overlay_status_sub_ready" formatted="false">準備完了 • マウント対象のモジュールなし</string>
+    <string name="overlay_status_sub_metamodule" formatted="false">インストール済みのメタモジュールに委譲</string>
+    <string name="overlay_status_sub_disabled" formatted="false">/data/adb/ksu/.disable_builtin_mount により無効</string>
+    <string name="overlay_status_sub_checking" formatted="false">マウント状態を読み込み中…</string>
+    <string name="overlay_status_sub_pending" formatted="false">LiptonSU ツールを開いて更新を完了してください</string>
+    <string name="flight_recorder_clear" formatted="false">ログを消去</string>
+    <string name="flight_recorder_cleared" formatted="false">ログを消去しました</string>
+    <string name="flight_recorder_toggled_on" formatted="false">Flight Recorder を有効にしました</string>
+    <string name="flight_recorder_root_event">Root イベント: %1$s · PID %2$d</string>
+    <string name="workbench_delete_set" formatted="false">モジュールセットを削除</string>
+    <string name="workbench_set_deleted" formatted="false">モジュールセットを削除しました</string>
+    <string name="workbench_contains_symlinks">%1$d 個のシンボリックリンクを含みます（隔離テスト無効）。</string>
+    <string name="theme_style_miui">HyperOS / MIUI</string>
+    <string name="theme_style_miui_summary">Pure black/light surfaces, glowing Security shield, 2x2 bento &amp; colourful badges</string>
+    <string name="hyper_tile_active">有効</string>
+    <string name="hyper_tile_builtin">カーネル内蔵</string>
+    <string name="wb_tab_guard">保護</string>
+    <string name="wb_tab_verify">検証</string>
+    <string name="wb_tab_rollback">ロールバック</string>
+    <string name="wb_daemon_sync_needed">Update lsud boot binary to activate changes</string>
+    <string name="wb_bp_status_line">Failed boots: %1$d / %2$d</string>
+    <string name="wb_bp_quarantined">Quarantined modules: %1$s</string>
+    <string name="wb_bp_restore_btn">Restore modules</string>
+    <string name="wb_bp_restored">Quarantined modules re-enabled</string>
+    <string name="wb_bp_mode_smart">Smart isolate</string>
+    <string name="wb_bp_mode_all">Disable all</string>
+    <string name="wb_bp_threshold">Boot threshold</string>
+    <string name="wb_bp_timeout">Watchdog timeout</string>
+    <string name="wb_oneshot_sub">Grant root once, then revoke automatically</string>
+    <string name="wb_oneshot_grant_btn">1回許可</string>
+    <string name="wb_idcheck_sub">SHA-256, CRC32, manifest, ELF ABI &amp; script scan</string>
+    <string name="wb_idcheck_expected_hint">Expected SHA-256 (optional)</string>
+    <string name="wb_idcheck_pick_zip">モジュールZIPを検証</string>
+    <string name="wb_verdict_verified">Verified</string>
+    <string name="wb_verdict_clean">Clean</string>
+    <string name="wb_verdict_warning">Warning</string>
+    <string name="wb_verdict_failed">Failed</string>
+    <string name="wb_warn_author_changed">Author differs from installed module</string>
+    <string name="wb_warn_downgrade">Lower versionCode than installed module</string>
+    <string name="wb_installed_check_title">Installed modules integrity</string>
+    <string name="wb_check_btn">検証</string>
+    <string name="wb_baseline_btn">Save baseline</string>
+    <string name="wb_rollback_sub">Multi-version snapshots per module</string>
+    <string name="wb_snapshot_btn">Snapshot all</string>
+    <string name="wb_snapshot_saved">Snapshots updated</string>
+    <string name="wb_no_snapshots_yet">No saved versions yet</string>
+    <string name="wb_current_badge">Current</string>
+    <string name="wb_rollback_btn">戻す</string>
+    <string name="wb_rollback_staged_reboot">Rollback to %1$s staged for reboot</string>
+    <string name="workbench_no_modules_installed">No modules installed</string>
+    <string name="workbench_set_saved">Module set saved</string>
+    <string name="workbench_save_set">Save set</string>
+    <string name="workbench_done_the_set_will_activate_on_the">Set queued for next reboot</string>
+    <string name="workbench_apply_on_next_boot">Apply</string>
+    <string name="workbench_no_recorded_operations_yet">No recorded events yet</string>
+    <string name="workbench_changes_reverted">Changes reverted</string>
+    <string name="workbench_undo">Undo</string>
 </resources>

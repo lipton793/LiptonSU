@@ -219,27 +219,66 @@ pub fn has_magisk() -> bool {
     which::which("magisk").is_ok()
 }
 
-fn link_ksud_to_bin() -> Result<()> {
-    let ksu_bin = PathBuf::from(defs::DAEMON_PATH);
-    let ksu_bin_link = PathBuf::from(defs::DAEMON_LINK_PATH);
-    if ksu_bin.exists() && !ksu_bin_link.exists() {
-        std::os::unix::fs::symlink(&ksu_bin, &ksu_bin_link)?;
+fn link_lsud_to_bin() -> Result<()> {
+    let daemon = PathBuf::from(defs::DAEMON_PATH);
+    let daemon_link = PathBuf::from(defs::DAEMON_LINK_PATH);
+    if daemon.exists() && !daemon_link.exists() {
+        std::os::unix::fs::symlink(&daemon, &daemon_link)?;
     }
+
+    // Keep old module scripts and kernels invoking /data/adb/ksud running the latest lsud.
+    let legacy = PathBuf::from(defs::LEGACY_DAEMON_PATH);
+    if daemon.exists() {
+        let needs_link = std::fs::read_link(&legacy).map_or(true, |t| t != daemon);
+        if needs_link {
+            let tmp_link = PathBuf::from(format!("{}.link.{}", defs::LEGACY_DAEMON_PATH, std::process::id()));
+            let _ = std::fs::remove_file(&tmp_link);
+            if std::os::unix::fs::symlink(&daemon, &tmp_link).is_ok() {
+                let _ = std::fs::rename(&tmp_link, &legacy);
+            }
+        }
+    }
+    Ok(())
+}
+
+fn install_daemon_atomically(source: &Path) -> Result<()> {
+    use std::os::unix::fs::PermissionsExt;
+
+    let destination = PathBuf::from(defs::DAEMON_PATH);
+    let temporary = destination.with_extension(format!("lsud.tmp.{}", std::process::id()));
+
+    if temporary.exists() {
+        std::fs::remove_file(&temporary)?;
+    }
+    // Stage before moving the legacy path: source may itself be /data/adb/ksud.
+    std::fs::copy(source, &temporary).with_context(|| "Failed to stage lsud")?;
+    std::fs::set_permissions(&temporary, std::fs::Permissions::from_mode(0o755))?;
+
+    // Migrate only when the new location is absent. Never overwrite an existing
+    // legacy executable or touch /data/adb/ksu and module data.
+    if !destination.exists() {
+        let legacy = PathBuf::from(defs::LEGACY_DAEMON_PATH);
+        if legacy.is_file() && !legacy.is_symlink() {
+            std::fs::rename(&legacy, &destination)
+                .with_context(|| "Failed to migrate legacy daemon to lsud")?;
+        }
+    }
+
+    restorecon::lsetfilecon(&temporary, restorecon::KSU_CON)?;
+    std::fs::rename(&temporary, &destination)
+        .with_context(|| "Failed to atomically replace lsud")?;
+    restorecon::lsetfilecon(&destination, restorecon::KSU_CON)?;
     Ok(())
 }
 
 pub fn install(libadbroot: Option<PathBuf>) -> Result<()> {
     ensure_dir_exists(defs::ADB_DIR)?;
-    let _ = std::fs::remove_file(defs::DAEMON_PATH);
-    std::fs::copy(
-        std::env::current_exe().with_context(|| "Failed to get self exe path")?,
-        defs::DAEMON_PATH,
-    )?;
-    restorecon::lsetfilecon(defs::DAEMON_PATH, restorecon::KSU_CON)?;
+    let source = std::env::current_exe().with_context(|| "Failed to get self exe path")?;
+    install_daemon_atomically(&source)?;
     // install binary assets
     assets::ensure_binaries(false).with_context(|| "Failed to extract assets")?;
 
-    link_ksud_to_bin()?;
+    link_lsud_to_bin()?;
 
     if let Some(libadbroot) = libadbroot {
         ensure_dir_exists(defs::LIBRARY_DIR)?;

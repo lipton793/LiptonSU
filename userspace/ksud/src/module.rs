@@ -275,6 +275,7 @@ impl Drop for SigchldBlock {
 }
 
 pub fn exec_script<T: AsRef<Path>>(path: T, wait: ScriptWait) -> Result<()> {
+    ensure!(crate::module_sets::execution_allowed(), "Module-set recovery failed; script execution is blocked");
     info!("exec {}", path.as_ref().display());
 
     let is_module_script = path.as_ref().starts_with(defs::MODULE_DIR);
@@ -339,19 +340,40 @@ pub fn exec_script<T: AsRef<Path>>(path: T, wait: ScriptWait) -> Result<()> {
         .arg(path.as_ref())
         .envs(get_common_script_envs(validated_module_id));
 
+    let event = |kind: &str, pid: Option<u32>, status: Option<String>| {
+        crate::flight_recorder::record(kind, serde_json::json!({
+            "module_id": validated_module_id,
+            "script": path.as_ref().display().to_string(),
+            "pid": pid,
+            "status": status
+        }));
+    };
     let result = match wait {
-        ScriptWait::NoWait => command.spawn().map(|_| ()),
-        ScriptWait::Forever => command.status().map(|_| ()),
+        ScriptWait::NoWait => command.spawn().map(|child| {
+            event("script_spawned_async", Some(child.id()), None);
+        }),
+        ScriptWait::Forever => command.spawn().and_then(|mut child| {
+            let pid = child.id();
+            event("script_spawned", Some(pid), None);
+            child.wait().map(|status| {
+                event("script_exit", Some(pid), Some(status.to_string()));
+            })
+        }),
         ScriptWait::Until(deadline) => command.spawn().and_then(|child| {
+            event("script_spawned_deadline", Some(child.id()), None);
             // Once the shared deadline has passed, launch later scripts without waiting.
             if deadline > Instant::now()
                 && !sigchld.wait_until(child.id() as libc::pid_t, deadline)?
             {
+                event("script_wait_timeout", Some(child.id()), None);
                 warn!("Timed out waiting for script: {}", path.as_ref().display());
             }
             Ok(())
         }),
     };
+    if let Err(error) = &result {
+        event("script_launch_or_wait_error", None, Some(error.to_string()));
+    }
     result.map_err(|e| anyhow!("Failed to exec {}: {e}", path.as_ref().display()))
 }
 
@@ -370,7 +392,16 @@ pub fn exec_stage_script(stage: &str, wait: ScriptWait) -> Result<()> {
             return Ok(());
         }
 
-        exec_script(&script_path, wait)
+        let mod_id = module.file_name().and_then(|n| n.to_str()).unwrap_or("");
+        let track = !matches!(wait, ScriptWait::NoWait) && !mod_id.is_empty();
+        if track {
+            crate::bootloop_protect::begin_script(mod_id, stage);
+        }
+        let res = exec_script(&script_path, wait);
+        if track {
+            crate::bootloop_protect::end_script();
+        }
+        res
     })?;
 
     Ok(())
@@ -780,6 +811,18 @@ fn install_module_to_system(zip: &str) -> Result<()> {
     exec_install_script(zip, is_metamodule, module_id)?;
 
     let module_dir = Path::new(MODULE_DIR).join(module_id);
+    if module_dir.is_dir() && module_dir.join("module.prop").is_file() {
+        if let Err(e) = crate::module_rollback::archive_module_dir(module_id, &module_dir) {
+            warn!("Failed to snapshot previous module version for rollback: {e:#}");
+        }
+    }
+    if let Err(e) = crate::module_rollback::archive_module_dir(module_id, &updated_dir) {
+        warn!("Failed to archive new module version for rollback: {e:#}");
+    }
+    let zip_sha = std::fs::read(zip).ok().map(|b| sha256::digest(&b));
+    if let Err(e) = crate::id_checker::record_module_baseline_from_dir(module_id, &updated_dir, zip_sha) {
+        warn!("Failed to record IDChecker SHA-256 baseline: {e:#}");
+    }
     ensure_dir_exists(&module_dir)?;
     copy(
         updated_dir.join("module.prop"),

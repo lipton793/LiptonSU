@@ -1,5 +1,9 @@
 package com.rifsxd.ksunext.ui.screen
 
+import androidx.compose.ui.graphics.Color
+import com.rifsxd.ksunext.ui.theme.LocalUiThemeStyle
+import com.rifsxd.ksunext.ui.theme.UiThemeStyle
+
 import androidx.core.net.toUri
 import androidx.compose.foundation.Image
 import androidx.compose.ui.platform.LocalUriHandler
@@ -38,7 +42,6 @@ import androidx.compose.runtime.*
 import androidx.compose.runtime.saveable.rememberSaveable
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
-import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.graphics.graphicsLayer
 import androidx.compose.ui.graphics.painter.Painter
 import androidx.compose.ui.graphics.vector.ImageVector
@@ -72,11 +75,16 @@ import com.ramcosta.composedestinations.generated.destinations.InstallScreenDest
 import com.ramcosta.composedestinations.generated.destinations.ModuleScreenDestination
 import com.ramcosta.composedestinations.generated.destinations.SettingScreenDestination
 import com.ramcosta.composedestinations.generated.destinations.SuperUserScreenDestination
+import com.ramcosta.composedestinations.generated.destinations.WorkbenchScreenDestination
 import com.ramcosta.composedestinations.navigation.DestinationsNavigator
 import com.rifsxd.ksunext.*
 import com.rifsxd.ksunext.R
 import com.rifsxd.ksunext.ui.component.rememberConfirmDialog
+import com.rifsxd.ksunext.ui.component.FlightRecorderPanel
 import com.rifsxd.ksunext.ui.theme.ORANGE
+import com.rifsxd.ksunext.ui.theme.StyleDashboard
+import com.rifsxd.ksunext.ui.theme.StyleCard as Card
+import com.rifsxd.ksunext.ui.theme.StyleElevatedCard as ElevatedCard
 import com.rifsxd.ksunext.ui.util.*
 import com.rifsxd.ksunext.ui.webui.WebUIActivity
 import com.rifsxd.ksunext.ui.util.restartActivity
@@ -96,19 +104,42 @@ import kotlinx.coroutines.withContext
 @Destination<RootGraph>(start = true)
 @Composable
 fun HomeScreen(navigator: DestinationsNavigator) {
-    val kernelVersion = getKernelVersion()
+    val kernelVersion = remember { getKernelVersion() }
     val scrollBehavior = TopAppBarDefaults.pinnedScrollBehavior(rememberTopAppBarState())
 
-    val isManager = Natives.isManager
-    val fullFeatured = Natives.isFullFeatured()
-    val ksuVersion = if (isManager) Natives.version else null
-    val ksuVersionTag = if (isManager) Natives.getVersionTag() else null
-    val kernelUAPIVersion = if (isManager) Natives.kernelUAPIVersion else null
-    val managerUAPIVersion = Natives.managerUAPIVersion
+    val isManager = remember { Natives.isManager }
+    val fullFeatured = remember { Natives.isFullFeatured() }
+    val ksuVersion = remember(isManager) { if (isManager) Natives.version else null }
+    val ksuVersionTag = remember(isManager) { if (isManager) Natives.getVersionTag() else null }
+    val kernelUAPIVersion = remember(isManager) { if (isManager) Natives.kernelUAPIVersion else null }
+    val managerUAPIVersion = remember { Natives.managerUAPIVersion }
 
     val context = LocalContext.current
-    val prefs = context.getSharedPreferences("settings", Context.MODE_PRIVATE)
-    val developerOptionsEnabled = prefs.getBoolean("enable_developer_options", false)
+    val managerVer = remember(context) { getManagerVersion(context) }
+    val prefs = remember(context) { context.getSharedPreferences("settings", Context.MODE_PRIVATE) }
+    val developerOptionsEnabled = remember(prefs) { prefs.getBoolean("enable_developer_options", false) }
+
+    val activity = context as? androidx.activity.ComponentActivity
+    val sharedModuleVm: ModuleViewModel = if (activity != null) viewModel(activity) else viewModel()
+    var suCount by rememberSaveable { mutableStateOf(if (fullFeatured) runCatching { getSuperuserCount() }.getOrDefault(0) else 0) }
+    var fallbackModuleCount by rememberSaveable { mutableStateOf(0) }
+    var rootGrantFailed by remember { mutableStateOf(false) }
+
+    LaunchedEffect(fullFeatured, ksuVersion, sharedModuleVm.moduleList.size) {
+        withContext(Dispatchers.IO) {
+            delay(280)
+            if (fullFeatured) {
+                suCount = runCatching { getSuperuserCount() }.getOrDefault(suCount)
+                if (sharedModuleVm.moduleList.isEmpty()) {
+                    fallbackModuleCount = runCatching { getModuleCount() }.getOrDefault(0)
+                }
+            }
+            if (ksuVersion != null) {
+                rootGrantFailed = !rootAvailable()
+            }
+        }
+    }
+    val resolvedModuleCount = if (sharedModuleVm.moduleList.isNotEmpty()) sharedModuleVm.moduleList.size else fallbackModuleCount
     
     // Get scroll state for bottom bar tracking
     val bottomBarScrollState = LocalScrollState.current
@@ -129,6 +160,7 @@ fun HomeScreen(navigator: DestinationsNavigator) {
     } else null
 
     Scaffold(
+        containerColor = if (LocalUiThemeStyle.current == UiThemeStyle.LIQUID_GLASS) Color.Transparent else MaterialTheme.colorScheme.background,
         topBar = {
             TopBar(
                 kernelVersion,
@@ -174,57 +206,34 @@ fun HomeScreen(navigator: DestinationsNavigator) {
                 Natives.isLkmMode
             }
 
-            StatusCard(
-                kernelVersion,
-                ksuVersion,
-                kernelUAPIVersion,
-                lkmMode,
-                ksuVersionTagParam = ksuVersionTag
-            ) {
-                navigator.navigate(InstallScreenDestination)
-            }
-
-            val homeDestination = BottomBarDestination.entries.firstOrNull()
-            val startRoute = homeDestination?.direction?.route
-
-            if (fullFeatured) {
-                Row(
-                    modifier = Modifier
-                        .fillMaxWidth()
-                        .height(IntrinsicSize.Min),
-                    horizontalArrangement = Arrangement.spacedBy(14.dp)
-                ) {
-                    Box(modifier = Modifier.weight(1f)) {
-                        SuperuserCard(
-                            onClick = {
-                                navigator.navigate(SuperUserScreenDestination) {
-                                    popUpTo(NavGraphs.root.startRoute) {
-                                        saveState = true
-                                    }
-                                    launchSingleTop = true
-                                    restoreState = true
-                                }
-                            }
-                        )
+            StyleDashboard(
+                working = ksuVersion != null,
+                version = managerVer.first,
+                mode = if (ksuVersion == null) kernelVersion.toString()
+                    else "${if (lkmMode == true) "LKM" else "BUILT-IN"} · ${kernelVersion.getKernelType()}",
+                superusers = if (fullFeatured) suCount else null,
+                modules = if (fullFeatured) resolvedModuleCount else null,
+                onInstall = { navigator.navigate(InstallScreenDestination) },
+                onSuperusers = {
+                    navigator.navigate(SuperUserScreenDestination) {
+                        popUpTo(NavGraphs.root.startRoute) { saveState = true }
+                        launchSingleTop = true
+                        restoreState = true
                     }
-
-                    Box(modifier = Modifier.weight(1f)) {
-                        ModuleCard(
-                            onClick = {
-                                navigator.navigate(ModuleScreenDestination) {
-                                    popUpTo(NavGraphs.root.startRoute) {
-                                        saveState = true
-                                    }
-                                    launchSingleTop = true
-                                    restoreState = true
-                                }
-                            }
-                        )
+                },
+                onModules = {
+                    navigator.navigate(ModuleScreenDestination) {
+                        popUpTo(NavGraphs.root.startRoute) { saveState = true }
+                        launchSingleTop = true
+                        restoreState = true
                     }
+                },
+                onTools = {
+                    navigator.navigate(WorkbenchScreenDestination)
                 }
-            }
+            )
 
-            val currentVersionCode = getManagerVersion(context).second
+            val currentVersionCode = managerVer.second
             val requiresNewKernel = isManager && kernelUAPIVersion != null && managerUAPIVersion > kernelUAPIVersion
             val requiresNewManager = isManager && kernelUAPIVersion != null && managerUAPIVersion < kernelUAPIVersion
 
@@ -264,7 +273,7 @@ fun HomeScreen(navigator: DestinationsNavigator) {
                 )
             }
 
-            if (ksuVersion != null && !rootAvailable()) {
+            if (ksuVersion != null && rootGrantFailed) {
                 WarningCard(
                     stringResource(id = R.string.grant_root_failed),
                     onClick = {
@@ -280,6 +289,15 @@ fun HomeScreen(navigator: DestinationsNavigator) {
                 UpdateCard()
             }
 
+            if (isManager) {
+                FlightRecorderPanel()
+                OutlinedButton(
+                    onClick = { navigator.navigate(WorkbenchScreenDestination) },
+                    modifier = Modifier.fillMaxWidth()
+                ) {
+                    Text(stringResource(R.string.workbench_liptonsu_tools))
+                }
+            }
             InfoCard(autoExpand = developerOptionsEnabled)
             IssueReportCard()
             ContributorsCard()
@@ -292,11 +310,17 @@ fun HomeScreen(navigator: DestinationsNavigator) {
 private fun SuperuserCard(onClick: (() -> Unit)? = null) {
     val count = getSuperuserCount()
     ElevatedCard(
+        shape = RoundedCornerShape(24.dp),
         colors = CardDefaults.elevatedCardColors(
-            containerColor = MaterialTheme.colorScheme.secondaryContainer
+            containerColor = MaterialTheme.colorScheme.secondaryContainer.copy(alpha = 0.86f)
         ),
         modifier = Modifier
             .height(IntrinsicSize.Min)
+            .border(
+                BorderStroke(1.dp, MaterialTheme.colorScheme.onSurface.copy(alpha = 0.12f)),
+                RoundedCornerShape(24.dp)
+            )
+            .clip(RoundedCornerShape(24.dp))
             .then(if (onClick != null) Modifier.clickable { onClick() } else Modifier)
     ) {
         Box(
@@ -352,11 +376,17 @@ private fun ModuleCard(onClick: (() -> Unit)? = null) {
     }
 
     ElevatedCard(
+        shape = RoundedCornerShape(24.dp),
         colors = CardDefaults.elevatedCardColors(
-            containerColor = MaterialTheme.colorScheme.secondaryContainer
+            containerColor = MaterialTheme.colorScheme.secondaryContainer.copy(alpha = 0.86f)
         ),
         modifier = Modifier
             .height(IntrinsicSize.Min)
+            .border(
+                BorderStroke(1.dp, MaterialTheme.colorScheme.onSurface.copy(alpha = 0.12f)),
+                RoundedCornerShape(24.dp)
+            )
+            .clip(RoundedCornerShape(24.dp))
             .then(if (onClick != null) Modifier.clickable { onClick() } else Modifier)
     ) {
         Box(
@@ -687,6 +717,7 @@ private fun TopBar(
 
     val context = LocalContext.current
     TopAppBar(
+        colors = TopAppBarDefaults.topAppBarColors(containerColor = if (LocalUiThemeStyle.current == UiThemeStyle.LIQUID_GLASS) Color.Transparent else MaterialTheme.colorScheme.background, scrolledContainerColor = if (LocalUiThemeStyle.current == UiThemeStyle.LIQUID_GLASS) Color.Transparent else MaterialTheme.colorScheme.surfaceContainer),
         title = {
             Row(
                 verticalAlignment = Alignment.CenterVertically,
@@ -803,7 +834,7 @@ private fun StatusCard(
                 ksuVersionParam != null -> {
                     val workingMode = if (lkmModeParam == true || lkmModeParam == false) {
                         val mode = if (lkmModeParam == true) "LKM" else "BUILT-IN"
-                        "$mode (" + kernelVersionParam.getKernelType() + ")"
+                        "${mode} (" + kernelVersionParam.getKernelType() + ")"
                     } else kernelVersionParam.getKernelType()
 
                     Icon(
@@ -911,7 +942,7 @@ private fun StatusCard(
                         val versionText = stringResource(
                             R.string.home_working_version,
                             tag,
-                            "$ksuVer-$uapiVer"
+                            "${ksuVer}-${uapiVer}"
                         )
                         Row(verticalAlignment = Alignment.CenterVertically) {
                             Text(
@@ -1261,42 +1292,53 @@ data class Contributor(
 )
 
 @Composable
+fun originalUpstreamAuthors(): List<Contributor> = listOf(
+    Contributor(
+        login = "rifsxd",
+        name = "Rifat Azad",
+        githubUrl = "https://github.com/rifsxd",
+        role = stringResource(R.string.contributor_lead_developer),
+        donationUrl = "https://github.com/KernelSU-Next/KernelSU-Next/tree/dev?tab=readme-ov-file#-donations"
+    ),
+    Contributor(
+        login = "tiann",
+        name = "Weishu",
+        githubUrl = "https://github.com/tiann",
+        role = stringResource(R.string.contributor_kernel_author),
+        donationUrl = "https://www.patreon.com/weishu"
+    ),
+    Contributor(
+        login = "fatalcoder524",
+        githubUrl = "https://github.com/fatalcoder524",
+        role = stringResource(R.string.contributor_frontend_maintainer),
+        donationUrl = "https://github.com/sponsors/fatalcoder524"
+    ),
+    Contributor(
+        login = "pershoot",
+        githubUrl = "https://github.com/pershoot",
+        role = stringResource(R.string.contributor_backend_maintainer),
+        donationUrl = "https://github.com/sponsors/pershoot"
+    ),
+    Contributor(
+        login = "maxsteeel",
+        name = "Max",
+        githubUrl = "https://github.com/maxsteeel",
+        role = stringResource(R.string.contributor_legacy_maintainer),
+        donationUrl = "https://github.com/sponsors/maxsteeel"
+    )
+)
+
+@Composable
 fun ContributorsCard() {
     val uriHandler = LocalUriHandler.current
 
     val contributors = listOf(
         Contributor(
-            login = "rifsxd",
-            name = "Rifat Azad",
-            githubUrl = "https://github.com/rifsxd",
-            role = stringResource(R.string.contributor_lead_developer),
-            donationUrl = "https://github.com/KernelSU-Next/KernelSU-Next/tree/dev?tab=readme-ov-file#-donations"
-        ),
-        Contributor(
-            login = "tiann",
-            name = "Weishu",
-            githubUrl = "https://github.com/tiann",
-            role = stringResource(R.string.contributor_kernel_author),
-            donationUrl = "https://www.patreon.com/weishu"
-        ),
-        Contributor(
-            login = "fatalcoder524",
-            githubUrl = "https://github.com/fatalcoder524",
-            role = stringResource(R.string.contributor_frontend_maintainer),
-            donationUrl = "https://github.com/sponsors/fatalcoder524"
-        ),
-        Contributor(
-            login = "pershoot",
-            githubUrl = "https://github.com/pershoot",
-            role = stringResource(R.string.contributor_backend_maintainer),
-            donationUrl = "https://github.com/sponsors/pershoot"
-        ),
-        Contributor(
-            login = "maxsteeel",
-            name = "Max",
-            githubUrl = "https://github.com/maxsteeel",
-            role = stringResource(R.string.contributor_legacy_maintainer),
-            donationUrl = "https://github.com/sponsors/maxsteeel"
+            login = "lipton793",
+            name = "Lipton",
+            githubUrl = "https://github.com/lipton793",
+            role = "LiptonKernel & LiptonSU",
+            donationUrl = "https://t.me/LiptonKernel"
         )
     )
 
@@ -1325,7 +1367,7 @@ fun ContributorsCard() {
 }
 
 @Composable
-private fun ContributorRow(
+fun ContributorRow(
     contributor: Contributor,
     onProfileClick: () -> Unit,
     onDonateClick: () -> Unit
@@ -1391,7 +1433,7 @@ private fun ContributorRow(
             Column {
                 Text(
                     text = contributor.name?.takeIf { it.isNotBlank() }
-                        ?.let { "${contributor.login} ($it)" }
+                        ?.let { "${contributor.login} (${it})" }
                         ?: contributor.login,
                     style = MaterialTheme.typography.bodyMedium,
                     fontWeight = FontWeight.SemiBold
@@ -1430,8 +1472,7 @@ private fun ContributorRow(
 @Composable
 fun IssueReportCard() {
     val uriHandler = LocalUriHandler.current
-    val githubIssueUrl = stringResource(R.string.issue_report_github_link)
-    val telegramUrl = stringResource(R.string.issue_report_telegram_link)
+    val telegramUrl = "https://lztlarp.t.me"
 
     Card {
         Row(
@@ -1457,19 +1498,11 @@ fun IssueReportCard() {
                     style = MaterialTheme.typography.bodySmall
                 )
             }
-            Row(horizontalArrangement = Arrangement.spacedBy(10.dp)) {
-                IconButton(onClick = { uriHandler.openUri(githubIssueUrl) }) {
-                    Icon(
-                        painter = painterResource(R.drawable.ic_github),
-                        contentDescription = stringResource(R.string.issue_report_github),
-                    )
-                }
-                IconButton(onClick = { uriHandler.openUri(telegramUrl) }) {
-                    Icon(
-                        painter = painterResource(R.drawable.ic_telegram),
-                        contentDescription = stringResource(R.string.issue_report_telegram),
-                    )
-                }
+            IconButton(onClick = { uriHandler.openUri(telegramUrl) }) {
+                Icon(
+                    painter = painterResource(R.drawable.ic_telegram),
+                    contentDescription = stringResource(R.string.issue_report_telegram),
+                )
             }
         }
     }
@@ -1527,3 +1560,120 @@ private fun WarningCardPreview() {
             onClick = {})
     }
 }
+
+
+@Composable
+private fun LiptonOverlayStatusCard() {
+    var mode by remember { mutableStateOf("checking") }
+    var modulesCount by rememberIntStateOfCompat(0)
+    var mountsCount by rememberIntStateOfCompat(0)
+    var targets by remember { mutableStateOf<List<String>>(emptyList()) }
+    var expanded by remember { mutableStateOf(false) }
+
+    LaunchedEffect(Unit) {
+        kotlinx.coroutines.withContext(kotlinx.coroutines.Dispatchers.IO) {
+            try {
+                val res = com.rifsxd.ksunext.ui.util.withNewRootShell(globalMnt = true) {
+                    newJob().add("cat /data/adb/ksu/.liptonsu_mount_status 2>/dev/null").to(ArrayList(), ArrayList()).exec()
+                }
+                val raw = res.out.joinToString("").trim()
+                if (raw.isNotEmpty()) {
+                    val obj = org.json.JSONObject(raw)
+                    mode = obj.optString("mode", "unknown")
+                    modulesCount = obj.optInt("modules", 0)
+                    mountsCount = obj.optInt("mounts", 0)
+                    val arr = obj.optJSONArray("targets")
+                    val list = mutableListOf<String>()
+                    if (arr != null) {
+                        for (i in 0 until arr.length()) {
+                            list.add(arr.optString(i))
+                        }
+                    }
+                    targets = list
+                } else {
+                    mode = "pending"
+                }
+            } catch (_: Throwable) {
+                mode = "pending"
+            }
+        }
+    }
+
+    val title = when (mode) {
+        "builtin_overlayfs" -> stringResource(R.string.overlay_status_title_builtin)
+        "metamodule" -> stringResource(R.string.overlay_status_title_metamodule)
+        "disabled" -> stringResource(R.string.overlay_status_title_disabled)
+        "checking" -> stringResource(R.string.overlay_status_title_checking)
+        else -> stringResource(R.string.overlay_status_title_pending)
+    }
+    val subtitle = when (mode) {
+        "builtin_overlayfs" -> if (mountsCount > 0) {
+            stringResource(R.string.overlay_status_sub_active, modulesCount, mountsCount)
+        } else {
+            stringResource(R.string.overlay_status_sub_ready)
+        }
+        "metamodule" -> stringResource(R.string.overlay_status_sub_metamodule)
+        "disabled" -> stringResource(R.string.overlay_status_sub_disabled)
+        "checking" -> stringResource(R.string.overlay_status_sub_checking)
+        else -> stringResource(R.string.overlay_status_sub_pending)
+    }
+    val accent = when (mode) {
+        "builtin_overlayfs" -> MaterialTheme.colorScheme.primary
+        "metamodule" -> MaterialTheme.colorScheme.tertiary
+        else -> MaterialTheme.colorScheme.onSurfaceVariant
+    }
+
+    Card(
+        modifier = Modifier
+            .fillMaxWidth()
+            .clickable(enabled = targets.isNotEmpty()) { expanded = !expanded }
+    ) {
+        Column(
+            modifier = Modifier
+                .fillMaxWidth()
+                .padding(horizontal = 20.dp, vertical = 16.dp),
+            verticalArrangement = Arrangement.spacedBy(6.dp)
+        ) {
+            Row(
+                verticalAlignment = Alignment.CenterVertically,
+                horizontalArrangement = Arrangement.spacedBy(12.dp)
+            ) {
+                Icon(
+                    imageVector = Icons.Filled.Layers,
+                    contentDescription = null,
+                    tint = accent
+                )
+                Column(modifier = Modifier.weight(1f)) {
+                    Text(
+                        text = title,
+                        style = MaterialTheme.typography.titleSmall,
+                        fontWeight = FontWeight.SemiBold,
+                        color = MaterialTheme.colorScheme.onSurface
+                    )
+                    Text(
+                        text = subtitle,
+                        style = MaterialTheme.typography.bodySmall,
+                        color = MaterialTheme.colorScheme.onSurfaceVariant
+                    )
+                }
+            }
+            AnimatedVisibility(visible = expanded && targets.isNotEmpty()) {
+                Column(
+                    modifier = Modifier.padding(top = 6.dp),
+                    verticalArrangement = Arrangement.spacedBy(2.dp)
+                ) {
+                    targets.forEach { t ->
+                        Text(
+                            text = "• $t",
+                            style = MaterialTheme.typography.labelSmall,
+                            color = MaterialTheme.colorScheme.onSurfaceVariant
+                        )
+                    }
+                }
+            }
+        }
+    }
+}
+
+@Composable
+private fun rememberIntStateOfCompat(initial: Int): androidx.compose.runtime.MutableIntState = remember { androidx.compose.runtime.mutableIntStateOf(initial) }

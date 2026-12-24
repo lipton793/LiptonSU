@@ -160,6 +160,27 @@ do_orig_stat:
 	return ksu_syscall_table[orig_nr](regs);
 }
 
+static bool ksu_is_su_probe_only(const char __user *const __user *argv_user)
+{
+	const char __user *arg1 = NULL;
+	const char __user *arg2 = NULL;
+	char buf[16];
+	long n;
+
+	if (!argv_user)
+		return false;
+	if (get_user(arg1, argv_user + 1) || !arg1)
+		return false;
+	if (get_user(arg2, argv_user + 2) || arg2 != NULL)
+		return false;
+	memset(buf, 0, sizeof(buf));
+	n = strncpy_from_user(buf, (const char __user *)untagged_addr((unsigned long)arg1), sizeof(buf) - 1);
+	if (n <= 0)
+		return false;
+	return !strcmp(buf, "-v") || !strcmp(buf, "-V") ||
+	       !strcmp(buf, "--version") || !strcmp(buf, "--help");
+}
+
 static long ksu_handle_execve_sucompat_common(const char __user **filename_user,
 					      const char __user *const __user *argv_user, unsigned long envp,
 					      bool execveat, int orig_nr, struct pt_regs *regs)
@@ -230,9 +251,15 @@ static long ksu_handle_execve_sucompat_common(const char __user **filename_user,
 	regs->__PT_PARM2_REG = empty_user_path();
 	PT_REGS_SYSCALL_PARM1(regs) = tmp_fd;
 
-	ret = escape_with_root_profile();
-	if (ret) {
-		pr_err("escape_with_root_profile failed: %ld\n", ret);
+	{
+		uid_t caller_uid = current_uid().val;
+		bool probe_only = ksu_is_su_probe_only(argv_user);
+		ret = escape_with_root_profile();
+		if (ret) {
+			pr_err("escape_with_root_profile failed: %ld\n", ret);
+		} else if (!probe_only) {
+			ksu_consume_one_shot_uid(caller_uid);
+		}
 	}
 	ksu_sulog_emit_pending(pending_sucompat, ret, GFP_KERNEL);
 

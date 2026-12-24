@@ -15,6 +15,8 @@ mod apk_sign;
 mod assets;
 mod boot_patch;
 #[cfg(target_os = "android")]
+mod builtin_mount;
+#[cfg(target_os = "android")]
 mod cli;
 #[cfg(not(target_os = "android"))]
 mod cli_non_android;
@@ -23,6 +25,26 @@ mod debug;
 mod defs;
 #[cfg(target_os = "android")]
 mod feature;
+#[cfg(target_os = "android")]
+mod flight_recorder;
+#[cfg(target_os = "android")]
+mod workbench;
+#[cfg(target_os = "android")]
+mod module_sets;
+#[cfg(target_os = "android")]
+mod lease;
+#[cfg(target_os = "android")]
+mod ledger;
+#[cfg(target_os = "android")]
+mod module_lab;
+#[cfg(target_os = "android")]
+mod bootloop_protect;
+#[cfg(target_os = "android")]
+mod id_checker;
+#[cfg(target_os = "android")]
+mod oneshot;
+#[cfg(target_os = "android")]
+mod module_rollback;
 mod feature_id;
 #[cfg(target_os = "android")]
 mod init_event;

@@ -614,6 +614,12 @@ fn handle_readable(fd: RawFd, writer: &mut DailyLogWriter) -> Result<ReadState> 
             }
 
             let payload = &buf[offset + size_of::<EventRecordHeader>()..offset + frame_len];
+            if header.record_type != KSU_EVENT_QUEUE_TYPE_DROPPED
+                && let Ok(event) = SulogEvent::parse(payload)
+                && matches!(event.event_type, 2 | 3)
+            {
+                crate::ledger::kernel_event(event.uid, event.pid, event.event_name(), &event.comm, event.retval);
+            }
             match format_record_line(header, payload) {
                 Ok(line) => {
                     write_log_line(writer, &line).context("failed to write sulog line")?;

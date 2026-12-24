@@ -43,4 +43,11 @@ config KSU_X86_PATCH_SYSCALL_DISPATCHER
 	  Dynamically patch x64's hardened syscall dispatcher to support syscall hooks. This is a
 	  replacement for a kernel source code patch, and is useful for x86_64 LKM mode.
 
+config KSU_SUSFS
+	bool "Built-in SuSFS root-hiding subsystem"
+	depends on KSU
+	default y
+	help
+	  Compile SuSFS directly into the kernel image (zero external LKM patching required).
+
 endmenu

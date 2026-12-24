@@ -223,8 +223,12 @@ static void __exit susfs_exit(void)
     SUSFS_LOGI("susfs_guard_lkm: exit\n");
 }
 
+#ifdef MODULE
 module_init(susfs_init);
 module_exit(susfs_exit);
+#else
+late_initcall(susfs_init);
+#endif
 MODULE_LICENSE("GPL");
 
 /* The VFS symbol namespace of this kernel's GKI builds.

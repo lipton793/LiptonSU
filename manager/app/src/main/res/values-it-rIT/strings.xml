@@ -376,4 +376,327 @@
   <string name="susfs_unload_in_progress">Unloading SUSFS LKM</string>
   <string name="susfs_unload_success">SUSFS LKM unloaded</string>
   <string name="susfs_unload_failed">Failed to unload SUSFS LKM</string>
+
+    <!-- LiptonSU Workbench localization. Automatic translation draft; keep indexed format arguments and technical terms. -->
+    <string name="workbench_completed" formatted="false">"Completato"</string>
+    <string name="workbench_not_completed" formatted="false">"Non completato"</string>
+    <string name="workbench_no_completion_confirmation" formatted="false">"Nessuna conferma di completamento"</string>
+    <string name="workbench_failed_to_check_result" formatted="false">"Impossibile controllare il risultato"</string>
+    <string name="workbench_configuration_accepted" formatted="false">"Configurazione accettata"</string>
+    <string name="workbench_previous_configuration_restored" formatted="false">"Configurazione precedente ripristinata"</string>
+    <string name="workbench_mounting" formatted="false">"Montaggio"</string>
+    <string name="workbench_unmount" formatted="false">"Smonta"</string>
+    <string name="workbench_system_properties" formatted="false">"Proprietà del sistema"</string>
+    <string name="workbench_android_settings" formatted="false">"Impostazioni Android"</string>
+    <string name="workbench_network_commands" formatted="false">"Comandi di rete"</string>
+    <string name="workbench_starting_su" formatted="false">"Avvio su"</string>
+    <string name="workbench_deleting_files" formatted="false">"Eliminazione di file"</string>
+    <string name="workbench_raw_writes" formatted="false">"Raw scrive"</string>
+    <string name="workbench_loading_a_kernel_module" formatted="false">"Caricamento di un modulo del kernel"</string>
+    <string name="workbench_selinux_changes" formatted="false">"SELinux cambia"</string>
+    <string name="workbench_dynamic_execution" formatted="false">"Esecuzione dinamica"</string>
+    <string name="workbench_files_changed_after_the_preview_the_task_was" formatted="false">"File modificati dopo l\'anteprima. L\'attività non è stata eseguita. Rivedi nuovamente le modifiche."</string>
+    <string name="workbench_the_files_have_already_changed_since_the_session" formatted="false">"I file sono già cambiati dalla sessione. Per evitare di sovrascrivere nuovi dati, il ripristino è stato annullato."</string>
+    <string name="workbench_the_liptonsu_service_update_is_incomplete_select_finish" formatted="false">"L\'aggiornamento del servizio LiptonSU è incompleto. Seleziona \"Termina aggiornamento\", quindi riprova."</string>
+    <string name="workbench_there_are_no_changes_to_revert_in_this" formatted="false">"Non ci sono modifiche da annullare in questa sessione."</string>
+    <string name="workbench_the_file_was_not_found_in_the_selected" formatted="false">"Il file non è stato trovato nella cartella di lavoro selezionata. Seleziona un file esistente o creane prima uno."</string>
+    <string name="workbench_required_isolation_could_not_be_established_on_this" formatted="false">"Impossibile stabilire l\'isolamento richiesto su questo dispositivo. L\'attività non è stata eseguita con root senza restrizioni. Consulta il rapporto per i dettagli."</string>
+    <string name="workbench_zip_data_failed_the_integrity_check_no_module" formatted="false">"I dati ZIP non hanno superato il controllo di integrità. Nessun file del modulo è stato eseguito. Scarica un\'altra copia dell\'archivio."</string>
+    <string name="workbench_zip_does_not_contain_a_valid_module_description" formatted="false">"ZIP non contiene una descrizione del modulo valida. Assicurarsi che sia selezionato l\'archivio di installazione del modulo e non l\'archivio sorgente."</string>
+    <string name="workbench_the_zip_contains_unsupported_paths_links_or_duplicate" formatted="false">"ZIP contiene percorsi, collegamenti o nomi duplicati non supportati. Il trattamento è stato rifiutato; nessun file è stato eseguito."</string>
+    <string name="workbench_the_task_has_timed_out_the_executor_is" formatted="false">"L\'attività è scaduta. L\'esecutore viene fermato; le modifiche già apportate vengono visualizzate nella cronologia."</string>
+    <string name="workbench_a_module_includes_custom_init_commands_this_version" formatted="false">"Un modulo include comandi di inizializzazione personalizzati. Questa versione non può commutare in modo sicuro i set di moduli che contengono tali comandi."</string>
+    <string name="workbench_first_complete_the_already_prepared_installation_update_or" formatted="false">"Innanzitutto, completare l\'installazione, l\'aggiornamento o la rimozione dei moduli già preparati."</string>
+    <string name="workbench_a_module_set_switch_is_already_scheduled_wait" formatted="false">"È già programmato uno scambio di set di moduli. Attendi il completamento o annulla il passaggio in sospeso."</string>
+    <string name="workbench_the_installed_modules_have_changed_reopen_the_module" formatted="false">"I moduli installati sono cambiati. Riaprire il set di moduli ed esaminarlo."</string>
+    <string name="workbench_storage_limit_reached_nothing_was_deleted_automatically_save" formatted="false">"Limite di archiviazione raggiunto. Niente è stato cancellato automaticamente; salvare la cronologia prima di archiviarla manualmente."</string>
+    <string name="workbench_the_file_was_created_outside_of_this_tool" formatted="false">"Il file è stato creato al di fuori di questo strumento e dispone di autorizzazioni non supportate. I suoi contenuti non sono cambiati."</string>
+    <string name="workbench_the_operation_was_not_completed">"L\'operazione non è stata completata. %1$s"</string>
+    <string name="workbench_no_time_specified" formatted="false">"Nessun orario specificato"</string>
+    <string name="workbench_file_does_not_exist" formatted="false">"Il file non esiste"</string>
+    <string name="workbench_empty_file" formatted="false">"File vuoto"</string>
+    <string name="workbench_collapse_content" formatted="false">"Comprimi il contenuto"</string>
+    <string name="workbench_show_in_full_characters">"Mostra per intero (%1$s caratteri)"</string>
+    <string name="workbench_error_code">"Codice errore %1$s"</string>
+    <string name="workbench_hide_technical_data" formatted="false">"Nascondi dati tecnici"</string>
+    <string name="workbench_technical_data" formatted="false">"Dati tecnici"</string>
+    <string name="workbench_before" formatted="false">"Prima"</string>
+    <string name="workbench_after" formatted="false">"Dopo"</string>
+    <string name="workbench_static_analysis_is_complete_the_module_itself_was" formatted="false">"L\'analisi statica è completata. Il modulo stesso non è stato eseguito."</string>
+    <string name="workbench_files_read_size_after_unpacking_mb">"File letti: %1$s. Dimensione dopo la decompressione: %2$s MB."</string>
+    <string name="workbench_archive_data_was_read_and_checked_for_zip" formatted="false">"✓ I dati di archivio sono stati letti e controllati per errori ZIP."</string>
+    <string name="workbench_no_overlapping_files_with_enabled_modules_were_found" formatted="false">"Nei controlli eseguiti non sono stati trovati file sovrapposti con moduli abilitati."</string>
+    <string name="workbench_overlapping_files_with_enabled_modules_review_them_before">"File sovrapposti con moduli abilitati: %1$s. Esaminarli prima dell\'installazione."</string>
+    <string name="workbench_this_is_not_a_guarantee_of_compatibility_or" formatted="false">"Questa non è una garanzia di compatibilità o una dichiarazione di sicurezza."</string>
+    <string name="workbench_save_report" formatted="false">"Salva rapporto"</string>
+    <string name="workbench_what_commands_were_found" formatted="false">"Quali comandi sono stati trovati"</string>
+    <string name="workbench_these_are_commands_in_the_text_of_the" formatted="false">"Si tratta di comandi nel testo degli script, non di azioni osservate o di un elenco di vulnerabilità."</string>
+    <string name="workbench_no_known_commands_found_unknown_methods_of_execution" formatted="false">"Nessun comando conosciuto trovato. Sono ancora possibili metodi di esecuzione sconosciuti."</string>
+    <string name="workbench_scripts_containing_variables_or_dynamic_constructs_their_results">"Script contenenti variabili o costrutti dinamici: %1$s. I loro risultati non sono stati valutati."</string>
+    <string name="workbench_contains_selinux_rules" formatted="false">"• Contiene le regole SELinux."</string>
+    <string name="workbench_contains_custom_init_commands" formatted="false">"• Contiene comandi di inizializzazione personalizzati."</string>
+    <string name="workbench_native_files" formatted="false">"File nativi: "</string>
+    <string name="workbench_hide_script_lines" formatted="false">"Nascondi le righe dello script"</string>
+    <string name="workbench_show_where_it_was_found" formatted="false">"Mostra dove è stato trovato"</string>
+    <string name="workbench_scripts_in_the_archive">"Script nell\'archivio: %1$s."</string>
+    <string name="workbench_overlapping_files" formatted="false">"File sovrapposti"</string>
+    <string name="workbench_enabled" formatted="false">"abilitato"</string>
+    <string name="workbench_disabled" formatted="false">"disabilitato"</string>
+    <string name="workbench_additional_file_overlaps_are_listed_in_the_full" formatted="false">"Ulteriori sovrapposizioni di file sono elencate nel rapporto completo."</string>
+    <string name="workbench_test_run" formatted="false">"Prova di funzionamento"</string>
+    <string name="workbench_the_module_includes_a_supported_test_only_that" formatted="false">"Il modulo include un test supportato. Solo quel test verrà eseguito in una cartella di lavoro vuota separata, senza accesso alla rete, esecuzione shell o installazione del modulo."</string>
+    <string name="workbench_run_isolated_test" formatted="false">"Esegui test isolato"</string>
+    <string name="workbench_only_static_analysis_is_available_for_this_zip" formatted="false">"Per questo ZIP è disponibile solo l\'analisi statica."</string>
+    <string name="workbench_ordinary_shell_scripts_require_an_android_environment_this" formatted="false">"Gli script ordinari shell richiedono un ambiente Android. Questo ambiente di test non li esegue."</string>
+    <string name="workbench_the_author_did_not_include_a_supported_lipton" formatted="false">"L\'autore non ha incluso un manifest di test lipton-lab.json supportato."</string>
+    <string name="workbench_the_attached_test_contains_unsupported_or_incorrect_operations" formatted="false">"Il test allegato contiene operazioni non supportate o errate."</string>
+    <string name="workbench_unrestricted_root_was_not_used_as_a_fallback" formatted="false">"root senza restrizioni non è stato utilizzato come fallback per l\'isolamento."</string>
+    <string name="workbench_games" formatted="false">"Giochi"</string>
+    <string name="workbench_report_saved" formatted="false">"Rapporto salvato."</string>
+    <string name="workbench_failed_to_save_report" formatted="false">"Impossibile salvare il rapporto."</string>
+    <string name="workbench_the_operation_finished_but_the_list_could_not" formatted="false">"L\'operazione è terminata, ma non è stato possibile aggiornare l\'elenco. Seleziona \"Aggiorna\"."</string>
+    <string name="workbench_unknown_error" formatted="false">"Errore sconosciuto"</string>
+    <string name="workbench_task_completed_the_result_is_saved_in_history" formatted="false">"Attività completata. Il risultato viene salvato nella cronologia."</string>
+    <string name="workbench_result_not_confirmed" formatted="false">"Risultato non confermato"</string>
+    <string name="workbench_cannot_communicate_with_lsud" formatted="false">"Impossibile comunicare con lsud"</string>
+    <string name="workbench_failed_to_read_history" formatted="false">"Impossibile leggere la cronologia"</string>
+    <string name="workbench_the_selected_file_could_not_be_opened" formatted="false">"Impossibile aprire il file selezionato"</string>
+    <string name="workbench_zip_size_exceeds_64_mb" formatted="false">"La dimensione ZIP supera i 64 MB"</string>
+    <string name="workbench_selected_zip" formatted="false">"Selezionato ZIP"</string>
+    <string name="workbench_failed_to_check_zip" formatted="false">"Impossibile controllare ZIP"</string>
+    <string name="workbench_back" formatted="false">"Indietro"</string>
+    <string name="workbench_updated" formatted="false">"Aggiornato."</string>
+    <string name="workbench_refresh" formatted="false">"Aggiorna"</string>
+    <string name="workbench_module_sets" formatted="false">"Set di moduli"</string>
+    <string name="workbench_tasks" formatted="false">"Compiti"</string>
+    <string name="workbench_check_zip" formatted="false">"Controllare ZIP"</string>
+    <string name="workbench_history" formatted="false">"Storia"</string>
+    <string name="workbench_could_not_complete_the_operation" formatted="false">"Impossibile completare l\'operazione"</string>
+    <string name="workbench_finish_updating_liptonsu" formatted="false">"Completa l\'aggiornamento LiptonSU"</string>
+    <string name="workbench_to_switch_sets_on_boot_the_installed_service" formatted="false">"Per cambiare set all\'avvio, il servizio installato deve corrispondere a questa build dell\'applicazione. Il kernel e i moduli non vengono flashati."</string>
+    <string name="workbench_service_has_been_updated_no_reboot_was_performed" formatted="false">"Il servizio è stato aggiornato. Non è stato eseguito alcun riavvio."</string>
+    <string name="workbench_finish_updating" formatted="false">"Termina l\'aggiornamento"</string>
+    <string name="workbench_recovery_needs_attention" formatted="false">"Il recupero richiede attenzione"</string>
+    <string name="workbench_previous_activation_has_not_been_fully_restored_the" formatted="false">"L\'attivazione precedente non è stata completamente ripristinata. L\'avvio degli script dei moduli è bloccato per non utilizzare un set parzialmente modificato."</string>
+    <string name="workbench_switchover_scheduled" formatted="false">"Passaggio pianificato"</string>
+    <string name="workbench_the_module_set_is_being_checked_during_boot" formatted="false">"Il set di moduli viene controllato durante l\'avvio"</string>
+    <string name="workbench_module_set" formatted="false">"Insieme di moduli"</string>
+    <string name="workbench_the_app_does_not_reboot_your_phone_an" formatted="false">"L\'app non riavvia il telefono. Se il demone può essere avviato, viene eseguito il rollback di un\'attivazione non confermata all\'avvio successivo."</string>
+    <string name="workbench_delayed_switching_cancelled" formatted="false">"Commutazione ritardata annullata."</string>
+    <string name="workbench_cancel_switching" formatted="false">"Annulla la commutazione"</string>
+    <string name="workbench_select_set" formatted="false">"Selezionare l\'impostazione"</string>
+    <string name="workbench_work" formatted="false">"Lavoro"</string>
+    <string name="workbench_no_modules" formatted="false">"Nessun modulo"</string>
+    <string name="workbench_select_modules_for_the_next_boot_module_data" formatted="false">"Selezionare i moduli per l\'avvio successivo. I dati del modulo non vengono eliminati né ripristinati."</string>
+    <string name="workbench_there_are_no_installed_modules_yet" formatted="false">"Non ci sono ancora moduli installati."</string>
+    <string name="workbench_currently_enabled" formatted="false">"Attualmente abilitato"</string>
+    <string name="workbench_currently_disabled" formatted="false">"Attualmente disabilitato"</string>
+    <string name="workbench_set_name" formatted="false">"Imposta il nome"</string>
+    <string name="workbench_will_be_enabled_disabled">"Sarà abilitato: %1$s · disabilitato: %2$s"</string>
+    <string name="workbench_apply_after_next_reboot">"Applicare \"%1$s\" al prossimo riavvio?\n\n"</string>
+    <string name="workbench_enable">"Abilita: %1$s\n"</string>
+    <string name="workbench_disable">"Disabilita: %1$s\n"</string>
+    <string name="workbench_the_states_of_the_modules_will_not_change" formatted="false">"Gli stati dei moduli non cambieranno.\n"</string>
+    <string name="workbench_reboot_manually_when_ready_rollback_restores_enable_disable" formatted="false">"\nRiavvia manualmente quando sei pronto. Il rollback ripristina i flag di abilitazione/disabilitazione, non le scritture arbitrarie effettuate dai moduli."</string>
+    <string name="workbench_the_set_is_saved_and_scheduled_the_phone" formatted="false">"Il set viene salvato e programmato. Il telefono non si è riavviato."</string>
+    <string name="workbench_apply_after_reboot" formatted="false">"Applica dopo il riavvio"</string>
+    <string name="workbench_module_set_saved_nothing_has_been_switched" formatted="false">"Set di moduli salvato. Non è stato cambiato nulla."</string>
+    <string name="workbench_save_only" formatted="false">"Solo salvataggio"</string>
+    <string name="workbench_saved_module_sets" formatted="false">"Set di moduli salvati"</string>
+    <string name="workbench_modules">"%1$s · moduli: %2$s"</string>
+    <string name="workbench_root_access_only_for_the_selected_task" formatted="false">"Accesso root solo per l\'attività selezionata"</string>
+    <string name="workbench_works_only_with_files_in_a_managed_working" formatted="false">"Funziona solo con i file in una cartella di lavoro gestita. Nessuna esecuzione shell, accesso alla rete, montaggio o processi secondari. Le directory di sistema e i dati di altre app non vengono esposti."</string>
+    <string name="workbench_isolation_test_passed_a_separate_worker_created_read" formatted="false">"Test di isolamento superato: un lavoratore separato ha creato, letto e rimosso il relativo file di test. Questo non testa i normali moduli shell."</string>
+    <string name="workbench_check_the_isolation_on_this_phone" formatted="false">"Controlla l\'isolamento su questo telefono"</string>
+    <string name="workbench_the_test_uses_only_its_temporary_file_in" formatted="false">"Il test utilizza solo il file temporaneo in una cartella di lavoro separata."</string>
+    <string name="workbench_personal_folder" formatted="false">"Cartella personale"</string>
+    <string name="workbench_working_folder_a_new_folder_will_be_created">"Cartella di lavoro: %1$s. Dopo la conferma verrà creata una nuova cartella."</string>
+    <string name="workbench_hide_folder_setting" formatted="false">"Nascondi l\'impostazione della cartella"</string>
+    <string name="workbench_another_working_folder" formatted="false">"Un\'altra cartella di lavoro"</string>
+    <string name="workbench_new_folder_name" formatted="false">"Nuovo nome della cartella"</string>
+    <string name="workbench_use_latin_letters_numbers_and_hyphens_other_apps" formatted="false">"Utilizza lettere latine, numeri e trattini. Le cartelle di altre app non vengono esposte."</string>
+    <string name="workbench_select_file_from_folder" formatted="false">"Seleziona il file dalla cartella"</string>
+    <string name="workbench_the_folder_is_empty_or_has_not_yet" formatted="false">"La cartella è vuota o non è stata ancora creata."</string>
+    <string name="workbench_some_files_are_of_unsupported_file_type_size" formatted="false">"Alcuni file presentano tipi, dimensioni o autorizzazioni non supportati. L\'applicazione non li modifica automaticamente."</string>
+    <string name="workbench_bytes">"%1$s · %2$s byte"</string>
+    <string name="workbench_write" formatted="false">"Scrivi"</string>
+    <string name="workbench_read" formatted="false">"Leggi"</string>
+    <string name="workbench_delete" formatted="false">"Elimina"</string>
+    <string name="workbench_file_name" formatted="false">"Nome del file"</string>
+    <string name="workbench_new_content" formatted="false">"Nuovi contenuti"</string>
+    <string name="workbench_16384_bytes">"%1$s / 16384 byte"</string>
+    <string name="workbench_time_limit" formatted="false">"Limite di tempo"</string>
+    <string name="workbench_s">"%1$s s"</string>
+    <string name="workbench_review_task" formatted="false">"Attività di revisione"</string>
+    <string name="workbench_check_and_execute" formatted="false">"Controlla ed esegui"</string>
+    <string name="workbench_nothing_runs_until_you_confirm_expiry_does_not" formatted="false">"Non viene eseguito nulla finché non confermi. La scadenza non annulla le scritture già completate."</string>
+    <string name="workbench_the_session_has_been_saved_in_history" formatted="false">"La sessione è stata salvata nella cronologia."</string>
+    <string name="workbench_written_bytes">"Scritto: %1$s · %2$s byte"</string>
+    <string name="workbench_delete_2">"Elimina: %1$s"</string>
+    <string name="workbench_open_history" formatted="false">"Apri la cronologia"</string>
+    <string name="workbench_check_module_before_installation" formatted="false">"Controllare il modulo prima dell\'installazione"</string>
+    <string name="workbench_choose_a_zip_the_app_checks_its_archive" formatted="false">"Scegli un ZIP. L\'app controlla i dati di archivio, cerca comandi di script noti e confronta i file sovrapposti."</string>
+    <string name="workbench_select_zip" formatted="false">"Selezionare ZIP"</string>
+    <string name="workbench_select_another_zip" formatted="false">"Selezionare un altro ZIP"</string>
+    <string name="workbench_to_retest_select_zip_again" formatted="false">"Per ripetere il test, selezionare nuovamente ZIP."</string>
+    <string name="workbench_run_only_the_attached_test_in_a_new" formatted="false">"Eseguire solo il test allegato in una nuova cartella isolata? Il modulo non verrà installato, i suoi script shell non verranno eseguiti."</string>
+    <string name="workbench_technical_data_2" formatted="false">"\n\nDati tecnici\n"</string>
+    <string name="workbench_history_of_root_operations" formatted="false">"Cronologia delle operazioni root"</string>
+    <string name="workbench_managed_tasks_and_available_root_grant_events_appear" formatted="false">"Le attività gestite e gli eventi di concessione root disponibili vengono visualizzati qui. Questo non tiene traccia di ogni azione delle normali app root."</string>
+    <string name="workbench_load_history" formatted="false">"Carica la cronologia"</string>
+    <string name="workbench_sessions">"Sessioni: %1$s"</string>
+    <string name="workbench_save_history" formatted="false">"Salva la cronologia"</string>
+    <string name="workbench_exports_a_list_of_sessions_not_a_backup" formatted="false">"Esporta un elenco di sessioni, non un backup di tutti i file. Il contenuto di una modifica specifica può essere salvato dalla sua scheda."</string>
+    <string name="workbench_no_tasks_yet_the_result_of_the_first" formatted="false">"Ancora nessuna attività. Il risultato della prima attività completata verrà visualizzato qui automaticamente."</string>
+    <string name="workbench_folder_operations">"Cartella: %1$s · operazioni: %2$s"</string>
+    <string name="workbench_module_label">"Etichetta del modulo: %1$s"</string>
+    <string name="workbench_task_label">"Etichetta attività: %1$s"</string>
+    <string name="workbench_these_changes_have_already_been_undone" formatted="false">"Queste modifiche sono già state annullate."</string>
+    <string name="workbench_nothing_to_undo_file_contents_did_not_change" formatted="false">"Niente da annullare: il contenuto del file non è cambiato."</string>
+    <string name="workbench_the_files_changed_later_automatic_rollback_is_not" formatted="false">"I file sono cambiati in seguito. Il rollback automatico non è disponibile."</string>
+    <string name="workbench_no_full_snapshot_of_the_result_automatic_rollback" formatted="false">"Nessuna istantanea completa del risultato. Il rollback automatico non è disponibile."</string>
+    <string name="workbench_supported_changes_can_be_reverted" formatted="false">"Le modifiche supportate possono essere annullate."</string>
+    <string name="workbench_what_has_changed" formatted="false">"Cosa è cambiato"</string>
+    <string name="workbench_restore_preview" formatted="false">"Ripristina l\'anteprima"</string>
+    <string name="workbench_revert_changes" formatted="false">"Annulla le modifiche"</string>
+    <string name="workbench_show_more_now_of">"Mostra di più · ora %1$s di %2$s"</string>
+    <string name="workbench_root_grants_kernel_events" formatted="false">"Root concede · eventi del kernel"</string>
+    <string name="workbench_pid_code">"%1$s · PID %2$s · codice %3$s"</string>
+    <string name="workbench_kernel_events_require_the_existing_sulog_feature_the" formatted="false">"Gli eventi del kernel richiedono la funzionalità sulog esistente. L\'app non lo abilita a tua insaputa."</string>
+    <string name="workbench_working_folder">"Cartella di lavoro: %1$s"</string>
+    <string name="workbench_a_new_empty_working_folder_will_be_created" formatted="false">"Verrà creata una nuova cartella di lavoro vuota."</string>
+    <string name="workbench_now" formatted="false">"Ora"</string>
+    <string name="workbench_restore" formatted="false">"Ripristina"</string>
+    <string name="workbench_the_file_will_be_read">"Verrà letto il file \"%1$s\"."</string>
+    <string name="workbench_planned" formatted="false">"Pianificato"</string>
+    <string name="workbench_time_limit_s_no_network_shell_execution_or">"Limite di tempo: %1$s s. Nessuna rete, esecuzione shell o processi secondari."</string>
+    <string name="workbench_files_are_checked_again_before_writing_changes_made" formatted="false">"I file vengono nuovamente controllati prima della scrittura. Le modifiche apportate dopo l\'anteprima non verranno sovrascritte."</string>
+    <string name="workbench_restore_2" formatted="false">"Ripristina"</string>
+    <string name="workbench_execute" formatted="false">"Esegui"</string>
+    <string name="workbench_cancel" formatted="false">"Annulla"</string>
+    <string name="workbench_what_happened" formatted="false">"Cosa è successo"</string>
+    <string name="workbench_no_file_content_changes_were_recorded" formatted="false">"Non è stata registrata alcuna modifica al contenuto del file."</string>
+    <string name="workbench_there_is_no_confirmed_result_for">"Nessun risultato confermato per %1$s."</string>
+    <string name="workbench_liptonsu_session_information" formatted="false">"LiptonSU · informazioni sulla sessione\n"</string>
+    <string name="workbench_save_change_details" formatted="false">"Salva i dettagli della modifica"</string>
+    <string name="workbench_close" formatted="false">"Chiudi"</string>
+    <string name="workbench_confirmation" formatted="false">"Conferma"</string>
+    <string name="workbench_continue" formatted="false">"Continua"</string>
+    <string name="workbench_liptonsu_checking_module">"LiptonSU · controllo del modulo %1$s"</string>
+    <string name="workbench_the_module_was_not_executed_or_installed" formatted="false">"Il modulo non è stato eseguito o installato."</string>
+    <string name="workbench_files_size_bytes">"File: %1$s; dimensione: %2$s byte."</string>
+    <string name="workbench_commands_found_by_heuristics_not_observed_actions" formatted="false">"Comandi trovati dall\'euristica, azioni non osservate:"</string>
+    <string name="workbench_overlapping_files_2">"File sovrapposti: %1$s."</string>
+    <string name="workbench_a_supported_isolated_test_is_available" formatted="false">"È disponibile un test isolato supportato."</string>
+    <string name="workbench_a_full_trial_run_of_this_module_is" formatted="false">"Una prova completa di questo modulo non è supportata."</string>
+    <string name="workbench_liptonsu_history_of_managed_root_tasks" formatted="false">"LiptonSU · cronologia delle attività root gestite"</string>
+    <string name="workbench_this_is_not_a_complete_log_of_all" formatted="false">"Questo non è un registro completo di tutte le modifiche Android."</string>
+    <string name="workbench_folder_session">"Cartella: %1$s; sessione: %2$s"</string>
+    <string name="flight_recorder_general_script" formatted="false">"Scrittura generale"</string>
+    <string name="flight_recorder_script_started">"%1$s: script avviato%2$s"</string>
+    <string name="flight_recorder_background_launch_completion_was_not_tracked">"%1$s: avvio in background%2$s; il completamento non è stato monitorato"</string>
+    <string name="flight_recorder_script_exited">"%1$s: script terminato · %2$s"</string>
+    <string name="flight_recorder_launch_or_wait_error">"%1$s: errore di avvio o attesa · %2$s"</string>
+    <string name="flight_recorder_timed_out_this_does_not_confirm_that_the">"%1$s: scaduto; questo non conferma che lo script si sia fermato"</string>
+    <string name="flight_recorder_stage_error">"Errore di fase %1$s · %2$s"</string>
+    <string name="flight_recorder_stage">"Fase %1$s: "</string>
+    <string name="flight_recorder_new_processes">"nuovi processi %1$s, "</string>
+    <string name="flight_recorder_mounts_added">"montature aggiunte %1$s, "</string>
+    <string name="flight_recorder_removed">"ha rimosso %1$s."</string>
+    <string name="flight_recorder_this_is_a_general_snapshot_not_proof_of" formatted="false">"\nQuesta è un\'istantanea generale, non una prova delle azioni di un modulo specifico."</string>
+    <string name="flight_recorder_added" formatted="false">"Aggiunto"</string>
+    <string name="flight_recorder_removed_2" formatted="false">"Rimosso"</string>
+    <string name="flight_recorder_limited_task_started_folder">"Attività limitata avviata · cartella %1$s"</string>
+    <string name="flight_recorder_limited_task_ended">"Attività limitata terminata %1$s"</string>
+    <string name="flight_recorder_module_set">"Set di moduli: %1$s"</string>
+    <string name="flight_recorder_module_set_switch_scheduled" formatted="false">"Cambio set-modulo programmato"</string>
+    <string name="flight_recorder_workbench_event">"Evento Workbench · %1$s"</string>
+    <string name="flight_recorder_log_unavailable_perhaps_the_daemon_has_not_yet" formatted="false">"Registro non disponibile. Forse il demone non è stato ancora aggiornato."</string>
+    <string name="flight_recorder_failed_to_read_log" formatted="false">"Impossibile leggere il registro"</string>
+    <string name="flight_recorder_what_the_modules_did" formatted="false">"Cosa hanno fatto i moduli"</string>
+    <string name="flight_recorder_script_launches_errors_and_boot_observations_recording_is" formatted="false">"Avvii di script, errori e osservazioni di avvio. La registrazione è opzionale e non cattura ogni azione del modulo."</string>
+    <string name="flight_recorder_reading" formatted="false">"Lettura..."</string>
+    <string name="flight_recorder_recording_enabled" formatted="false">"Registrazione abilitata"</string>
+    <string name="flight_recorder_recording_disabled" formatted="false">"Registrazione disabilitata"</string>
+    <string name="flight_recorder_events">"%1$s · eventi: %2$s"</string>
+    <string name="flight_recorder_log_unavailable" formatted="false">"Registro non disponibile"</string>
+    <string name="flight_recorder_failed_to_change_recording_setting" formatted="false">"Impossibile modificare le impostazioni di registrazione"</string>
+    <string name="flight_recorder_see_what_happened" formatted="false">"Guarda cosa è successo"</string>
+    <string name="flight_recorder_what_happened" formatted="false">"Cosa è successo"</string>
+    <string name="flight_recorder_these_are_available_observations_not_complete_change_tracing" formatted="false">"Queste sono osservazioni disponibili, non il tracciamento completo delle modifiche. L\'elenco può includere eventi di diversi avviamenti."</string>
+    <string name="flight_recorder_no_events_yet_enable_recording_to_capture_future" formatted="false">"Ancora nessun evento. Abilita la registrazione per acquisire operazioni future e fasi di avvio."</string>
+    <string name="flight_recorder_the_last_50_events_are_shown_the_rest" formatted="false">"Vengono visualizzati gli ultimi 50 eventi. Il resto può essere salvato in un rapporto."</string>
+    <string name="flight_recorder_liptonsu_module_monitoring_not_a_complete_log_of" formatted="false">"LiptonSU · monitoraggio del modulo\nNon un registro completo di tutte le modifiche.\n\n"</string>
+    <string name="workbench_liptonsu_tools" formatted="false">"LiptonSU strumenti"</string>
+    <string name="settings_theme_style" formatted="false">Stile tema</string>
+    <string name="theme_material3_expressive" formatted="false">Material 3 Expressive</string>
+    <string name="theme_material3_summary" formatted="false">Colori dinamici del dispositivo e forme espressive</string>
+    <string name="theme_liquid_glass" formatted="false">Liquid Glass</string>
+    <string name="theme_glass_summary" formatted="false">Vetro satinato sfocato dal vivo con accento di sistema</string>
+    <string name="theme_miui" formatted="false">MIUI / HyperOS</string>
+    <string name="theme_miui_summary" formatted="false">Schede piatte raggruppate e barra inferiore MIUI</string>
+    <string name="workbench_title">Strumenti</string>
+    <string name="overlay_status_title_builtin" formatted="false">OverlayFS integrato LiptonSU</string>
+    <string name="overlay_status_title_metamodule" formatted="false">Metamodulo esterno attivo</string>
+    <string name="overlay_status_title_disabled" formatted="false">OverlayFS integrato disattivato</string>
+    <string name="overlay_status_title_checking" formatted="false">Controllo OverlayFS…</string>
+    <string name="overlay_status_title_pending" formatted="false">OverlayFS integrato (aggiornamento richiesto)</string>
+    <string name="overlay_status_sub_active">Attivo • %1$d modulo/i, %2$d mount — senza meta-overlayfs</string>
+    <string name="overlay_status_sub_ready" formatted="false">Pronto • Nessun modulo overlay da montare</string>
+    <string name="overlay_status_sub_metamodule" formatted="false">Gestito dal metamodulo installato</string>
+    <string name="overlay_status_sub_disabled" formatted="false">Disattivato tramite /data/adb/ksu/.disable_builtin_mount</string>
+    <string name="overlay_status_sub_checking" formatted="false">Lettura stato di montaggio…</string>
+    <string name="overlay_status_sub_pending" formatted="false">Apri Strumenti LiptonSU e completa l\'aggiornamento</string>
+    <string name="flight_recorder_clear" formatted="false">Cancella registro</string>
+    <string name="flight_recorder_cleared" formatted="false">Registro cancellato</string>
+    <string name="flight_recorder_toggled_on" formatted="false">Registrazione attivata</string>
+    <string name="flight_recorder_root_event">Evento root: %1$s · PID %2$d</string>
+    <string name="workbench_delete_set" formatted="false">Elimina set</string>
+    <string name="workbench_set_deleted" formatted="false">Set di moduli eliminato</string>
+    <string name="workbench_contains_symlinks">Contiene %1$d collegamento/i simbolico/i (test isolato disattivato).</string>
+    <string name="theme_style_miui">HyperOS / MIUI</string>
+    <string name="theme_style_miui_summary">Pure black/light surfaces, glowing Security shield, 2x2 bento &amp; colourful badges</string>
+    <string name="hyper_tile_active">Attivo</string>
+    <string name="hyper_tile_builtin">Integrato</string>
+    <string name="wb_tab_guard">Protezione</string>
+    <string name="wb_tab_verify">Verifica</string>
+    <string name="wb_tab_rollback">Ripristino</string>
+    <string name="wb_daemon_sync_needed">Update lsud boot binary to activate changes</string>
+    <string name="wb_bp_status_line">Failed boots: %1$d / %2$d</string>
+    <string name="wb_bp_quarantined">Quarantined modules: %1$s</string>
+    <string name="wb_bp_restore_btn">Restore modules</string>
+    <string name="wb_bp_restored">Quarantined modules re-enabled</string>
+    <string name="wb_bp_mode_smart">Smart isolate</string>
+    <string name="wb_bp_mode_all">Disable all</string>
+    <string name="wb_bp_threshold">Boot threshold</string>
+    <string name="wb_bp_timeout">Watchdog timeout</string>
+    <string name="wb_oneshot_sub">Grant root once, then revoke automatically</string>
+    <string name="wb_oneshot_grant_btn">Concedi 1x</string>
+    <string name="wb_idcheck_sub">SHA-256, CRC32, manifest, ELF ABI &amp; script scan</string>
+    <string name="wb_idcheck_expected_hint">Expected SHA-256 (optional)</string>
+    <string name="wb_idcheck_pick_zip">Verifica ZIP</string>
+    <string name="wb_verdict_verified">Verified</string>
+    <string name="wb_verdict_clean">Clean</string>
+    <string name="wb_verdict_warning">Warning</string>
+    <string name="wb_verdict_failed">Failed</string>
+    <string name="wb_warn_author_changed">Author differs from installed module</string>
+    <string name="wb_warn_downgrade">Lower versionCode than installed module</string>
+    <string name="wb_installed_check_title">Installed modules integrity</string>
+    <string name="wb_check_btn">Verifica</string>
+    <string name="wb_baseline_btn">Save baseline</string>
+    <string name="wb_rollback_sub">Multi-version snapshots per module</string>
+    <string name="wb_snapshot_btn">Snapshot all</string>
+    <string name="wb_snapshot_saved">Snapshots updated</string>
+    <string name="wb_no_snapshots_yet">No saved versions yet</string>
+    <string name="wb_current_badge">Current</string>
+    <string name="wb_rollback_btn">Ripristina</string>
+    <string name="wb_rollback_staged_reboot">Rollback to %1$s staged for reboot</string>
+    <string name="workbench_no_modules_installed">No modules installed</string>
+    <string name="workbench_set_saved">Module set saved</string>
+    <string name="workbench_save_set">Save set</string>
+    <string name="workbench_done_the_set_will_activate_on_the">Set queued for next reboot</string>
+    <string name="workbench_apply_on_next_boot">Apply</string>
+    <string name="workbench_no_recorded_operations_yet">No recorded events yet</string>
+    <string name="workbench_changes_reverted">Changes reverted</string>
+    <string name="workbench_undo">Undo</string>
 </resources>

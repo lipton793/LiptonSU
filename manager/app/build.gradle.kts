@@ -25,6 +25,11 @@ apksign {
 android {
     namespace = "com.rifsxd.ksunext"
 
+    defaultConfig {
+        applicationId = "org.liptonkernel.su"
+        versionName = "lsud1.0b"
+    }
+
     buildTypes {
         release {
             isMinifyEnabled = true
@@ -47,6 +52,8 @@ android {
     packaging {
         jniLibs {
             useLegacyPackaging = true
+            // Do not ship a stale legacy ksud binary alongside the lsud daemon.
+            excludes += "**/libksud.so"
         }
         resources {
             // https://stackoverflow.com/a/58956288
@@ -68,7 +75,7 @@ android {
     applicationVariants.all {
         outputs.forEach {
             val output = it as BaseVariantOutputImpl
-            output.outputFileName = "KernelSU_Next_${managerVersionName}_${managerVersionCode}-$name.apk"
+            output.outputFileName = "LiptonSU_${managerVersionName}_${managerVersionCode}-$name.apk"
         }
         kotlin.sourceSets {
             getByName(name) {
@@ -156,5 +163,6 @@ dependencies {
     implementation(libs.lsposed.cxx)
 
     implementation(libs.mmrl.ui)
+    implementation(libs.haze)
     implementation("androidx.biometric:biometric:1.2.0-alpha05")
 }

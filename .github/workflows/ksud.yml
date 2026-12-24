@@ -106,4 +106,4 @@ jobs:
       uses: actions/upload-artifact@v7
       with:
         name: ksud-${{ inputs.target }}
-        path: userspace/ksud/target/**/release/ksud*
+        path: userspace/ksud/target/**/release/lsud*

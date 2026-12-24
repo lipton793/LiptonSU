@@ -1,5 +1,11 @@
 package com.rifsxd.ksunext.ui.screen
 
+import androidx.compose.ui.graphics.Color
+import com.rifsxd.ksunext.ui.theme.LocalUiThemeStyle
+import com.rifsxd.ksunext.ui.theme.UiThemeStyle
+
+import com.rifsxd.ksunext.ui.theme.StyleCard as Card
+
 import android.content.Context
 import androidx.compose.foundation.background
 import androidx.compose.foundation.clickable
@@ -19,7 +25,6 @@ import androidx.compose.runtime.*
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
-import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.input.nestedscroll.nestedScroll
 import androidx.compose.ui.platform.LocalContext
 import com.rifsxd.ksunext.ui.LocalNavBarEnabled
@@ -76,6 +81,7 @@ fun SuperUserScreen(navigator: DestinationsNavigator) {
     }
 
     Scaffold(
+        containerColor = if (LocalUiThemeStyle.current == UiThemeStyle.LIQUID_GLASS) Color.Transparent else MaterialTheme.colorScheme.background,
         topBar = {
             SearchAppBar(
                 title = {

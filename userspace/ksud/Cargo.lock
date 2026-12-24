@@ -987,47 +987,6 @@ dependencies = [
 ]
 
 [[package]]
-name = "ksud"
-version = "0.1.0"
-dependencies = [
- "android-bootimg",
- "android_logger",
- "anyhow",
- "base16ct",
- "bindgen",
- "chrono",
- "clap",
- "const_format",
- "derive-new",
- "encoding_rs",
- "env_logger",
- "extattr",
- "getopts",
- "humansize",
- "is_executable",
- "java-properties",
- "jwalk",
- "ksuinit",
- "libc",
- "log",
- "memmap2",
- "nom 8.0.0",
- "prop-rs-android",
- "regex-lite",
- "rust-embed",
- "rustix 1.1.4",
- "serde",
- "serde_json",
- "sha1",
- "sha256",
- "tempfile",
- "unicode-normalization",
- "which",
- "zip 8.5.0",
- "zip-extensions",
-]
-
-[[package]]
 name = "ksuinit"
 version = "2.0.0"
 dependencies = [
@@ -1120,6 +1079,47 @@ name = "log"
 version = "0.4.29"
 source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "5e5032e24019045c762d3c0f28f5b6b8bbf38563a65908389bf7978758920897"
+
+[[package]]
+name = "lsud"
+version = "0.1.0"
+dependencies = [
+ "android-bootimg",
+ "android_logger",
+ "anyhow",
+ "base16ct",
+ "bindgen",
+ "chrono",
+ "clap",
+ "const_format",
+ "derive-new",
+ "encoding_rs",
+ "env_logger",
+ "extattr",
+ "getopts",
+ "humansize",
+ "is_executable",
+ "java-properties",
+ "jwalk",
+ "ksuinit",
+ "libc",
+ "log",
+ "memmap2",
+ "nom 8.0.0",
+ "prop-rs-android",
+ "regex-lite",
+ "rust-embed",
+ "rustix 1.1.4",
+ "serde",
+ "serde_json",
+ "sha1",
+ "sha256",
+ "tempfile",
+ "unicode-normalization",
+ "which",
+ "zip 8.5.0",
+ "zip-extensions",
+]
 
 [[package]]
 name = "lz4"

@@ -23,6 +23,18 @@ struct Args {
 
 #[derive(clap::Subcommand, Debug)]
 enum Commands {
+    /// Transactional module sets and isolated declarative file tasks.
+    Workbench {
+        #[command(subcommand)]
+        command: WorkbenchCommand,
+    },
+    #[command(hide = true)]
+    WorkbenchWorker,
+    /// Opt-in, bounded module observations; not complete tracing or isolation.
+    FlightRecorder {
+        #[command(subcommand)]
+        command: FlightRecorderCommand,
+    },
     /// Manage KernelSU Next modules
     Module {
         #[command(subcommand)]
@@ -149,6 +161,60 @@ enum Commands {
         #[command(subcommand)]
         command: SusfsAction,
     },
+}
+
+#[derive(clap::Subcommand, Debug)]
+enum FlightRecorderCommand {
+    Enable,
+    Disable,
+    Report,
+    Clear,
+}
+
+#[derive(clap::Subcommand, Debug)]
+enum WorkbenchCommand {
+    Status,
+    DaemonSync,
+    SetSave { file: PathBuf },
+    SetDelete { id: String },
+    SetQueue { id: String },
+    SetCancel,
+    ScopeCreate { id: String },
+    ScopeInfo { id: String },
+    LeasePreview { file: PathBuf },
+    LeaseConfirmed { file: PathBuf },
+    IsolationTest,
+    Lease { file: PathBuf },
+    LabAnalyze { zip: PathBuf },
+    LabTrial { zip: PathBuf },
+    Ledger,
+    Session { id: String },
+    UndoPreview { id: String },
+    UndoApply { id: String },
+    BootloopStatus,
+    BootloopConfig { file: PathBuf },
+    BootloopRestore,
+    BootloopClear,
+    BootloopWatchdog,
+    IdcheckZip {
+        zip: PathBuf,
+        #[arg(long)]
+        expected: Option<String>,
+    },
+    IdcheckInstalled {
+        #[arg(long)]
+        id: Option<String>,
+    },
+    IdcheckBaseline,
+    OneshotStatus,
+    OneshotApps,
+    OneshotGrant { file: PathBuf },
+    OneshotRevoke { uid: i32 },
+    OneshotGuard { uid: i32, expires_ms: u64 },
+    RollbackList,
+    RollbackSnapshot,
+    RollbackRestore { id: String, seq: u64 },
+    RollbackDelete { id: String, seq: u64 },
 }
 
 #[derive(clap::Subcommand, Debug)]
@@ -582,6 +648,130 @@ pub fn run() -> Result<()> {
     log::info!("command: {:?}", cli.command);
 
     let result = match cli.command {
+        Commands::WorkbenchWorker => crate::lease::worker(),
+        Commands::Workbench { command } => {
+            let root = crate::workbench::root()?;
+            let sets = crate::module_sets::Sets::system();
+            let value = match command {
+                WorkbenchCommand::Status => {
+                    let mut scopes = Vec::new();
+                    if let std::result::Result::Ok(rd) = std::fs::read_dir(root.join("scopes")) {
+                        for entry in rd.flatten() {
+                            if entry.file_type().is_ok_and(|t| t.is_dir()) {
+                                scopes.push(entry.file_name().to_string_lossy().to_string());
+                            }
+                        }
+                    }
+                    let kpatch_ready = std::path::Path::new("/data/adb/ksu/bin/kpatch").is_file();
+                    serde_json::json!({
+                        "sets": sets.report().unwrap_or_else(|e| serde_json::json!({"error": e.to_string()})),
+                        "scopes": scopes,
+                        "bootloop": crate::bootloop_protect::status().unwrap_or_default(),
+                        "oneshot": crate::oneshot::status().unwrap_or_default(),
+                        "rollback": crate::module_rollback::list().unwrap_or_default(),
+                        "kpatch_ready": kpatch_ready,
+                        "workbench_revision": 3,
+                        "boot_daemon_ready": crate::workbench::boot_daemon_ready(),
+                        "daemon_version": "lsud1.0b"
+                    })
+                }
+                WorkbenchCommand::DaemonSync => {
+                    crate::utils::install(None)?;
+                    anyhow::ensure!(crate::workbench::boot_daemon_ready(), "Boot daemon still differs after installation");
+                    serde_json::json!({"boot_daemon_ready": true})
+                },
+                WorkbenchCommand::SetSave { file } => {
+                    let _guard = crate::workbench::lock(&root)?;
+                    sets.save(crate::workbench::load(&file)?)?;
+                    sets.report()?
+                }
+                WorkbenchCommand::SetDelete { id } => {
+                    let _guard = crate::workbench::lock(&root)?;
+                    sets.delete(&id)?;
+                    sets.report()?
+                }
+                WorkbenchCommand::SetQueue { id } => {
+                    let _guard = crate::workbench::lock(&root)?;
+                    anyhow::ensure!(crate::workbench::boot_daemon_ready(), "Boot daemon is outdated; finish daemon installation before queuing module sets");
+                    sets.queue(&id, &crate::workbench::boot_id()?)?;
+                    if let Err(error) = crate::workbench::event("module_set_queued", serde_json::json!({"id": id})) {
+                        log::warn!("Module set queued, but event metadata could not be stored: {error:#}");
+                    }
+                    sets.report()?
+                }
+                WorkbenchCommand::SetCancel => {
+                    let _guard = crate::workbench::lock(&root)?;
+                    sets.cancel(&crate::workbench::boot_id()?)?;
+                    sets.report()?
+                }
+                WorkbenchCommand::ScopeCreate { id } => {
+                    crate::lease::create_scope(&root, &id)?;
+                    serde_json::json!({"scope": id, "directory": root.join("scopes").join(id)})
+                }
+                WorkbenchCommand::ScopeInfo { id } => crate::lease::scope_info(&root, &id)?,
+                WorkbenchCommand::LeasePreview { file } => crate::lease::preview(&root, &crate::workbench::load(&file)?)?,
+                WorkbenchCommand::LeaseConfirmed { file } => {
+                    let approval: crate::ledger::ApprovedTask = crate::workbench::load(&file)?;
+                    approval.task.validate()?;
+                    crate::lease::create_scope(&root, &approval.task.scope)?;
+                    crate::ledger::run_approved(&root, approval)?
+                },
+                WorkbenchCommand::IsolationTest => {
+                    let task = crate::lease::isolation_test_task();
+                    let expected_before = task.changed_files().into_iter().map(|name| (name, None)).collect();
+                    crate::lease::create_scope(&root, &task.scope)?;
+                    crate::ledger::run_approved(&root, crate::ledger::ApprovedTask { task, expected_before })?
+                },
+                WorkbenchCommand::Lease { file } => {
+                    let task: crate::lease::Task = crate::workbench::load(&file)?;
+                    task.validate()?;
+                    crate::lease::create_scope(&root, &task.scope)?;
+                    crate::ledger::run(&root, task, None)?
+                },
+                WorkbenchCommand::LabAnalyze { zip } => crate::module_lab::analyze(&zip, std::path::Path::new(crate::defs::MODULE_DIR))?.report,
+                WorkbenchCommand::LabTrial { zip } => crate::module_lab::trial(&root, &zip, std::path::Path::new(crate::defs::MODULE_DIR))?,
+                WorkbenchCommand::Ledger => crate::ledger::report(&root)?,
+                WorkbenchCommand::Session { id } => crate::ledger::detail(&root, &id)?,
+                WorkbenchCommand::UndoPreview { id } => crate::ledger::preview(&root, &id)?,
+                WorkbenchCommand::UndoApply { id } => crate::ledger::undo(&root, &id)?,
+                WorkbenchCommand::BootloopStatus => crate::bootloop_protect::status()?,
+                WorkbenchCommand::BootloopConfig { file } => crate::bootloop_protect::configure_from_file(&file)?,
+                WorkbenchCommand::BootloopRestore => crate::bootloop_protect::restore_quarantined()?,
+                WorkbenchCommand::BootloopClear => crate::bootloop_protect::clear_quarantine()?,
+                WorkbenchCommand::BootloopWatchdog => {
+                    crate::bootloop_protect::run_watchdog_blocking()?;
+                    serde_json::json!({"ok": true})
+                }
+                WorkbenchCommand::IdcheckZip { zip, expected } => {
+                    crate::id_checker::verify_zip(&zip, expected.as_deref())?
+                }
+                WorkbenchCommand::IdcheckInstalled { id } => {
+                    crate::id_checker::check_installed(id.as_deref())?
+                }
+                WorkbenchCommand::IdcheckBaseline => crate::id_checker::snapshot_all_baselines()?,
+                WorkbenchCommand::OneshotStatus => crate::oneshot::status()?,
+                WorkbenchCommand::OneshotApps => {
+                    serde_json::json!({ "apps": crate::oneshot::list_candidate_apps() })
+                }
+                WorkbenchCommand::OneshotGrant { file } => crate::oneshot::grant_from_file(&file)?,
+                WorkbenchCommand::OneshotRevoke { uid } => crate::oneshot::revoke(uid)?,
+                WorkbenchCommand::OneshotGuard { uid, expires_ms } => {
+                    crate::oneshot::run_guard_blocking(uid, expires_ms)?;
+                    serde_json::json!({"ok": true})
+                }
+                WorkbenchCommand::RollbackList => crate::module_rollback::list()?,
+                WorkbenchCommand::RollbackSnapshot => crate::module_rollback::snapshot_all_installed()?,
+                WorkbenchCommand::RollbackRestore { id, seq } => {
+                    let _guard = crate::workbench::lock(&root)?;
+                    crate::module_rollback::restore_version(&id, seq)?
+                }
+                WorkbenchCommand::RollbackDelete { id, seq } => {
+                    let _guard = crate::workbench::lock(&root)?;
+                    crate::module_rollback::delete_version(&id, seq)?
+                }
+            };
+            crate::workbench::output(&value)
+        }
         Commands::PostFsData => init_event::on_post_fs_data(),
         Commands::BootCompleted => {
             init_event::on_boot_completed();
@@ -589,6 +779,12 @@ pub fn run() -> Result<()> {
         }
 
         Commands::Module { command } => {
+            let _transaction_guard = if matches!(&command,
+                Module::Install { .. } | Module::Restore { .. } | Module::Uninstall { .. }
+                | Module::Enable { .. } | Module::Disable { .. } | Module::Action { .. }
+            ) {
+                Some(crate::module_sets::mutation_guard()?)
+            } else { None };
             utils::switch_mnt_ns(1)?;
             match command {
                 Module::Install { zip } => module::install_module(&zip),
@@ -696,6 +892,12 @@ pub fn run() -> Result<()> {
                 }
             }
         }
+        Commands::FlightRecorder { command } => match command {
+            FlightRecorderCommand::Enable => crate::flight_recorder::set_enabled(true),
+            FlightRecorderCommand::Disable => crate::flight_recorder::set_enabled(false),
+            FlightRecorderCommand::Report => crate::flight_recorder::report(),
+            FlightRecorderCommand::Clear => crate::flight_recorder::clear(),
+        },
         Commands::Install { libadbroot } => utils::install(libadbroot),
         Commands::Unload => crate::unload::unload(),
         Commands::Uninstall { package_name } => utils::uninstall(&package_name),

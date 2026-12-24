@@ -116,7 +116,7 @@ object LocaleHelper {
         return supported.firstOrNull {
             it.toLanguageTag().equals(locale.toLanguageTag(), ignoreCase = true)
         } ?: supported.firstOrNull {
-            locale.country.isEmpty() && locale.script.isEmpty() && it.language == locale.language
+            it.language.equals(locale.language, ignoreCase = true)
         }
     }
 

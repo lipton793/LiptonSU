@@ -76,7 +76,9 @@ static const struct feature_entry enabled_features[] = {
 	/* First line, and deliberately not a CONFIG_* name: the caller has to be able to tell this
 	 * list apart from a built-in SUSFS's, whose features live in the kernel image and have a
 	 * different lifecycle (no load/unload, no /sys/module entry, no module parameters). */
+#ifdef MODULE
 	{ "SUSFS_LKM_MODULES\n",		NULL },
+#endif
 	{ "CONFIG_KSU_SUSFS_SUS_PATH\n",	sus_path_lsm_active },
 	{ "CONFIG_KSU_SUSFS_SUS_MOUNT\n",	NULL },
 	{ "CONFIG_KSU_SUSFS_SUS_KSTAT\n",	NULL },

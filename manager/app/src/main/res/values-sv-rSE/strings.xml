@@ -376,4 +376,327 @@
   <string name="susfs_unload_in_progress">Unloading SUSFS LKM</string>
   <string name="susfs_unload_success">SUSFS LKM unloaded</string>
   <string name="susfs_unload_failed">Failed to unload SUSFS LKM</string>
+
+    <!-- LiptonSU Workbench localization. Automatic translation draft; keep indexed format arguments and technical terms. -->
+    <string name="workbench_completed" formatted="false">"Avslutad"</string>
+    <string name="workbench_not_completed" formatted="false">"Ej klar"</string>
+    <string name="workbench_no_completion_confirmation" formatted="false">"Ingen slutförandebekräftelse"</string>
+    <string name="workbench_failed_to_check_result" formatted="false">"Det gick inte att kontrollera resultatet"</string>
+    <string name="workbench_configuration_accepted" formatted="false">"Konfiguration accepterad"</string>
+    <string name="workbench_previous_configuration_restored" formatted="false">"Tidigare konfiguration återställd"</string>
+    <string name="workbench_mounting" formatted="false">"Montering"</string>
+    <string name="workbench_unmount" formatted="false">"Avmontera"</string>
+    <string name="workbench_system_properties" formatted="false">"Systemegenskaper"</string>
+    <string name="workbench_android_settings" formatted="false">"Android-inställningar"</string>
+    <string name="workbench_network_commands" formatted="false">"Nätverkskommandon"</string>
+    <string name="workbench_starting_su" formatted="false">"Startar su"</string>
+    <string name="workbench_deleting_files" formatted="false">"Raderar filer"</string>
+    <string name="workbench_raw_writes" formatted="false">"Raw skriver"</string>
+    <string name="workbench_loading_a_kernel_module" formatted="false">"Laddar en kärnmodul"</string>
+    <string name="workbench_selinux_changes" formatted="false">"SELinux ändras"</string>
+    <string name="workbench_dynamic_execution" formatted="false">"Dynamiskt utförande"</string>
+    <string name="workbench_files_changed_after_the_preview_the_task_was" formatted="false">"Filerna ändrades efter förhandsgranskningen. Uppgiften kördes inte. Granska ändringarna igen."</string>
+    <string name="workbench_the_files_have_already_changed_since_the_session" formatted="false">"Filerna har redan ändrats sedan sessionen. Återställningen avbröts för att undvika att skriva över ny data."</string>
+    <string name="workbench_the_liptonsu_service_update_is_incomplete_select_finish" formatted="false">"Serviceuppdateringen LiptonSU är ofullständig. Välj \"Slutför uppdateringen\" och försök sedan igen."</string>
+    <string name="workbench_there_are_no_changes_to_revert_in_this" formatted="false">"Det finns inga ändringar att återställa i den här sessionen."</string>
+    <string name="workbench_the_file_was_not_found_in_the_selected" formatted="false">"Filen hittades inte i den valda arbetsmappen. Välj en befintlig fil eller skapa en först."</string>
+    <string name="workbench_required_isolation_could_not_be_established_on_this" formatted="false">"Krävd isolering kunde inte upprättas på den här enheten. Uppgiften kördes inte med obegränsad root. Se rapporten för detaljer."</string>
+    <string name="workbench_zip_data_failed_the_integrity_check_no_module" formatted="false">"ZIP-data misslyckades i integritetskontrollen. Inga modulfiler kördes. Ladda ner ytterligare en kopia av arkivet."</string>
+    <string name="workbench_zip_does_not_contain_a_valid_module_description" formatted="false">"ZIP innehåller ingen giltig modulbeskrivning. Se till att installationsarkivet för modulen är valt, och inte källarkivet."</string>
+    <string name="workbench_the_zip_contains_unsupported_paths_links_or_duplicate" formatted="false">"ZIP innehåller sökvägar, länkar eller dubbletter av namn som inte stöds. Bearbetning nekades; inga filer kördes."</string>
+    <string name="workbench_the_task_has_timed_out_the_executor_is" formatted="false">"Uppgiften har tagit timeout. Exekutorn stoppas; ändringar som redan gjorts visas i historiken."</string>
+    <string name="workbench_a_module_includes_custom_init_commands_this_version" formatted="false">"En modul innehåller anpassade init-kommandon. Denna version kan inte säkert byta moduluppsättningar som innehåller dessa kommandon."</string>
+    <string name="workbench_first_complete_the_already_prepared_installation_update_or" formatted="false">"Slutför först den redan förberedda installationen, uppdateringen eller borttagningen av moduler."</string>
+    <string name="workbench_a_module_set_switch_is_already_scheduled_wait" formatted="false">"En moduluppsättningsväxling är redan schemalagd. Vänta tills det är klart eller avbryt den väntande omkopplaren."</string>
+    <string name="workbench_the_installed_modules_have_changed_reopen_the_module" formatted="false">"De installerade modulerna har ändrats. Öppna moduluppsättningen igen och granska den."</string>
+    <string name="workbench_storage_limit_reached_nothing_was_deleted_automatically_save" formatted="false">"Lagringsgräns nådd. Ingenting raderades automatiskt; spara historik innan du arkiverar den manuellt."</string>
+    <string name="workbench_the_file_was_created_outside_of_this_tool" formatted="false">"Filen skapades utanför detta verktyg och har behörigheter som inte stöds. Dess innehåll har inte ändrats."</string>
+    <string name="workbench_the_operation_was_not_completed">"Operationen slutfördes inte. %1$s"</string>
+    <string name="workbench_no_time_specified" formatted="false">"Ingen tid angiven"</string>
+    <string name="workbench_file_does_not_exist" formatted="false">"Filen finns inte"</string>
+    <string name="workbench_empty_file" formatted="false">"Tom fil"</string>
+    <string name="workbench_collapse_content" formatted="false">"Komprimera innehåll"</string>
+    <string name="workbench_show_in_full_characters">"Visa i sin helhet (%1$s tecken)"</string>
+    <string name="workbench_error_code">"Felkod %1$s"</string>
+    <string name="workbench_hide_technical_data" formatted="false">"Dölj tekniska data"</string>
+    <string name="workbench_technical_data" formatted="false">"Tekniska data"</string>
+    <string name="workbench_before" formatted="false">"Förut"</string>
+    <string name="workbench_after" formatted="false">"Efter"</string>
+    <string name="workbench_static_analysis_is_complete_the_module_itself_was" formatted="false">"Statisk analys är klar. Modulen i sig kördes inte."</string>
+    <string name="workbench_files_read_size_after_unpacking_mb">"Lästa filer: %1$s. Storlek efter uppackning: %2$s MB."</string>
+    <string name="workbench_archive_data_was_read_and_checked_for_zip" formatted="false">"✓ Arkivdata lästes och kontrollerades för ZIP-fel."</string>
+    <string name="workbench_no_overlapping_files_with_enabled_modules_were_found" formatted="false">"Inga överlappande filer med aktiverade moduler hittades i de utförda kontrollerna."</string>
+    <string name="workbench_overlapping_files_with_enabled_modules_review_them_before">"Överlappande filer med aktiverade moduler: %1$s. Granska dem före installation."</string>
+    <string name="workbench_this_is_not_a_guarantee_of_compatibility_or" formatted="false">"Detta är inte en garanti för kompatibilitet eller ett säkerhetsförklaring."</string>
+    <string name="workbench_save_report" formatted="false">"Spara rapport"</string>
+    <string name="workbench_what_commands_were_found" formatted="false">"Vilka kommandon hittades"</string>
+    <string name="workbench_these_are_commands_in_the_text_of_the" formatted="false">"Dessa är kommandon i texten i skripten, inte observerade åtgärder eller en lista över sårbarheter."</string>
+    <string name="workbench_no_known_commands_found_unknown_methods_of_execution" formatted="false">"Inga kända kommandon hittades. Okända utförandemetoder är fortfarande möjliga."</string>
+    <string name="workbench_scripts_containing_variables_or_dynamic_constructs_their_results">"Skript som innehåller variabler eller dynamiska konstruktioner: %1$s. Deras resultat utvärderades inte."</string>
+    <string name="workbench_contains_selinux_rules" formatted="false">"• Innehåller SELinux-regler."</string>
+    <string name="workbench_contains_custom_init_commands" formatted="false">"• Innehåller anpassade init-kommandon."</string>
+    <string name="workbench_native_files" formatted="false">"Inbyggda filer: "</string>
+    <string name="workbench_hide_script_lines" formatted="false">"Dölj skriptrader"</string>
+    <string name="workbench_show_where_it_was_found" formatted="false">"Visa var den hittades"</string>
+    <string name="workbench_scripts_in_the_archive">"Skript i arkivet: %1$s."</string>
+    <string name="workbench_overlapping_files" formatted="false">"Överlappande filer"</string>
+    <string name="workbench_enabled" formatted="false">"aktiverad"</string>
+    <string name="workbench_disabled" formatted="false">"inaktiverad"</string>
+    <string name="workbench_additional_file_overlaps_are_listed_in_the_full" formatted="false">"Ytterligare filöverlappningar listas i den fullständiga rapporten."</string>
+    <string name="workbench_test_run" formatted="false">"Testkörning"</string>
+    <string name="workbench_the_module_includes_a_supported_test_only_that" formatted="false">"Modulen innehåller ett test som stöds. Endast det testet kommer att köras i en separat tom arbetsmapp, utan nätverksåtkomst, shell-körning eller modulinstallation."</string>
+    <string name="workbench_run_isolated_test" formatted="false">"Kör isolerat test"</string>
+    <string name="workbench_only_static_analysis_is_available_for_this_zip" formatted="false">"Endast statisk analys är tillgänglig för denna ZIP."</string>
+    <string name="workbench_ordinary_shell_scripts_require_an_android_environment_this" formatted="false">"Vanliga shell-skript kräver en Android-miljö. Den här testmiljön kör dem inte."</string>
+    <string name="workbench_the_author_did_not_include_a_supported_lipton" formatted="false">"Författaren inkluderade inte ett lipton-lab.json-testmanifest som stöds."</string>
+    <string name="workbench_the_attached_test_contains_unsupported_or_incorrect_operations" formatted="false">"Det bifogade testet innehåller operationer som inte stöds eller är felaktiga."</string>
+    <string name="workbench_unrestricted_root_was_not_used_as_a_fallback" formatted="false">"Obegränsad root användes inte som reserv för isolering."</string>
+    <string name="workbench_games" formatted="false">"Spel"</string>
+    <string name="workbench_report_saved" formatted="false">"Rapport sparad."</string>
+    <string name="workbench_failed_to_save_report" formatted="false">"Det gick inte att spara rapporten."</string>
+    <string name="workbench_the_operation_finished_but_the_list_could_not" formatted="false">"Operationen avslutades, men listan kunde inte uppdateras. Välj \"Uppdatera\"."</string>
+    <string name="workbench_unknown_error" formatted="false">"Okänt fel"</string>
+    <string name="workbench_task_completed_the_result_is_saved_in_history" formatted="false">"Uppgiften slutförd. Resultatet sparas i historiken."</string>
+    <string name="workbench_result_not_confirmed" formatted="false">"Resultat inte bekräftat"</string>
+    <string name="workbench_cannot_communicate_with_lsud" formatted="false">"Kan inte kommunicera med lsud"</string>
+    <string name="workbench_failed_to_read_history" formatted="false">"Det gick inte att läsa historiken"</string>
+    <string name="workbench_the_selected_file_could_not_be_opened" formatted="false">"Den valda filen kunde inte öppnas"</string>
+    <string name="workbench_zip_size_exceeds_64_mb" formatted="false">"ZIP storlek överstiger 64 MB"</string>
+    <string name="workbench_selected_zip" formatted="false">"Vald ZIP"</string>
+    <string name="workbench_failed_to_check_zip" formatted="false">"Det gick inte att kontrollera ZIP"</string>
+    <string name="workbench_back" formatted="false">"Tillbaka"</string>
+    <string name="workbench_updated" formatted="false">"Uppdaterad."</string>
+    <string name="workbench_refresh" formatted="false">"Uppdatera"</string>
+    <string name="workbench_module_sets" formatted="false">"Moduluppsättningar"</string>
+    <string name="workbench_tasks" formatted="false">"Uppgifter"</string>
+    <string name="workbench_check_zip" formatted="false">"Kontrollera ZIP"</string>
+    <string name="workbench_history" formatted="false">"Historik"</string>
+    <string name="workbench_could_not_complete_the_operation" formatted="false">"Kunde inte slutföra operationen"</string>
+    <string name="workbench_finish_updating_liptonsu" formatted="false">"Slutför uppdateringen av LiptonSU"</string>
+    <string name="workbench_to_switch_sets_on_boot_the_installed_service" formatted="false">"För att byta set vid uppstart måste den installerade tjänsten matcha den här applikationsbyggnaden. Kärnan och modulerna är inte flashade."</string>
+    <string name="workbench_service_has_been_updated_no_reboot_was_performed" formatted="false">"Tjänsten har uppdaterats. Ingen omstart utfördes."</string>
+    <string name="workbench_finish_updating" formatted="false">"Slutför uppdateringen"</string>
+    <string name="workbench_recovery_needs_attention" formatted="false">"Återhämtning kräver uppmärksamhet"</string>
+    <string name="workbench_previous_activation_has_not_been_fully_restored_the" formatted="false">"Tidigare aktivering har inte återställts helt. Lanseringen av modulskript är blockerad för att inte använda en delvis modifierad uppsättning."</string>
+    <string name="workbench_switchover_scheduled" formatted="false">"Övergång planerad"</string>
+    <string name="workbench_the_module_set_is_being_checked_during_boot" formatted="false">"Moduluppsättningen kontrolleras under uppstart"</string>
+    <string name="workbench_module_set" formatted="false">"Moduluppsättning"</string>
+    <string name="workbench_the_app_does_not_reboot_your_phone_an" formatted="false">"Appen startar inte om din telefon. En obekräftad aktivering rullas tillbaka vid en senare uppstart om demonen kan starta."</string>
+    <string name="workbench_delayed_switching_cancelled" formatted="false">"Fördröjd växling avbröts."</string>
+    <string name="workbench_cancel_switching" formatted="false">"Avbryt bytet"</string>
+    <string name="workbench_select_set" formatted="false">"Välj uppsättning"</string>
+    <string name="workbench_work" formatted="false">"Jobba"</string>
+    <string name="workbench_no_modules" formatted="false">"Inga moduler"</string>
+    <string name="workbench_select_modules_for_the_next_boot_module_data" formatted="false">"Välj moduler för nästa uppstart. Moduldata raderas eller återställs inte."</string>
+    <string name="workbench_there_are_no_installed_modules_yet" formatted="false">"Det finns inga installerade moduler ännu."</string>
+    <string name="workbench_currently_enabled" formatted="false">"Aktiverad för närvarande"</string>
+    <string name="workbench_currently_disabled" formatted="false">"För närvarande inaktiverad"</string>
+    <string name="workbench_set_name" formatted="false">"Ställ in namn"</string>
+    <string name="workbench_will_be_enabled_disabled">"Kommer att aktiveras: %1$s · inaktiverad: %2$s"</string>
+    <string name="workbench_apply_after_next_reboot">"Vill du använda \"%1$s\" efter nästa omstart?\n\n"</string>
+    <string name="workbench_enable">"Aktivera: %1$s\n"</string>
+    <string name="workbench_disable">"Inaktivera: %1$s\n"</string>
+    <string name="workbench_the_states_of_the_modules_will_not_change" formatted="false">"Tillstånden för modulerna kommer inte att ändras.\n"</string>
+    <string name="workbench_reboot_manually_when_ready_rollback_restores_enable_disable" formatted="false">"\nStarta om manuellt när du är klar. Återställning återställer aktivera/inaktivera flaggor, inte godtyckliga skrivningar gjorda av moduler."</string>
+    <string name="workbench_the_set_is_saved_and_scheduled_the_phone" formatted="false">"Uppsättningen sparas och schemaläggs. Telefonen startade inte om."</string>
+    <string name="workbench_apply_after_reboot" formatted="false">"Använd efter omstart"</string>
+    <string name="workbench_module_set_saved_nothing_has_been_switched" formatted="false">"Moduluppsättningen sparad. Ingenting har bytts."</string>
+    <string name="workbench_save_only" formatted="false">"Endast spara"</string>
+    <string name="workbench_saved_module_sets" formatted="false">"Sparade moduluppsättningar"</string>
+    <string name="workbench_modules">"%1$s · moduler: %2$s"</string>
+    <string name="workbench_root_access_only_for_the_selected_task" formatted="false">"Endast rotåtkomst för den valda uppgiften"</string>
+    <string name="workbench_works_only_with_files_in_a_managed_working" formatted="false">"Fungerar endast med filer i en hanterad arbetsmapp. Ingen shell exekvering, nätverksåtkomst, montering eller underordnade processer. Systemkataloger och andra appars data exponeras inte."</string>
+    <string name="workbench_isolation_test_passed_a_separate_worker_created_read" formatted="false">"Isoleringstest godkänt: en separat arbetare skapade, läste och tog bort sin testfil. Detta testar inte vanliga shell-moduler."</string>
+    <string name="workbench_check_the_isolation_on_this_phone" formatted="false">"Kontrollera isoleringen på den här telefonen"</string>
+    <string name="workbench_the_test_uses_only_its_temporary_file_in" formatted="false">"Testet använder bara sin temporära fil i en separat arbetsmapp."</string>
+    <string name="workbench_personal_folder" formatted="false">"Personlig mapp"</string>
+    <string name="workbench_working_folder_a_new_folder_will_be_created">"Arbetsmapp: %1$s. En ny mapp kommer att skapas efter bekräftelse."</string>
+    <string name="workbench_hide_folder_setting" formatted="false">"Dölj mappinställning"</string>
+    <string name="workbench_another_working_folder" formatted="false">"Ännu en arbetsmapp"</string>
+    <string name="workbench_new_folder_name" formatted="false">"Nytt mappnamn"</string>
+    <string name="workbench_use_latin_letters_numbers_and_hyphens_other_apps" formatted="false">"Använd latinska bokstäver, siffror och bindestreck. Andra appars mappar är inte exponerade."</string>
+    <string name="workbench_select_file_from_folder" formatted="false">"Välj fil från mapp"</string>
+    <string name="workbench_the_folder_is_empty_or_has_not_yet" formatted="false">"Mappen är tom eller har ännu inte skapats."</string>
+    <string name="workbench_some_files_are_of_unsupported_file_type_size" formatted="false">"Vissa filer är av filtyp, storlek eller behörighet som inte stöds. Applikationen ändrar dem inte automatiskt."</string>
+    <string name="workbench_bytes">"%1$s · %2$s byte"</string>
+    <string name="workbench_write" formatted="false">"Skriv"</string>
+    <string name="workbench_read" formatted="false">"Läs"</string>
+    <string name="workbench_delete" formatted="false">"Ta bort"</string>
+    <string name="workbench_file_name" formatted="false">"Filnamn"</string>
+    <string name="workbench_new_content" formatted="false">"Nytt innehåll"</string>
+    <string name="workbench_16384_bytes">"%1$s / 16384 byte"</string>
+    <string name="workbench_time_limit" formatted="false">"Tidsgräns"</string>
+    <string name="workbench_s">"%1$s s"</string>
+    <string name="workbench_review_task" formatted="false">"Granskningsuppgift"</string>
+    <string name="workbench_check_and_execute" formatted="false">"Kontrollera och kör"</string>
+    <string name="workbench_nothing_runs_until_you_confirm_expiry_does_not" formatted="false">"Inget körs förrän du bekräftar. Expiry ångrar inte skrivningar som redan har slutförts."</string>
+    <string name="workbench_the_session_has_been_saved_in_history" formatted="false">"Sessionen har sparats i historiken."</string>
+    <string name="workbench_written_bytes">"Skrivet: %1$s · %2$s byte"</string>
+    <string name="workbench_delete_2">"Ta bort: %1$s"</string>
+    <string name="workbench_open_history" formatted="false">"Öppna historik"</string>
+    <string name="workbench_check_module_before_installation" formatted="false">"Kontrollera modulen före installation"</string>
+    <string name="workbench_choose_a_zip_the_app_checks_its_archive" formatted="false">"Välj en ZIP. Appen kontrollerar sina arkivdata, letar efter kända skriptkommandon och jämför överlappande filer."</string>
+    <string name="workbench_select_zip" formatted="false">"Välj ZIP"</string>
+    <string name="workbench_select_another_zip" formatted="false">"Välj en annan ZIP"</string>
+    <string name="workbench_to_retest_select_zip_again" formatted="false">"För att testa igen, välj ZIP igen."</string>
+    <string name="workbench_run_only_the_attached_test_in_a_new" formatted="false">"Kör bara det bifogade testet i en ny isolerad mapp? Modulen kommer inte att installeras, dess shell-skript kommer inte att köras."</string>
+    <string name="workbench_technical_data_2" formatted="false">"\n\nTekniska data\n"</string>
+    <string name="workbench_history_of_root_operations" formatted="false">"Historik för root-operationer"</string>
+    <string name="workbench_managed_tasks_and_available_root_grant_events_appear" formatted="false">"Hanterade uppgifter och tillgängliga root-grant-händelser visas här. Detta spårar inte alla åtgärder i vanliga root-appar."</string>
+    <string name="workbench_load_history" formatted="false">"Laddningshistorik"</string>
+    <string name="workbench_sessions">"Sessioner: %1$s"</string>
+    <string name="workbench_save_history" formatted="false">"Spara historik"</string>
+    <string name="workbench_exports_a_list_of_sessions_not_a_backup" formatted="false">"Exporterar en lista med sessioner, inte en säkerhetskopia av alla filer. Innehållet i en specifik ändring kan sparas från dess kort."</string>
+    <string name="workbench_no_tasks_yet_the_result_of_the_first" formatted="false">"Inga uppgifter ännu. Resultatet av den första avslutade uppgiften visas här automatiskt."</string>
+    <string name="workbench_folder_operations">"Mapp: %1$s · operationer: %2$s"</string>
+    <string name="workbench_module_label">"Moduletikett: %1$s"</string>
+    <string name="workbench_task_label">"Uppgiftsetikett: %1$s"</string>
+    <string name="workbench_these_changes_have_already_been_undone" formatted="false">"Dessa ändringar har redan ångrats."</string>
+    <string name="workbench_nothing_to_undo_file_contents_did_not_change" formatted="false">"Inget att ångra: filinnehållet ändrades inte."</string>
+    <string name="workbench_the_files_changed_later_automatic_rollback_is_not" formatted="false">"Filerna ändrades senare. Automatisk återställning är inte tillgänglig."</string>
+    <string name="workbench_no_full_snapshot_of_the_result_automatic_rollback" formatted="false">"Ingen fullständig ögonblicksbild av resultatet. Automatisk återställning är inte tillgänglig."</string>
+    <string name="workbench_supported_changes_can_be_reverted" formatted="false">"Ändringar som stöds kan återställas."</string>
+    <string name="workbench_what_has_changed" formatted="false">"Vad har förändrats"</string>
+    <string name="workbench_restore_preview" formatted="false">"Återställ förhandsvisning"</string>
+    <string name="workbench_revert_changes" formatted="false">"Återställ ändringar"</string>
+    <string name="workbench_show_more_now_of">"Visa mer · nu %1$s av %2$s"</string>
+    <string name="workbench_root_grants_kernel_events" formatted="false">"Root grants · kärnhändelser"</string>
+    <string name="workbench_pid_code">"%1$s · PID %2$s · kod %3$s"</string>
+    <string name="workbench_kernel_events_require_the_existing_sulog_feature_the" formatted="false">"Kärnhändelser kräver den befintliga sulog-funktionen. Appen aktiverar det inte utan din vetskap."</string>
+    <string name="workbench_working_folder">"Arbetsmapp: %1$s"</string>
+    <string name="workbench_a_new_empty_working_folder_will_be_created" formatted="false">"En ny tom arbetsmapp kommer att skapas."</string>
+    <string name="workbench_now" formatted="false">"Nu"</string>
+    <string name="workbench_restore" formatted="false">"Återställ"</string>
+    <string name="workbench_the_file_will_be_read">"Filen \"%1$s\" kommer att läsas."</string>
+    <string name="workbench_planned" formatted="false">"Planerad"</string>
+    <string name="workbench_time_limit_s_no_network_shell_execution_or">"Tidsgräns: %1$s s. Inget nätverk, shell-körning eller underordnade processer."</string>
+    <string name="workbench_files_are_checked_again_before_writing_changes_made" formatted="false">"Filer kontrolleras igen innan de skrivs. Ändringar som görs efter förhandsgranskningen skrivs inte över."</string>
+    <string name="workbench_restore_2" formatted="false">"Återställ"</string>
+    <string name="workbench_execute" formatted="false">"Utför"</string>
+    <string name="workbench_cancel" formatted="false">"Avbryt"</string>
+    <string name="workbench_what_happened" formatted="false">"Vad hände"</string>
+    <string name="workbench_no_file_content_changes_were_recorded" formatted="false">"Inga ändringar av filinnehållet registrerades."</string>
+    <string name="workbench_there_is_no_confirmed_result_for">"Det finns inget bekräftat resultat för %1$s."</string>
+    <string name="workbench_liptonsu_session_information" formatted="false">"LiptonSU · sessionsinformation\n"</string>
+    <string name="workbench_save_change_details" formatted="false">"Spara ändringsinformation"</string>
+    <string name="workbench_close" formatted="false">"Stäng"</string>
+    <string name="workbench_confirmation" formatted="false">"Bekräftelse"</string>
+    <string name="workbench_continue" formatted="false">"Fortsätt"</string>
+    <string name="workbench_liptonsu_checking_module">"LiptonSU · kontrollmodul %1$s"</string>
+    <string name="workbench_the_module_was_not_executed_or_installed" formatted="false">"Modulen exekverades eller installerades inte."</string>
+    <string name="workbench_files_size_bytes">"Filer: %1$s; storlek: %2$s byte."</string>
+    <string name="workbench_commands_found_by_heuristics_not_observed_actions" formatted="false">"Kommandon hittade av heuristik, inte observerade åtgärder:"</string>
+    <string name="workbench_overlapping_files_2">"Överlappande filer: %1$s."</string>
+    <string name="workbench_a_supported_isolated_test_is_available" formatted="false">"Ett isolerat test som stöds är tillgängligt."</string>
+    <string name="workbench_a_full_trial_run_of_this_module_is" formatted="false">"En fullständig testkörning av denna modul stöds inte."</string>
+    <string name="workbench_liptonsu_history_of_managed_root_tasks" formatted="false">"LiptonSU · historik över hanterade root-uppgifter"</string>
+    <string name="workbench_this_is_not_a_complete_log_of_all" formatted="false">"Detta är inte en komplett logg över alla Android-ändringar."</string>
+    <string name="workbench_folder_session">"Mapp: %1$s; session: %2$s"</string>
+    <string name="flight_recorder_general_script" formatted="false">"Allmänt manus"</string>
+    <string name="flight_recorder_script_started">"%1$s: skriptet startade%2$s"</string>
+    <string name="flight_recorder_background_launch_completion_was_not_tracked">"%1$s: bakgrundsstart%2$s; slutförandet spårades inte"</string>
+    <string name="flight_recorder_script_exited">"%1$s: skriptet avslutat · %2$s"</string>
+    <string name="flight_recorder_launch_or_wait_error">"%1$s: start- eller väntafel · %2$s"</string>
+    <string name="flight_recorder_timed_out_this_does_not_confirm_that_the">"%1$s: timeout; detta bekräftar inte att skriptet har stoppats"</string>
+    <string name="flight_recorder_stage_error">"Stegfel %1$s · %2$s"</string>
+    <string name="flight_recorder_stage">"Steg %1$s: "</string>
+    <string name="flight_recorder_new_processes">"nya processer %1$s, "</string>
+    <string name="flight_recorder_mounts_added">"monteringar lades till %1$s, "</string>
+    <string name="flight_recorder_removed">"tog bort %1$s."</string>
+    <string name="flight_recorder_this_is_a_general_snapshot_not_proof_of" formatted="false">"\nDetta är en allmän ögonblicksbild, inte ett bevis på en specifik moduls åtgärder."</string>
+    <string name="flight_recorder_added" formatted="false">"Tillagd"</string>
+    <string name="flight_recorder_removed_2" formatted="false">"Borttagen"</string>
+    <string name="flight_recorder_limited_task_started_folder">"Begränsad uppgift startade · mappen %1$s"</string>
+    <string name="flight_recorder_limited_task_ended">"Begränsad uppgift avslutades %1$s"</string>
+    <string name="flight_recorder_module_set">"Moduluppsättning: %1$s"</string>
+    <string name="flight_recorder_module_set_switch_scheduled" formatted="false">"Moduluppsättningsväxel planerad"</string>
+    <string name="flight_recorder_workbench_event">"Workbench händelse · %1$s"</string>
+    <string name="flight_recorder_log_unavailable_perhaps_the_daemon_has_not_yet" formatted="false">"Loggen är inte tillgänglig. Demonen kanske inte har uppdaterats ännu."</string>
+    <string name="flight_recorder_failed_to_read_log" formatted="false">"Det gick inte att läsa loggen"</string>
+    <string name="flight_recorder_what_the_modules_did" formatted="false">"Vad modulerna gjorde"</string>
+    <string name="flight_recorder_script_launches_errors_and_boot_observations_recording_is" formatted="false">"Skriptstarter, fel och startobservationer. Inspelning är opt-in och fångar inte varje modulåtgärd."</string>
+    <string name="flight_recorder_reading" formatted="false">"Läser..."</string>
+    <string name="flight_recorder_recording_enabled" formatted="false">"Inspelning aktiverad"</string>
+    <string name="flight_recorder_recording_disabled" formatted="false">"Inspelning avaktiverad"</string>
+    <string name="flight_recorder_events">"%1$s · händelser: %2$s"</string>
+    <string name="flight_recorder_log_unavailable" formatted="false">"Loggen är inte tillgänglig"</string>
+    <string name="flight_recorder_failed_to_change_recording_setting" formatted="false">"Det gick inte att ändra inspelningsinställning"</string>
+    <string name="flight_recorder_see_what_happened" formatted="false">"Se vad som hände"</string>
+    <string name="flight_recorder_what_happened" formatted="false">"Vad hände"</string>
+    <string name="flight_recorder_these_are_available_observations_not_complete_change_tracing" formatted="false">"Dessa är tillgängliga observationer, inte fullständig spårning av förändringar. Listan kan innehålla händelser från flera stövlar."</string>
+    <string name="flight_recorder_no_events_yet_enable_recording_to_capture_future" formatted="false">"Inga evenemang än. Aktivera inspelning för att fånga framtida operationer och startsteg."</string>
+    <string name="flight_recorder_the_last_50_events_are_shown_the_rest" formatted="false">"De senaste 50 händelserna visas. Resten kan sparas i en rapport."</string>
+    <string name="flight_recorder_liptonsu_module_monitoring_not_a_complete_log_of" formatted="false">"LiptonSU · modulövervakning\nInte en komplett logg över alla ändringar.\n\n"</string>
+    <string name="workbench_liptonsu_tools" formatted="false">"LiptonSU verktyg"</string>
+    <string name="settings_theme_style" formatted="false">Temastil</string>
+    <string name="theme_material3_expressive" formatted="false">Material 3 Expressive</string>
+    <string name="theme_material3_summary" formatted="false">Dynamiska enhetsfärger och uttrycksfulla former</string>
+    <string name="theme_liquid_glass" formatted="false">Liquid Glass</string>
+    <string name="theme_glass_summary" formatted="false">Frostat glas med suddig bakgrund i enhetens accentfärg</string>
+    <string name="theme_miui" formatted="false">MIUI / HyperOS</string>
+    <string name="theme_miui_summary" formatted="false">Platta grupperade kort och MIUI-navigeringsfält</string>
+    <string name="workbench_title">Verktyg</string>
+    <string name="overlay_status_title_builtin" formatted="false">Inbyggd LiptonSU OverlayFS</string>
+    <string name="overlay_status_title_metamodule" formatted="false">Extern metamodul aktiv</string>
+    <string name="overlay_status_title_disabled" formatted="false">Inbyggd OverlayFS inaktiverad</string>
+    <string name="overlay_status_title_checking" formatted="false">Kontrollerar OverlayFS…</string>
+    <string name="overlay_status_title_pending" formatted="false">Inbyggd OverlayFS (slutför uppdatering)</string>
+    <string name="overlay_status_sub_active">Aktiv • %1$d modul(er), %2$d montering(ar) — inget meta-overlayfs krävs</string>
+    <string name="overlay_status_sub_ready" formatted="false">Redo • Inga overlay-moduler att montera</string>
+    <string name="overlay_status_sub_metamodule" formatted="false">Överlåter till installerad metamodul</string>
+    <string name="overlay_status_sub_disabled" formatted="false">Inaktiverad via /data/adb/ksu/.disable_builtin_mount</string>
+    <string name="overlay_status_sub_checking" formatted="false">Läser monteringsstatus…</string>
+    <string name="overlay_status_sub_pending" formatted="false">Öppna LiptonSU-verktyg och slutför uppdateringen</string>
+    <string name="flight_recorder_clear" formatted="false">Rensa logg</string>
+    <string name="flight_recorder_cleared" formatted="false">Logg rensad</string>
+    <string name="flight_recorder_toggled_on" formatted="false">Inspelning aktiverad</string>
+    <string name="flight_recorder_root_event">Root-händelse: %1$s · PID %2$d</string>
+    <string name="workbench_delete_set" formatted="false">Ta bort moduluppsättning</string>
+    <string name="workbench_set_deleted" formatted="false">Moduluppsättning borttagen</string>
+    <string name="workbench_contains_symlinks">Innehåller %1$d symboliska länkar (isolerat test inaktiverat).</string>
+    <string name="theme_style_miui">HyperOS / MIUI</string>
+    <string name="theme_style_miui_summary">Pure black/light surfaces, glowing Security shield, 2x2 bento &amp; colourful badges</string>
+    <string name="hyper_tile_active">Aktiv</string>
+    <string name="hyper_tile_builtin">Inbyggd</string>
+    <string name="wb_tab_guard">Skydd</string>
+    <string name="wb_tab_verify">Kontroll</string>
+    <string name="wb_tab_rollback">Återställ</string>
+    <string name="wb_daemon_sync_needed">Update lsud boot binary to activate changes</string>
+    <string name="wb_bp_status_line">Failed boots: %1$d / %2$d</string>
+    <string name="wb_bp_quarantined">Quarantined modules: %1$s</string>
+    <string name="wb_bp_restore_btn">Restore modules</string>
+    <string name="wb_bp_restored">Quarantined modules re-enabled</string>
+    <string name="wb_bp_mode_smart">Smart isolate</string>
+    <string name="wb_bp_mode_all">Disable all</string>
+    <string name="wb_bp_threshold">Boot threshold</string>
+    <string name="wb_bp_timeout">Watchdog timeout</string>
+    <string name="wb_oneshot_sub">Grant root once, then revoke automatically</string>
+    <string name="wb_oneshot_grant_btn">Grant 1x</string>
+    <string name="wb_idcheck_sub">SHA-256, CRC32, manifest, ELF ABI &amp; script scan</string>
+    <string name="wb_idcheck_expected_hint">Expected SHA-256 (optional)</string>
+    <string name="wb_idcheck_pick_zip">Verify module ZIP</string>
+    <string name="wb_verdict_verified">Verified</string>
+    <string name="wb_verdict_clean">Clean</string>
+    <string name="wb_verdict_warning">Warning</string>
+    <string name="wb_verdict_failed">Failed</string>
+    <string name="wb_warn_author_changed">Author differs from installed module</string>
+    <string name="wb_warn_downgrade">Lower versionCode than installed module</string>
+    <string name="wb_installed_check_title">Installed modules integrity</string>
+    <string name="wb_check_btn">Verify installed</string>
+    <string name="wb_baseline_btn">Save baseline</string>
+    <string name="wb_rollback_sub">Multi-version snapshots per module</string>
+    <string name="wb_snapshot_btn">Snapshot all</string>
+    <string name="wb_snapshot_saved">Snapshots updated</string>
+    <string name="wb_no_snapshots_yet">No saved versions yet</string>
+    <string name="wb_current_badge">Current</string>
+    <string name="wb_rollback_btn">Roll back</string>
+    <string name="wb_rollback_staged_reboot">Rollback to %1$s staged for reboot</string>
+    <string name="workbench_no_modules_installed">No modules installed</string>
+    <string name="workbench_set_saved">Module set saved</string>
+    <string name="workbench_save_set">Save set</string>
+    <string name="workbench_done_the_set_will_activate_on_the">Set queued for next reboot</string>
+    <string name="workbench_apply_on_next_boot">Apply</string>
+    <string name="workbench_no_recorded_operations_yet">No recorded events yet</string>
+    <string name="workbench_changes_reverted">Changes reverted</string>
+    <string name="workbench_undo">Undo</string>
 </resources>

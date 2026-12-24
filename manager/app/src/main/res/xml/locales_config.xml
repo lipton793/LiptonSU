@@ -20,4 +20,8 @@
     <locale android:name="vi-VN" />
     <locale android:name="zh-CN" />
     <locale android:name="zh-TW" />
+    <locale android:name="bg-BG" />
+    <locale android:name="hu-HU" />
+    <locale android:name="sv-SE" />
+    <locale android:name="th-TH" />
 </locale-config>

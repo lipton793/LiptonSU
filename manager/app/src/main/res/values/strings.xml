@@ -6,9 +6,8 @@
     <string name="issue_report_github">Report on GitHub</string>
     <string name="issue_report_telegram">Contact via Telegram</string>
     <string name="issue_report_github_link">https://github.com/KernelSU-Next/KernelSU-Next/issues</string>
-    <string name="issue_report_telegram_link">https://t.me/ksunext</string>
     <string name="confirm">Confirm</string>
-    <string name="app_name" translatable="false">KernelSU-Next</string>
+    <string name="app_name" translatable="false">LiptonSU</string>
     <string name="home">Home</string>
     <string name="home_not_installed">Not installed</string>
     <string name="home_click_to_install">Click to install</string>
@@ -225,6 +224,13 @@
     <string name="send_log">Share logs</string>
     <string name="settings_enable_su">SU compatibility</string>
     <string name="settings_enable_su_summary">Allow the ability of any app to gain root privileges via the ⁠su command (existing root processes won\'t be affected).</string>
+    <string name="settings_theme_style" formatted="false">Theme style</string>
+    <string name="theme_material3_expressive" formatted="false">Material 3 Expressive</string>
+    <string name="theme_material3_summary" formatted="false">Dynamic device colors, expressive shapes and motion</string>
+    <string name="theme_liquid_glass" formatted="false">Liquid Glass</string>
+    <string name="theme_glass_summary" formatted="false">Live blurred frosted glass tinted by your device accent</string>
+    <string name="theme_miui" formatted="false">MIUI / HyperOS</string>
+    <string name="theme_miui_summary" formatted="false">Clean flat grouped cards, docked bar and MIUI layout</string>
     <string name="settings_language">Language</string>
     <string name="select_language">Select Language</string>
     <string name="system_default">System default</string>
@@ -375,4 +381,367 @@
     <string name="module_unknown">Unknown Module</string>
     <string name="template_example_title">Example</string>
     <string name="template_example_description">This is an example template</string>
+
+    <!-- LiptonSU Workbench localization. English source / Russian reviewed source. -->
+    <string name="workbench_title">LiptonSU Tools</string>
+    <string name="workbench_completed" formatted="false">"Completed"</string>
+    <string name="workbench_not_completed" formatted="false">"Not completed"</string>
+    <string name="workbench_no_completion_confirmation" formatted="false">"No completion confirmation"</string>
+    <string name="workbench_failed_to_check_result" formatted="false">"Failed to check result"</string>
+    <string name="workbench_configuration_accepted" formatted="false">"Configuration accepted"</string>
+    <string name="workbench_previous_configuration_restored" formatted="false">"Previous configuration restored"</string>
+    <string name="workbench_mounting" formatted="false">"Mounting"</string>
+    <string name="workbench_unmount" formatted="false">"Unmount"</string>
+    <string name="workbench_system_properties" formatted="false">"System properties"</string>
+    <string name="workbench_android_settings" formatted="false">"Android Settings"</string>
+    <string name="workbench_network_commands" formatted="false">"Network commands"</string>
+    <string name="workbench_starting_su" formatted="false">"Starting su"</string>
+    <string name="workbench_deleting_files" formatted="false">"Deleting files"</string>
+    <string name="workbench_raw_writes" formatted="false">"Raw writes"</string>
+    <string name="workbench_loading_a_kernel_module" formatted="false">"Loading a kernel module"</string>
+    <string name="workbench_selinux_changes" formatted="false">"SELinux changes"</string>
+    <string name="workbench_dynamic_execution" formatted="false">"Dynamic execution"</string>
+    <string name="workbench_files_changed_after_the_preview_the_task_was" formatted="false">"Files changed after the preview. The task was not run. Review the changes again."</string>
+    <string name="workbench_the_files_have_already_changed_since_the_session" formatted="false">"The files have already changed since the session. To avoid overwriting new data, restoration was cancelled."</string>
+    <string name="workbench_the_liptonsu_service_update_is_incomplete_select_finish" formatted="false">"The LiptonSU service update is incomplete. Select “Finish updating”, then try again."</string>
+    <string name="workbench_there_are_no_changes_to_revert_in_this" formatted="false">"There are no changes to revert in this session."</string>
+    <string name="workbench_the_file_was_not_found_in_the_selected" formatted="false">"The file was not found in the selected working folder. Select an existing file or create one first."</string>
+    <string name="workbench_required_isolation_could_not_be_established_on_this" formatted="false">"Required isolation could not be established on this device. The task was not run with unrestricted root. See the report for details."</string>
+    <string name="workbench_zip_data_failed_the_integrity_check_no_module" formatted="false">"ZIP data failed the integrity check. No module files were executed. Download another copy of the archive."</string>
+    <string name="workbench_zip_does_not_contain_a_valid_module_description" formatted="false">"ZIP does not contain a valid module description. Make sure that the installation archive of the module is selected, and not the source archive."</string>
+    <string name="workbench_the_zip_contains_unsupported_paths_links_or_duplicate" formatted="false">"The ZIP contains unsupported paths, links, or duplicate names. Processing was refused; no files were executed."</string>
+    <string name="workbench_the_task_has_timed_out_the_executor_is" formatted="false">"The task has timed out. The executor is stopped; changes already made are shown in history."</string>
+    <string name="workbench_a_module_includes_custom_init_commands_this_version" formatted="false">"A module includes custom init commands. This version cannot safely switch module sets containing those commands."</string>
+    <string name="workbench_first_complete_the_already_prepared_installation_update_or" formatted="false">"First, complete the already prepared installation, update or removal of modules."</string>
+    <string name="workbench_a_module_set_switch_is_already_scheduled_wait" formatted="false">"A module-set switch is already scheduled. Wait for it to finish or cancel the pending switch."</string>
+    <string name="workbench_the_installed_modules_have_changed_reopen_the_module" formatted="false">"The installed modules have changed. Reopen the module set and review it."</string>
+    <string name="workbench_storage_limit_reached_nothing_was_deleted_automatically_save" formatted="false">"Storage limit reached. Nothing was deleted automatically; save history before manually archiving it."</string>
+    <string name="workbench_the_file_was_created_outside_of_this_tool" formatted="false">"The file was created outside of this tool and has unsupported permissions. Its contents have not changed."</string>
+    <string name="workbench_the_operation_was_not_completed">"The operation was not completed. %1$s"</string>
+    <string name="workbench_no_time_specified" formatted="false">"No time specified"</string>
+    <string name="workbench_file_does_not_exist" formatted="false">"File does not exist"</string>
+    <string name="workbench_empty_file" formatted="false">"Empty file"</string>
+    <string name="workbench_collapse_content" formatted="false">"Collapse content"</string>
+    <string name="workbench_show_in_full_characters">"Show in full (%1$s characters)"</string>
+    <string name="workbench_error_code">"Error code %1$s"</string>
+    <string name="workbench_hide_technical_data" formatted="false">"Hide technical data"</string>
+    <string name="workbench_technical_data" formatted="false">"Technical data"</string>
+    <string name="workbench_before" formatted="false">"Before"</string>
+    <string name="workbench_after" formatted="false">"After"</string>
+    <string name="workbench_static_analysis_is_complete_the_module_itself_was" formatted="false">"Static analysis is complete. The module itself was not executed."</string>
+    <string name="workbench_files_read_size_after_unpacking_mb">"Files read: %1$s. Size after unpacking: %2$s MB."</string>
+    <string name="workbench_archive_data_was_read_and_checked_for_zip" formatted="false">"✓ Archive data was read and checked for ZIP errors."</string>
+    <string name="workbench_no_overlapping_files_with_enabled_modules_were_found" formatted="false">"No overlapping files with enabled modules were found within the checks performed."</string>
+    <string name="workbench_overlapping_files_with_enabled_modules_review_them_before">"Overlapping files with enabled modules: %1$s. Review them before installation."</string>
+    <string name="workbench_this_is_not_a_guarantee_of_compatibility_or" formatted="false">"This is not a guarantee of compatibility or a statement of safety."</string>
+    <string name="workbench_save_report" formatted="false">"Save report"</string>
+    <string name="workbench_what_commands_were_found" formatted="false">"What commands were found"</string>
+    <string name="workbench_these_are_commands_in_the_text_of_the" formatted="false">"These are commands in the text of the scripts, not observed actions or a list of vulnerabilities."</string>
+    <string name="workbench_no_known_commands_found_unknown_methods_of_execution" formatted="false">"No known commands found. Unknown methods of execution are still possible."</string>
+    <string name="workbench_scripts_containing_variables_or_dynamic_constructs_their_results">"Scripts containing variables or dynamic constructs: %1$s. Their results were not evaluated."</string>
+    <string name="workbench_contains_selinux_rules" formatted="false">"• Contains SELinux rules."</string>
+    <string name="workbench_contains_custom_init_commands" formatted="false">"• Contains custom init commands."</string>
+    <string name="workbench_native_files" formatted="false">"Native files: "</string>
+    <string name="workbench_hide_script_lines" formatted="false">"Hide script lines"</string>
+    <string name="workbench_show_where_it_was_found" formatted="false">"Show where it was found"</string>
+    <string name="workbench_scripts_in_the_archive">"Scripts in the archive: %1$s."</string>
+    <string name="workbench_overlapping_files" formatted="false">"Overlapping files"</string>
+    <string name="workbench_enabled" formatted="false">"enabled"</string>
+    <string name="workbench_disabled" formatted="false">"disabled"</string>
+    <string name="workbench_additional_file_overlaps_are_listed_in_the_full" formatted="false">"Additional file overlaps are listed in the full report."</string>
+    <string name="workbench_test_run" formatted="false">"Test run"</string>
+    <string name="workbench_the_module_includes_a_supported_test_only_that" formatted="false">"The module includes a supported test. Only that test will run in a separate empty working folder, without network access, shell execution, or module installation."</string>
+    <string name="workbench_run_isolated_test" formatted="false">"Run isolated test"</string>
+    <string name="workbench_only_static_analysis_is_available_for_this_zip" formatted="false">"Only static analysis is available for this ZIP."</string>
+    <string name="workbench_ordinary_shell_scripts_require_an_android_environment_this" formatted="false">"Ordinary shell scripts require an Android environment. This test environment does not execute them."</string>
+    <string name="workbench_the_author_did_not_include_a_supported_lipton" formatted="false">"The author did not include a supported lipton-lab.json test manifest."</string>
+    <string name="workbench_the_attached_test_contains_unsupported_or_incorrect_operations" formatted="false">"The attached test contains unsupported or incorrect operations."</string>
+    <string name="workbench_unrestricted_root_was_not_used_as_a_fallback" formatted="false">"Unrestricted root was not used as a fallback for isolation."</string>
+    <string name="workbench_games" formatted="false">"Games"</string>
+    <string name="workbench_default_filename" translatable="false" formatted="false">"note.txt"</string>
+    <string name="workbench_report_saved" formatted="false">"Report saved."</string>
+    <string name="workbench_failed_to_save_report" formatted="false">"Failed to save report."</string>
+    <string name="workbench_the_operation_finished_but_the_list_could_not" formatted="false">"The operation finished, but the list could not be refreshed. Select “Refresh”."</string>
+    <string name="workbench_unknown_error" formatted="false">"Unknown error"</string>
+    <string name="workbench_task_completed_the_result_is_saved_in_history" formatted="false">"Task completed. The result is saved in history."</string>
+    <string name="workbench_result_not_confirmed" formatted="false">"Result not confirmed"</string>
+    <string name="workbench_cannot_communicate_with_lsud" formatted="false">"Cannot communicate with lsud"</string>
+    <string name="workbench_failed_to_read_history" formatted="false">"Failed to read history"</string>
+    <string name="workbench_the_selected_file_could_not_be_opened" formatted="false">"The selected file could not be opened"</string>
+    <string name="workbench_zip_size_exceeds_64_mb" formatted="false">"ZIP size exceeds 64 MB"</string>
+    <string name="workbench_selected_zip" formatted="false">"Selected ZIP"</string>
+    <string name="workbench_failed_to_check_zip" formatted="false">"Failed to check ZIP"</string>
+    <string name="workbench_back" formatted="false">"Back"</string>
+    <string name="workbench_updated" formatted="false">"Updated."</string>
+    <string name="workbench_refresh" formatted="false">"Refresh"</string>
+    <string name="workbench_module_sets" formatted="false">"Module sets"</string>
+    <string name="workbench_tasks" formatted="false">"Tasks"</string>
+    <string name="workbench_check_zip" formatted="false">"Check ZIP"</string>
+    <string name="workbench_history" formatted="false">"History"</string>
+    <string name="workbench_could_not_complete_the_operation" formatted="false">"Could not complete the operation"</string>
+    <string name="workbench_finish_updating_liptonsu" formatted="false">"Finish updating LiptonSU"</string>
+    <string name="workbench_to_switch_sets_on_boot_the_installed_service" formatted="false">"To switch sets on boot, the installed service must match this application build. The kernel and modules are not flashed."</string>
+    <string name="workbench_service_has_been_updated_no_reboot_was_performed" formatted="false">"Service has been updated. No reboot was performed."</string>
+    <string name="workbench_finish_updating" formatted="false">"Finish updating"</string>
+    <string name="workbench_recovery_needs_attention" formatted="false">"Recovery needs attention"</string>
+    <string name="workbench_previous_activation_has_not_been_fully_restored_the" formatted="false">"Previous activation has not been fully restored. The launch of module scripts is blocked so as not to use a partially modified set."</string>
+    <string name="workbench_switchover_scheduled" formatted="false">"Switchover scheduled"</string>
+    <string name="workbench_the_module_set_is_being_checked_during_boot" formatted="false">"The module set is being checked during boot"</string>
+    <string name="workbench_module_set" formatted="false">"Module set"</string>
+    <string name="workbench_the_app_does_not_reboot_your_phone_an" formatted="false">"The app does not reboot your phone. An unconfirmed activation is rolled back on a later boot if the daemon can start."</string>
+    <string name="workbench_delayed_switching_cancelled" formatted="false">"Delayed switching cancelled."</string>
+    <string name="workbench_cancel_switching" formatted="false">"Cancel switching"</string>
+    <string name="workbench_select_set" formatted="false">"Select set"</string>
+    <string name="workbench_work" formatted="false">"Work"</string>
+    <string name="workbench_no_modules" formatted="false">"No modules"</string>
+    <string name="workbench_select_modules_for_the_next_boot_module_data" formatted="false">"Select modules for the next boot. Module data is not deleted or restored."</string>
+    <string name="workbench_there_are_no_installed_modules_yet" formatted="false">"There are no installed modules yet."</string>
+    <string name="workbench_currently_enabled" formatted="false">"Currently enabled"</string>
+    <string name="workbench_currently_disabled" formatted="false">"Currently disabled"</string>
+    <string name="workbench_set_name" formatted="false">"Set name"</string>
+    <string name="workbench_will_be_enabled_disabled">"Will be enabled: %1$s · disabled: %2$s"</string>
+    <string name="workbench_apply_after_next_reboot">"Apply \"%1$s\" after next reboot?\n\n"</string>
+    <string name="workbench_enable">"Enable: %1$s\n"</string>
+    <string name="workbench_disable">"Disable: %1$s\n"</string>
+    <string name="workbench_the_states_of_the_modules_will_not_change" formatted="false">"The states of the modules will not change.\n"</string>
+    <string name="workbench_reboot_manually_when_ready_rollback_restores_enable_disable" formatted="false">"\nReboot manually when ready. Rollback restores enable/disable flags, not arbitrary writes made by modules."</string>
+    <string name="workbench_the_set_is_saved_and_scheduled_the_phone" formatted="false">"The set is saved and scheduled. The phone did not reboot."</string>
+    <string name="workbench_apply_after_reboot" formatted="false">"Apply after reboot"</string>
+    <string name="workbench_module_set_saved_nothing_has_been_switched" formatted="false">"Module set saved. Nothing has been switched."</string>
+    <string name="workbench_save_only" formatted="false">"Save only"</string>
+    <string name="workbench_saved_module_sets" formatted="false">"Saved module sets"</string>
+    <string name="workbench_modules">"%1$s · modules: %2$s"</string>
+    <string name="workbench_root_access_only_for_the_selected_task" formatted="false">"Root access only for the selected task"</string>
+    <string name="workbench_works_only_with_files_in_a_managed_working" formatted="false">"Works only with files in a managed working folder. No shell execution, network access, mounting, or child processes. System directories and other apps’ data are not exposed."</string>
+    <string name="workbench_isolation_test_passed_a_separate_worker_created_read" formatted="false">"Isolation test passed: a separate worker created, read, and removed its test file. This does not test ordinary shell modules."</string>
+    <string name="workbench_check_the_isolation_on_this_phone" formatted="false">"Check the isolation on this phone"</string>
+    <string name="workbench_the_test_uses_only_its_temporary_file_in" formatted="false">"The test uses only its temporary file in a separate working folder."</string>
+    <string name="workbench_personal_folder" formatted="false">"Personal folder"</string>
+    <string name="workbench_working_folder_a_new_folder_will_be_created">"Working folder: %1$s. A new folder will be created after confirmation."</string>
+    <string name="workbench_hide_folder_setting" formatted="false">"Hide folder setting"</string>
+    <string name="workbench_another_working_folder" formatted="false">"Another working folder"</string>
+    <string name="workbench_new_folder_name" formatted="false">"New folder name"</string>
+    <string name="workbench_use_latin_letters_numbers_and_hyphens_other_apps" formatted="false">"Use Latin letters, numbers, and hyphens. Other apps’ folders are not exposed."</string>
+    <string name="workbench_select_file_from_folder" formatted="false">"Select file from folder"</string>
+    <string name="workbench_the_folder_is_empty_or_has_not_yet" formatted="false">"The folder is empty or has not yet been created."</string>
+    <string name="workbench_some_files_are_of_unsupported_file_type_size" formatted="false">"Some files are of unsupported file type, size, or permissions. The application does not change them automatically."</string>
+    <string name="workbench_bytes">"%1$s · %2$s bytes"</string>
+    <string name="workbench_write" formatted="false">"Write"</string>
+    <string name="workbench_read" formatted="false">"Read"</string>
+    <string name="workbench_delete" formatted="false">"Delete"</string>
+    <string name="workbench_file_name" formatted="false">"File name"</string>
+    <string name="workbench_new_content" formatted="false">"New content"</string>
+    <string name="workbench_16384_bytes">"%1$s / 16384 bytes"</string>
+    <string name="workbench_time_limit" formatted="false">"Time limit"</string>
+    <string name="workbench_s">"%1$s s"</string>
+    <string name="workbench_review_task" formatted="false">"Review task"</string>
+    <string name="workbench_check_and_execute" formatted="false">"Check and execute"</string>
+    <string name="workbench_nothing_runs_until_you_confirm_expiry_does_not" formatted="false">"Nothing runs until you confirm. Expiry does not undo writes that have already completed."</string>
+    <string name="workbench_the_session_has_been_saved_in_history" formatted="false">"The session has been saved in history."</string>
+    <string name="workbench_written_bytes">"Written: %1$s · %2$s bytes"</string>
+    <string name="workbench_delete_2">"Delete: %1$s"</string>
+    <string name="workbench_open_history" formatted="false">"Open history"</string>
+    <string name="workbench_check_module_before_installation" formatted="false">"Check module before installation"</string>
+    <string name="workbench_choose_a_zip_the_app_checks_its_archive" formatted="false">"Choose a ZIP. The app checks its archive data, looks for known script commands, and compares overlapping files."</string>
+    <string name="workbench_select_zip" formatted="false">"Select ZIP"</string>
+    <string name="workbench_select_another_zip" formatted="false">"Select another ZIP"</string>
+    <string name="workbench_to_retest_select_zip_again" formatted="false">"To retest, select ZIP again."</string>
+    <string name="workbench_run_only_the_attached_test_in_a_new" formatted="false">"Run only the attached test in a new isolated folder? The module will not install, its shell scripts will not run."</string>
+    <string name="workbench_technical_data_2" formatted="false">"\n\nTechnical data\n"</string>
+    <string name="workbench_history_of_root_operations" formatted="false">"History of root operations"</string>
+    <string name="workbench_managed_tasks_and_available_root_grant_events_appear" formatted="false">"Managed tasks and available root-grant events appear here. This does not track every action of ordinary root apps."</string>
+    <string name="workbench_load_history" formatted="false">"Load history"</string>
+    <string name="workbench_sessions">"Sessions: %1$s"</string>
+    <string name="workbench_save_history" formatted="false">"Save history"</string>
+    <string name="workbench_exports_a_list_of_sessions_not_a_backup" formatted="false">"Exports a list of sessions, not a backup of all files. The contents of a specific change can be saved from its card."</string>
+    <string name="workbench_no_tasks_yet_the_result_of_the_first" formatted="false">"No tasks yet. The result of the first completed task will appear here automatically."</string>
+    <string name="workbench_folder_operations">"Folder: %1$s · operations: %2$s"</string>
+    <string name="workbench_module_label">"Module label: %1$s"</string>
+    <string name="workbench_task_label">"Task label: %1$s"</string>
+    <string name="workbench_these_changes_have_already_been_undone" formatted="false">"These changes have already been undone."</string>
+    <string name="workbench_nothing_to_undo_file_contents_did_not_change" formatted="false">"Nothing to undo: file contents did not change."</string>
+    <string name="workbench_the_files_changed_later_automatic_rollback_is_not" formatted="false">"The files changed later. Automatic rollback is not available."</string>
+    <string name="workbench_no_full_snapshot_of_the_result_automatic_rollback" formatted="false">"No full snapshot of the result. Automatic rollback is not available."</string>
+    <string name="workbench_supported_changes_can_be_reverted" formatted="false">"Supported changes can be reverted."</string>
+    <string name="workbench_what_has_changed" formatted="false">"What has changed"</string>
+    <string name="workbench_restore_preview" formatted="false">"Restore preview"</string>
+    <string name="workbench_revert_changes" formatted="false">"Revert changes"</string>
+    <string name="workbench_show_more_now_of">"Show more · now %1$s of %2$s"</string>
+    <string name="workbench_root_grants_kernel_events" formatted="false">"Root grants · kernel events"</string>
+    <string name="workbench_pid_code">"%1$s · PID %2$s · code %3$s"</string>
+    <string name="workbench_kernel_events_require_the_existing_sulog_feature_the" formatted="false">"Kernel events require the existing sulog feature. The app does not enable it without your knowledge."</string>
+    <string name="workbench_working_folder">"Working folder: %1$s"</string>
+    <string name="workbench_a_new_empty_working_folder_will_be_created" formatted="false">"A new empty working folder will be created."</string>
+    <string name="workbench_now" formatted="false">"Now"</string>
+    <string name="workbench_restore" formatted="false">"Restore"</string>
+    <string name="workbench_the_file_will_be_read">"The file \"%1$s\" will be read."</string>
+    <string name="workbench_planned" formatted="false">"Planned"</string>
+    <string name="workbench_time_limit_s_no_network_shell_execution_or">"Time limit: %1$s s. No network, shell execution, or child processes."</string>
+    <string name="workbench_files_are_checked_again_before_writing_changes_made" formatted="false">"Files are checked again before writing. Changes made after the preview are not overwritten."</string>
+    <string name="workbench_restore_2" formatted="false">"Restore"</string>
+    <string name="workbench_execute" formatted="false">"Execute"</string>
+    <string name="workbench_cancel" formatted="false">"Cancel"</string>
+    <string name="workbench_what_happened" formatted="false">"What happened"</string>
+    <string name="workbench_no_file_content_changes_were_recorded" formatted="false">"No file-content changes were recorded."</string>
+    <string name="workbench_there_is_no_confirmed_result_for">"There is no confirmed result for %1$s."</string>
+    <string name="workbench_liptonsu_session_information" formatted="false">"LiptonSU · session information\n"</string>
+    <string name="workbench_save_change_details" formatted="false">"Save change details"</string>
+    <string name="workbench_close" formatted="false">"Close"</string>
+    <string name="workbench_confirmation" formatted="false">"Confirmation"</string>
+    <string name="workbench_continue" formatted="false">"Continue"</string>
+    <string name="workbench_liptonsu_checking_module">"LiptonSU · checking module %1$s"</string>
+    <string name="workbench_the_module_was_not_executed_or_installed" formatted="false">"The module was not executed or installed."</string>
+    <string name="workbench_files_size_bytes">"Files: %1$s; size: %2$s bytes."</string>
+    <string name="workbench_commands_found_by_heuristics_not_observed_actions" formatted="false">"Commands found by heuristics, not observed actions:"</string>
+    <string name="workbench_overlapping_files_2">"Overlapping files: %1$s."</string>
+    <string name="workbench_a_supported_isolated_test_is_available" formatted="false">"A supported isolated test is available."</string>
+    <string name="workbench_a_full_trial_run_of_this_module_is" formatted="false">"A full trial run of this module is not supported."</string>
+    <string name="workbench_liptonsu_history_of_managed_root_tasks" formatted="false">"LiptonSU · history of managed root tasks"</string>
+    <string name="workbench_this_is_not_a_complete_log_of_all" formatted="false">"This is not a complete log of all Android changes."</string>
+    <string name="workbench_folder_session">"Folder: %1$s; session: %2$s"</string>
+    <string name="flight_recorder_general_script" formatted="false">"General script"</string>
+    <string name="flight_recorder_script_started">"%1$s: script started%2$s"</string>
+    <string name="flight_recorder_background_launch_completion_was_not_tracked">"%1$s: background launch%2$s; completion was not tracked"</string>
+    <string name="flight_recorder_script_exited">"%1$s: script exited · %2$s"</string>
+    <string name="flight_recorder_launch_or_wait_error">"%1$s: launch or wait error · %2$s"</string>
+    <string name="flight_recorder_timed_out_this_does_not_confirm_that_the">"%1$s: timed out; this does not confirm that the script has stopped"</string>
+    <string name="flight_recorder_stage_error">"Stage error %1$s · %2$s"</string>
+    <string name="flight_recorder_stage">"Stage %1$s: "</string>
+    <string name="flight_recorder_new_processes">"new processes %1$s, "</string>
+    <string name="flight_recorder_mounts_added">"mounts added %1$s, "</string>
+    <string name="flight_recorder_removed">"removed %1$s."</string>
+    <string name="flight_recorder_this_is_a_general_snapshot_not_proof_of" formatted="false">"\nThis is a general snapshot, not proof of the actions of a specific module."</string>
+    <string name="flight_recorder_added" formatted="false">"Added"</string>
+    <string name="flight_recorder_removed_2" formatted="false">"Removed"</string>
+    <string name="flight_recorder_limited_task_started_folder">"Limited task started · folder %1$s"</string>
+    <string name="flight_recorder_limited_task_ended">"Limited task ended %1$s"</string>
+    <string name="flight_recorder_module_set">"Module set: %1$s"</string>
+    <string name="flight_recorder_module_set_switch_scheduled" formatted="false">"Module-set switch scheduled"</string>
+    <string name="flight_recorder_workbench_event">"Workbench event · %1$s"</string>
+    <string name="flight_recorder_log_unavailable_perhaps_the_daemon_has_not_yet" formatted="false">"Log unavailable. Perhaps the daemon has not yet been updated."</string>
+    <string name="flight_recorder_failed_to_read_log" formatted="false">"Failed to read log"</string>
+    <string name="flight_recorder_what_the_modules_did" formatted="false">"What the modules did"</string>
+    <string name="flight_recorder_script_launches_errors_and_boot_observations_recording_is" formatted="false">"Script launches, errors, and boot observations. Recording is opt-in and does not capture every module action."</string>
+    <string name="flight_recorder_reading" formatted="false">"Reading..."</string>
+    <string name="flight_recorder_recording_enabled" formatted="false">"Recording enabled"</string>
+    <string name="flight_recorder_recording_disabled" formatted="false">"Recording disabled"</string>
+    <string name="flight_recorder_events">"%1$s · events: %2$s"</string>
+    <string name="flight_recorder_log_unavailable" formatted="false">"Log unavailable"</string>
+    <string name="flight_recorder_failed_to_change_recording_setting" formatted="false">"Failed to change recording setting"</string>
+    <string name="flight_recorder_see_what_happened" formatted="false">"See what happened"</string>
+    <string name="flight_recorder_what_happened" formatted="false">"What happened"</string>
+    <string name="flight_recorder_these_are_available_observations_not_complete_change_tracing" formatted="false">"These are available observations, not complete change tracing. The list may include events from several boots."</string>
+    <string name="flight_recorder_no_events_yet_enable_recording_to_capture_future" formatted="false">"No events yet. Enable recording to capture future operations and boot stages."</string>
+    <string name="flight_recorder_the_last_50_events_are_shown_the_rest" formatted="false">"The last 50 events are shown. The rest can be saved into a report."</string>
+    <string name="flight_recorder_liptonsu_module_monitoring_not_a_complete_log_of" formatted="false">"LiptonSU · module monitoring\nNot a complete log of all changes.\n\n"</string>
+    <string name="workbench_liptonsu_tools" formatted="false">"LiptonSU tools"</string>
+    <string name="overlay_status_title_builtin" formatted="false">LiptonSU Built-in OverlayFS</string>
+    <string name="overlay_status_title_metamodule" formatted="false">External Metamodule Active</string>
+    <string name="overlay_status_title_disabled" formatted="false">Built-in OverlayFS Disabled</string>
+    <string name="overlay_status_title_checking" formatted="false">Checking OverlayFS…</string>
+    <string name="overlay_status_title_pending" formatted="false">Built-in OverlayFS (sync required)</string>
+    <string name="overlay_status_sub_active">Active • %1$d module(s), %2$d mount(s) — no meta-overlayfs needed</string>
+    <string name="overlay_status_sub_ready" formatted="false">Ready • No overlay modules to mount</string>
+    <string name="overlay_status_sub_metamodule" formatted="false">Deferring to installed metamodule</string>
+    <string name="overlay_status_sub_disabled" formatted="false">Disabled via /data/adb/ksu/.disable_builtin_mount</string>
+    <string name="overlay_status_sub_checking" formatted="false">Reading mount status…</string>
+    <string name="overlay_status_sub_pending" formatted="false">Open LiptonSU Tools and tap Finish updating</string>
+    <string name="flight_recorder_clear" formatted="false">Clear log</string>
+    <string name="flight_recorder_cleared" formatted="false">Log cleared</string>
+    <string name="flight_recorder_toggled_on" formatted="false">Flight Recorder enabled</string>
+    <string name="flight_recorder_root_event">Root event: %1$s · PID %2$d</string>
+    <string name="workbench_delete_set" formatted="false">Delete module set</string>
+    <string name="workbench_set_deleted" formatted="false">Module set deleted</string>
+    <string name="workbench_contains_symlinks">Contains %1$d symbolic link(s) (isolated trial disabled).</string>
+    <string name="theme_style_miui">HyperOS / MIUI</string>
+    <string name="theme_style_miui_summary">Pure black/light surfaces, glowing Security shield, 2x2 bento &amp; colourful badges</string>
+    <string name="hyper_tile_active">Active</string>
+    <string name="hyper_tile_builtin">Built-in</string>
+    <string name="wb_tab_guard">Guard</string>
+    <string name="wb_tab_verify">IDChecker</string>
+    <string name="wb_tab_rollback">Rollback</string>
+    <string name="wb_daemon_sync_needed">Update lsud boot binary to activate changes</string>
+    <string name="wb_bp_status_line">Failed boots: %1$d / %2$d</string>
+    <string name="wb_bp_quarantined">Quarantined modules: %1$s</string>
+    <string name="wb_bp_restore_btn">Restore modules</string>
+    <string name="wb_bp_restored">Quarantined modules re-enabled</string>
+    <string name="wb_bp_mode_smart">Smart isolate</string>
+    <string name="wb_bp_mode_all">Disable all</string>
+    <string name="wb_bp_threshold">Boot threshold</string>
+    <string name="wb_bp_timeout">Watchdog timeout</string>
+    <string name="wb_oneshot_sub">Grant root once, then revoke automatically</string>
+    <string name="wb_oneshot_grant_btn">Grant 1x</string>
+    <string name="wb_idcheck_sub">SHA-256, CRC32, manifest, ELF ABI &amp; script scan</string>
+    <string name="wb_idcheck_expected_hint">Expected SHA-256 (optional)</string>
+    <string name="wb_idcheck_pick_zip">Verify module ZIP</string>
+    <string name="wb_verdict_verified">Verified</string>
+    <string name="wb_verdict_clean">Clean</string>
+    <string name="wb_verdict_warning">Warning</string>
+    <string name="wb_verdict_failed">Failed</string>
+    <string name="wb_warn_author_changed">Author differs from installed module</string>
+    <string name="wb_warn_downgrade">Lower versionCode than installed module</string>
+    <string name="wb_installed_check_title">Installed modules integrity</string>
+    <string name="wb_check_btn">Verify installed</string>
+    <string name="wb_baseline_btn">Save baseline</string>
+    <string name="wb_rollback_sub">Multi-version snapshots per module</string>
+    <string name="wb_snapshot_btn">Snapshot all</string>
+    <string name="wb_snapshot_saved">Snapshots updated</string>
+    <string name="wb_no_snapshots_yet">No saved versions yet</string>
+    <string name="wb_current_badge">Current</string>
+    <string name="wb_rollback_btn">Roll back</string>
+    <string name="wb_rollback_staged_reboot">Rollback to %1$s staged for reboot</string>
+    <string name="workbench_no_modules_installed">No modules installed</string>
+    <string name="workbench_set_saved">Module set saved</string>
+    <string name="workbench_save_set">Save set</string>
+    <string name="workbench_done_the_set_will_activate_on_the">Set queued for next reboot</string>
+    <string name="workbench_apply_on_next_boot">Apply</string>
+    <string name="workbench_no_recorded_operations_yet">No recorded events yet</string>
+    <string name="workbench_changes_reverted">Changes reverted</string>
+    <string name="workbench_undo">Undo</string>
+    <string name="cust_dark_mode_title" formatted="false">Color mode</string>
+    <string name="cust_mode_dark" formatted="false">Dark</string>
+    <string name="cust_mode_light" formatted="false">Light</string>
+    <string name="cust_accent_title" formatted="false">Accent palette</string>
+    <string name="cust_custom_title_label" formatted="false">Custom home header title</string>
+    <string name="cust_motion_section" formatted="false">Animations &amp; Motion</string>
+    <string name="cust_replay_btn" formatted="false">Preview</string>
+    <string name="cust_page_transition_title" formatted="false">Screen transition style</string>
+    <string name="cust_trans_spring_slide" formatted="false">Spring Slide</string>
+    <string name="cust_trans_zoom_depth" formatted="false">Zoom Depth</string>
+    <string name="cust_trans_liquid_float" formatted="false">Liquid Float</string>
+    <string name="cust_trans_cube_3d" formatted="false">3D Perspective</string>
+    <string name="cust_trans_vertical" formatted="false">Vertical Cascade</string>
+    <string name="cust_trans_instant" formatted="false">Instant</string>
+    <string name="cust_card_entrance_title" formatted="false">Card entrance animation</string>
+    <string name="cust_card_spring_cascade" formatted="false">Spring Cascade</string>
+    <string name="cust_card_scale_pop" formatted="false">Scale Pop</string>
+    <string name="cust_card_lateral_glide" formatted="false">Lateral Glide</string>
+    <string name="cust_card_tilt_3d" formatted="false">3D Flip-Up</string>
+    <string name="cust_anim_off" formatted="false">Off</string>
+    <string name="cust_splash_title" formatted="false">Startup splash animation</string>
+    <string name="cust_splash_pulse" formatted="false">Pulse Glow</string>
+    <string name="cust_splash_ripple" formatted="false">Liquid Ripple</string>
+    <string name="cust_splash_spin" formatted="false">Classic Spin</string>
+    <string name="cust_anim_speed_title" formatted="false">Animation speed</string>
+    <string name="cust_press_bounce_title" formatted="false">Interactive spring bounce</string>
+    <string name="cust_press_bounce_summary" formatted="false">Elastic scale feedback when tapping cards, tiles, and dock items</string>
+    <string name="cust_hero_pulse_title" formatted="false">Living hero &amp; aurora glow</string>
+    <string name="cust_hero_pulse_summary" formatted="false">Breathing status halo, animated Liquid Glass aurora, and rolling counters</string>
+    <string name="cust_haptics_title" formatted="false">Tactile haptic feedback</string>
+    <string name="cust_haptics_summary" formatted="false">Subtle vibration ticks on gestures, tab switches, and hero actions</string>
+    <string name="cust_geometry_section" formatted="false">Geometry, Glass &amp; Dock</string>
+    <string name="cust_corner_radius_title" formatted="false">Card corner radius</string>
+    <string name="cust_default_short" formatted="false">Default</string>
+    <string name="cust_reset_short" formatted="false">Reset</string>
+    <string name="cust_glass_blur_title" formatted="false">Liquid Glass blur radius</string>
+    <string name="cust_dock_style_title" formatted="false">Bottom navigation style</string>
+    <string name="cust_dock_compact_pill" formatted="false">Compact Pill</string>
+    <string name="cust_dock_floating" formatted="false">Floating Dock</string>
+    <string name="cust_dock_bar" formatted="false">Docked Bar</string>
+    <string name="cust_reset_all_title" formatted="false">Reset appearance &amp; animations</string>
+    <string name="cust_reset_all_summary" formatted="false">Restore default palette, corner geometry, dock style, and motion settings</string>
+    <string name="cust_preview_hint" formatted="false">Tap card to preview spring physics &amp; motion</string>
+    <string name="settings_authors" formatted="false">Authors</string>
+    <string name="settings_authors_summary" formatted="false">Original KernelSU &amp; KernelSU-Next developers</string>
+    <string name="issue_report_telegram_link" formatted="false">https://lztlarp.t.me</string>
 </resources>

@@ -1,5 +1,11 @@
 package com.rifsxd.ksunext.ui.screen
 
+import androidx.compose.ui.graphics.Color
+import com.rifsxd.ksunext.ui.theme.LocalUiThemeStyle
+import com.rifsxd.ksunext.ui.theme.UiThemeStyle
+
+import com.rifsxd.ksunext.ui.theme.StyleCard as Card
+
 import android.content.Context
 import android.content.Intent
 import android.net.Uri
@@ -34,6 +40,7 @@ import androidx.compose.ui.Modifier
 import androidx.compose.ui.graphics.vector.ImageVector
 import androidx.compose.ui.input.nestedscroll.nestedScroll
 import androidx.compose.ui.platform.LocalContext
+import androidx.compose.ui.platform.LocalUriHandler
 import com.rifsxd.ksunext.ui.LocalNavBarEnabled
 import com.rifsxd.ksunext.ui.LocalScrollState
 import com.rifsxd.ksunext.ui.rememberScrollConnection
@@ -45,7 +52,6 @@ import androidx.compose.ui.tooling.preview.Preview
 import androidx.compose.ui.unit.dp
 import androidx.core.content.FileProvider
 import androidx.core.content.edit
-import androidx.compose.ui.graphics.Color
 import androidx.compose.material3.ListItemDefaults
 import com.maxkeppeker.sheets.core.models.base.Header
 import com.maxkeppeker.sheets.core.models.base.IconSource
@@ -109,11 +115,7 @@ fun SettingScreen(navigator: DestinationsNavigator) {
     }
     val loadingDialog = rememberLoadingDialog()
 
-    var isUnrooted by remember { mutableStateOf(!rootAvailable()) }
-
-    LaunchedEffect(Unit) {
-        isUnrooted = !rootAvailable()
-    }
+    var isUnrooted by remember { mutableStateOf(false) }
 
     val exportBugreportLauncher = rememberLauncherForActivityResult(
         ActivityResultContracts.CreateDocument("application/gzip")
@@ -143,27 +145,48 @@ fun SettingScreen(navigator: DestinationsNavigator) {
     var avcSpoofStatus by rememberSaveable { mutableStateOf("") }
 
     LaunchedEffect(Unit) {
-        suCompatStatus = getFeatureStatus("su_compat")
-        kernelUmountStatus = getFeatureStatus("kernel_umount")
-        sulogStatus = getFeatureStatus("sulog")
-        isSulogEnabled = if (sulogStatus == "forced") {
-            getFeatureValue("sulog") == 1L
-        } else {
-            getFeaturePersistValue("sulog") == 1L
+        // Wait for page transition to finish so 9 root shell queries never contend with 120Hz frame rendering,
+        // and fetch all values on Dispatchers.IO before applying a single batched UI snapshot update!
+        kotlinx.coroutines.delay(280)
+        data class FeatureSnapshot(
+            val unrooted: Boolean,
+            val suCompat: String,
+            val kernelUmount: String,
+            val sulog: String,
+            val sulogOn: Boolean,
+            val adbRoot: String,
+            val shellAdb: String,
+            val shellAdbOn: Boolean,
+            val selinuxHide: String,
+            val avcSpoof: String
+        )
+        val snap = withContext(Dispatchers.IO) {
+            val unrootedVal = !rootAvailable()
+            val sc = getFeatureStatus("su_compat")
+            val ku = getFeatureStatus("kernel_umount")
+            val sl = getFeatureStatus("sulog")
+            val slOn = if (sl == "forced") getFeatureValue("sulog") == 1L else getFeaturePersistValue("sulog") == 1L
+            val ar = getFeatureStatus("adb_root")
+            val sa = getFeatureStatus("shell_su_adb_only")
+            val saOn = if (sa == "forced") getFeatureValue("shell_su_adb_only") == 1L else getFeaturePersistValue("shell_su_adb_only") == 1L
+            val sh = getFeatureStatus("selinux_hide")
+            val av = getFeatureStatus("avc_spoof")
+            FeatureSnapshot(unrootedVal, sc, ku, sl, slOn, ar, sa, saOn, sh, av)
         }
-        adbRootStatus = getFeatureStatus("adb_root")
-        shellSuAdbOnlyStatus = getFeatureStatus("shell_su_adb_only")
-        isShellSuAdbOnlyEnabled = if (shellSuAdbOnlyStatus == "forced") {
-            getFeatureValue("shell_su_adb_only") == 1L
-        } else {
-            getFeaturePersistValue("shell_su_adb_only") == 1L
-        }
-
-        selinuxHideStatus = getFeatureStatus("selinux_hide")
-        avcSpoofStatus = getFeatureStatus("avc_spoof")
+        isUnrooted = snap.unrooted
+        suCompatStatus = snap.suCompat
+        kernelUmountStatus = snap.kernelUmount
+        sulogStatus = snap.sulog
+        isSulogEnabled = snap.sulogOn
+        adbRootStatus = snap.adbRoot
+        shellSuAdbOnlyStatus = snap.shellAdb
+        isShellSuAdbOnlyEnabled = snap.shellAdbOn
+        selinuxHideStatus = snap.selinuxHide
+        avcSpoofStatus = snap.avcSpoof
     }
 
     Scaffold(
+        containerColor = if (LocalUiThemeStyle.current == UiThemeStyle.LIQUID_GLASS) Color.Transparent else MaterialTheme.colorScheme.background,
         topBar = {
             TopBar(scrollBehavior = scrollBehavior)
         },
@@ -1003,6 +1026,31 @@ private fun AppSettingsCard(
                 )
             }
 
+            var showAuthorsSheet by remember { mutableStateOf(false) }
+
+            ListItem(
+                modifier = Modifier
+                    .fillMaxWidth()
+                    .clip(RoundedCornerShape(8.dp))
+                    .clickable { showAuthorsSheet = true },
+                colors = ListItemDefaults.colors(containerColor = Color.Transparent),
+                leadingContent = { Icon(Icons.Filled.Groups, null) },
+                headlineContent = {
+                    Text(
+                        text = stringResource(R.string.settings_authors),
+                        style = MaterialTheme.typography.titleMedium,
+                        fontWeight = FontWeight.SemiBold
+                    )
+                },
+                supportingContent = {
+                    Text(stringResource(R.string.settings_authors_summary))
+                }
+            )
+
+            if (showAuthorsSheet) {
+                AuthorsBottomSheet(onDismiss = { showAuthorsSheet = false })
+            }
+
             ListItem(
                 modifier = Modifier
                     .fillMaxWidth()
@@ -1018,6 +1066,45 @@ private fun AppSettingsCard(
                     )
                 }
             )
+        }
+    }
+}
+
+@OptIn(ExperimentalMaterial3Api::class)
+@Composable
+private fun AuthorsBottomSheet(onDismiss: () -> Unit) {
+    val uriHandler = LocalUriHandler.current
+    val authors = originalUpstreamAuthors()
+
+    ModalBottomSheet(
+        onDismissRequest = onDismiss,
+        containerColor = MaterialTheme.colorScheme.background
+    ) {
+        Column(
+            modifier = Modifier
+                .fillMaxWidth()
+                .padding(horizontal = 24.dp)
+                .padding(bottom = 28.dp),
+            verticalArrangement = Arrangement.spacedBy(12.dp)
+        ) {
+            Text(
+                text = stringResource(R.string.settings_authors),
+                style = MaterialTheme.typography.titleLarge,
+                fontWeight = FontWeight.Bold
+            )
+            Text(
+                text = stringResource(R.string.settings_authors_summary),
+                style = MaterialTheme.typography.bodySmall,
+                color = MaterialTheme.colorScheme.onSurfaceVariant
+            )
+            Spacer(Modifier.height(4.dp))
+            authors.forEach { author ->
+                ContributorRow(
+                    contributor = author,
+                    onProfileClick = { uriHandler.openUri(author.githubUrl) },
+                    onDonateClick = { uriHandler.openUri(author.donationUrl) }
+                )
+            }
         }
     }
 }
@@ -1201,6 +1288,7 @@ private fun TopBar(
     scrollBehavior: TopAppBarScrollBehavior? = null,
 ) {
     TopAppBar(
+        colors = TopAppBarDefaults.topAppBarColors(containerColor = if (LocalUiThemeStyle.current == UiThemeStyle.LIQUID_GLASS) Color.Transparent else MaterialTheme.colorScheme.background, scrolledContainerColor = if (LocalUiThemeStyle.current == UiThemeStyle.LIQUID_GLASS) Color.Transparent else MaterialTheme.colorScheme.surfaceContainer),
         title = {
             Text(
                 text = stringResource(R.string.settings),

@@ -91,6 +91,7 @@ endif
 ccflags-y += -I$(KSU_KERNEL_DIR) -I$(KSU_KERNEL_DIR)/include
 
 obj-$(CONFIG_KSU) += kernelsu.o
+obj-$(CONFIG_KSU_SUSFS) += susfs/
 
 LPATH := /usr/bin/env PATH="$$PATH":/usr/bin:/usr/local/bin
 MDIR := $(dir $(abspath $(lastword $(MAKEFILE_LIST))))
@@ -138,24 +139,21 @@ endif
 KSU_NEW_DCACHE_FLUSH := $(shell grep -q __flush_dcache_area $(srctree)/arch/arm64/include/asm/cacheflush.h ; echo $$?)
 $(info -- KernelSU-Next new DCACHE flush: $(KSU_NEW_DCACHE_FLUSH))
 
-ifndef KSU_NEXT_MANAGER_SIZE
-KSU_NEXT_MANAGER_SIZE := 0x3e6
-endif
-
-ifndef KSU_NEXT_MANAGER_HASH
-KSU_NEXT_MANAGER_HASH := 79e590113c4c4c0c222978e413a5faa801666957b1212a328e46c00c69821bf7
-endif
-
-ifdef KSU_MANAGER_PACKAGE
+# LiptonSU is the only privileged manager. Retain the established signature
+# verifier and bind package identity as well as the release signing certificate.
+override KSU_MANAGER_PACKAGE := org.liptonkernel.su
 ccflags-y += -DKSU_MANAGER_PACKAGE=\"$(KSU_MANAGER_PACKAGE)\"
-$(info -- KernelSU-Next Manager package name: $(KSU_MANAGER_PACKAGE))
+ifndef LIPTONSU_MANAGER_SIZE
+LIPTONSU_MANAGER_SIZE := 0x38e
 endif
-
-$(info -- KernelSU-Next Manager signature size: $(KSU_NEXT_MANAGER_SIZE))
-$(info -- KernelSU-Next Manager signature hash: $(KSU_NEXT_MANAGER_HASH))
-
-ccflags-y += -DEXPECTED_MANAGER_SIZE=$(KSU_NEXT_MANAGER_SIZE)
-ccflags-y += -DEXPECTED_MANAGER_HASH=\"$(KSU_NEXT_MANAGER_HASH)\"
+ifndef LIPTONSU_MANAGER_HASH
+LIPTONSU_MANAGER_HASH := c8751c1d29e0cbebbcf6c03dabbd329ed17f52961b678121a1c1a82c9dd5e296
+endif
+ccflags-y += -DEXPECTED_MANAGER_SIZE=$(LIPTONSU_MANAGER_SIZE)
+ccflags-y += -DEXPECTED_MANAGER_HASH=\"$(LIPTONSU_MANAGER_HASH)\"
+$(info -- LiptonSU Manager package: $(KSU_MANAGER_PACKAGE))
+$(info -- LiptonSU Manager signature size: $(LIPTONSU_MANAGER_SIZE))
+$(info -- LiptonSU Manager signature hash: $(LIPTONSU_MANAGER_HASH))
 
 ccflags-y += -DKSU_NEW_DCACHE_FLUSH=$(KSU_NEW_DCACHE_FLUSH)
 

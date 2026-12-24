@@ -2,19 +2,22 @@ package com.rifsxd.ksunext.ui.theme
 
 import androidx.compose.ui.graphics.Color
 
-val PRIMARY = Color(0xFF8AADF4)           // Catppuccin Blue
-val PRIMARY_LIGHT = Color(0xFFB7BDF8)     // Catppuccin Lavender
-val SECONDARY_LIGHT = Color(0xFFA6DA95)   // Catppuccin Green
+// LiptonSU Material 3 Expressive + Liquid Glass optical palette
+val PRIMARY = Color(0xFF4FC3F7)           // Lipton Ice Cyan
+val PRIMARY_LIGHT = Color(0xFF0284C7)     // Deep Glacier Blue (light mode contrast)
+val SECONDARY_LIGHT = Color(0xFF14B8A6)   // Mint Aqua
 
-val PRIMARY_DARK = Color(0xFF7DC4E4)      // Catppuccin Sky
-val SECONDARY_DARK = Color(0xFFF5BDE6)    // Catppuccin Pink
+val PRIMARY_DARK = Color(0xFF7DD3FC)      // Optical Sky
+val SECONDARY_DARK = Color(0xFF5EEAD4)    // Glass Teal
 
-val AMOLED_BLACK = Color(0xFF000000)      // Pure black for AMOLED
+val AMOLED_BLACK = Color(0xFF000000)      // Pure AMOLED black
+val OBSIDIAN_BG = Color(0xFF0B0F14)       // Deep Slate Obsidian
+val GLASS_SURFACE = Color(0xFF151C24)     // Frosted card tint
 
-val DARK_PURPLE = Color(0xFF6E6CB6)       // Catppuccin Mauve (dark purple)
-val DARK_GREY = Color(0xFF363A4F)         // Catppuccin Surface (dark grey)
+val DARK_PURPLE = Color(0xFF6366F1)       // Expressive Indigo accent
+val DARK_GREY = Color(0xFF1E293B)         // Slate Surface
 
-val GREEN = Color(0xFF4CAF50)             // Green
-val RED = Color(0xFFF44336)               // Red
-val YELLOW = Color(0xFFFFEB3B)            // Yellow
-val ORANGE = Color(0xFFFF9800)            // Orange
+val GREEN = Color(0xFF34D399)             // Emerald Mint
+val RED = Color(0xFFF87171)               // Soft Coral Red
+val YELLOW = Color(0xFFFBBF24)            // Warm Amber
+val ORANGE = Color(0xFFFB923C)            // Vivid Apricot

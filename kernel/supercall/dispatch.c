@@ -33,6 +33,8 @@ static int do_grant_root(void __user *arg)
 
     pr_info("allow root for: %d\n", audit_uid);
     ret = escape_with_root_profile();
+    if (!ret)
+        ksu_consume_one_shot_uid(audit_uid);
     ksu_sulog_emit_grant_root(ret, audit_uid, audit_euid, GFP_KERNEL);
     ksu_compat_sulog('i');
 

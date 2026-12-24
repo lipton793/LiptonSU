@@ -285,6 +285,35 @@ bool __ksu_is_allow_uid(uid_t uid)
 	return false;
 }
 
+bool ksu_consume_one_shot_uid(uid_t uid)
+{
+	struct perm_data *p;
+	bool consumed = false;
+
+	if (forbid_system_uid(uid) || unlikely(is_uid_manager(uid)))
+		return false;
+
+	mutex_lock(&allowlist_mutex);
+	hash_for_each_possible(allow_list, p, list, uid) {
+		if (uid == p->profile.curr_uid && p->profile.allow_su &&
+		    !p->profile.rp_config.use_default &&
+		    (p->profile.rp_config.profile.flags & FLAG_KSU_ONE_SHOT)) {
+			p->profile.allow_su = false;
+			p->profile.nrp_config.use_default = true;
+			p->profile.nrp_config.profile.umount_modules = default_non_root_profile.umount_modules;
+			consumed = true;
+			pr_info("LiptonSU: consumed one-shot root grant for uid=%d (%s)\n",
+				uid, p->profile.key);
+			break;
+		}
+	}
+	mutex_unlock(&allowlist_mutex);
+
+	if (consumed)
+		ksu_persistent_allow_list();
+	return consumed;
+}
+
 bool ksu_is_uid_granted_root(uid_t uid)
 {
 	if (unlikely(uid == 0)) {

@@ -358,6 +358,31 @@ int ksu_lsm_hook(struct ksu_lsm_hook *hook)
         }
     }
 
+    /* LTO fallback: address-based walk found no match -- ThinLTO may
+     * rename the symbol (e.g. .llvm.XXXX suffix). Use head_offset to go
+     * directly to the correct hlist_head and take its first entry. */
+    if (!selected_entry && !hook->offset) {
+        struct hlist_head *target_head =
+            (struct hlist_head *)(heads_addr + hook->head_offset);
+        hlist_for_each_entry(entry, target_head, list) {
+            void **slot = (void **)((char *)entry + hook->hook_offset);
+            void *current_origin = READ_ONCE(*slot);
+            int j;
+            for (j = 0; j < ksu_lsm_hook_count; j++) {
+                if (ksu_lsm_hook_entries[j].hook->replacement == current_origin) {
+                    current_origin = ksu_lsm_hook_entries[j].hook->original;
+                    break;
+                }
+            }
+            selected_entry = entry;
+            selected_slot = slot;
+            selected_origin = current_origin;
+            pr_info("lsm_hook: LTO fallback — using head_offset for %s in %s\n",
+                    hook->target_name, hook->head_name ?: "unknown");
+            break;
+        }
+    }
+
     if (!selected_entry) {
         pr_err("lsm_hook: target %s not found in head %s\n", target_name, hook->head_name ?: "unknown");
         ret = -ENOENT;

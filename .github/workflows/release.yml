@@ -23,9 +23,9 @@ jobs:
               if [ -d "$dir" ]; then
                  echo "----- Rename $dir -----"
                  ksud_platform_name=$(basename "$dir")
-                 find "$dir" -type f -name "ksud" -path "*/release/*" | while read -r ksud_file; do
+                 find "$dir" -type f -name "lsud" -path "*/release/*" | while read -r ksud_file; do
                    if [ -f "$ksud_file" ]; then
-                     mv "$ksud_file" "ksud/$ksud_platform_name"
+                     mv "$ksud_file" "lsud/$ksud_platform_name"
                    fi
                  done
               fi
@@ -84,4 +84,4 @@ jobs:
             boot-images-*/Image-*/*.img.gz
             kernel-WSA*.zip
             kernel-ARCVM*.zip
-            ksud/ksud-*
+            lsud/lsud-*

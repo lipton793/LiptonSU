@@ -376,4 +376,327 @@
   <string name="susfs_unload_in_progress">Unloading SUSFS LKM</string>
   <string name="susfs_unload_success">SUSFS LKM unloaded</string>
   <string name="susfs_unload_failed">Failed to unload SUSFS LKM</string>
+
+    <!-- LiptonSU Workbench localization. Automatic translation draft; keep indexed format arguments and technical terms. -->
+    <string name="workbench_completed" formatted="false">"Завършен"</string>
+    <string name="workbench_not_completed" formatted="false">"Не е завършено"</string>
+    <string name="workbench_no_completion_confirmation" formatted="false">"Няма потвърждение за завършване"</string>
+    <string name="workbench_failed_to_check_result" formatted="false">"Неуспешна проверка на резултата"</string>
+    <string name="workbench_configuration_accepted" formatted="false">"Конфигурацията е приета"</string>
+    <string name="workbench_previous_configuration_restored" formatted="false">"Предишната конфигурация е възстановена"</string>
+    <string name="workbench_mounting" formatted="false">"Монтаж"</string>
+    <string name="workbench_unmount" formatted="false">"Демонтиране"</string>
+    <string name="workbench_system_properties" formatted="false">"Системни свойства"</string>
+    <string name="workbench_android_settings" formatted="false">"Настройки на Android"</string>
+    <string name="workbench_network_commands" formatted="false">"Мрежови команди"</string>
+    <string name="workbench_starting_su" formatted="false">"Стартиране на su"</string>
+    <string name="workbench_deleting_files" formatted="false">"Изтриване на файлове"</string>
+    <string name="workbench_raw_writes" formatted="false">"Необработени записи"</string>
+    <string name="workbench_loading_a_kernel_module" formatted="false">"Зареждане на модул на ядрото"</string>
+    <string name="workbench_selinux_changes" formatted="false">"SELinux промени"</string>
+    <string name="workbench_dynamic_execution" formatted="false">"Динамично изпълнение"</string>
+    <string name="workbench_files_changed_after_the_preview_the_task_was" formatted="false">"Файловете са променени след прегледа. Задачата не е изпълнена. Прегледайте отново промените."</string>
+    <string name="workbench_the_files_have_already_changed_since_the_session" formatted="false">"Файловете вече са променени след сесията. За да се избегне презаписването на нови данни, възстановяването беше отменено."</string>
+    <string name="workbench_the_liptonsu_service_update_is_incomplete_select_finish" formatted="false">"Актуализацията на услугата LiptonSU е непълна. Изберете „Завършване на актуализирането“, след което опитайте отново."</string>
+    <string name="workbench_there_are_no_changes_to_revert_in_this" formatted="false">"Няма промени за връщане в тази сесия."</string>
+    <string name="workbench_the_file_was_not_found_in_the_selected" formatted="false">"Файлът не е намерен в избраната работна папка. Изберете съществуващ файл или първо създайте такъв."</string>
+    <string name="workbench_required_isolation_could_not_be_established_on_this" formatted="false">"Необходимата изолация не можа да бъде установена на това устройство. Задачата не е изпълнена с неограничен root. Вижте доклада за подробности."</string>
+    <string name="workbench_zip_data_failed_the_integrity_check_no_module" formatted="false">"ZIP данните не преминаха проверката за цялост. Не са изпълнени модулни файлове. Изтеглете друго копие на архива."</string>
+    <string name="workbench_zip_does_not_contain_a_valid_module_description" formatted="false">"ZIP не съдържа валидно описание на модула. Уверете се, че е избран инсталационният архив на модула, а не изходният архив."</string>
+    <string name="workbench_the_zip_contains_unsupported_paths_links_or_duplicate" formatted="false">"ZIP съдържа неподдържани пътища, връзки или дублирани имена. Обработката е отказана; няма изпълнени файлове."</string>
+    <string name="workbench_the_task_has_timed_out_the_executor_is" formatted="false">"Времето за изчакване на задачата е изтекло. Изпълнителят е спрян; вече направените промени се показват в хронологията."</string>
+    <string name="workbench_a_module_includes_custom_init_commands_this_version" formatted="false">"Модулът включва персонализирани команди за стартиране. Тази версия не може безопасно да превключва комплекти модули, съдържащи тези команди."</string>
+    <string name="workbench_first_complete_the_already_prepared_installation_update_or" formatted="false">"Първо завършете вече подготвената инсталация, актуализация или премахване на модули."</string>
+    <string name="workbench_a_module_set_switch_is_already_scheduled_wait" formatted="false">"Превключването на набор от модули вече е планирано. Изчакайте да приключи или отменете чакащото превключване."</string>
+    <string name="workbench_the_installed_modules_have_changed_reopen_the_module" formatted="false">"Инсталираните модули са променени. Отворете отново комплекта модули и го прегледайте."</string>
+    <string name="workbench_storage_limit_reached_nothing_was_deleted_automatically_save" formatted="false">"Лимитът на хранилището е достигнат. Нищо не беше изтрито автоматично; запишете историята, преди да я архивирате ръчно."</string>
+    <string name="workbench_the_file_was_created_outside_of_this_tool" formatted="false">"Файлът е създаден извън този инструмент и има неподдържани разрешения. Съдържанието му не е променено."</string>
+    <string name="workbench_the_operation_was_not_completed">"Операцията не е завършена. %1$s"</string>
+    <string name="workbench_no_time_specified" formatted="false">"Не е посочен час"</string>
+    <string name="workbench_file_does_not_exist" formatted="false">"Файлът не съществува"</string>
+    <string name="workbench_empty_file" formatted="false">"Празен файл"</string>
+    <string name="workbench_collapse_content" formatted="false">"Свиване на съдържание"</string>
+    <string name="workbench_show_in_full_characters">"Показване изцяло (%1$s знака)"</string>
+    <string name="workbench_error_code">"Код на грешка %1$s"</string>
+    <string name="workbench_hide_technical_data" formatted="false">"Скриване на техническите данни"</string>
+    <string name="workbench_technical_data" formatted="false">"Технически данни"</string>
+    <string name="workbench_before" formatted="false">"Преди"</string>
+    <string name="workbench_after" formatted="false">"След"</string>
+    <string name="workbench_static_analysis_is_complete_the_module_itself_was" formatted="false">"Статичният анализ е завършен. Самият модул не беше изпълнен."</string>
+    <string name="workbench_files_read_size_after_unpacking_mb">"Прочетени файлове: %1$s. Размер след разопаковане: %2$s MB."</string>
+    <string name="workbench_archive_data_was_read_and_checked_for_zip" formatted="false">"✓ Архивните данни бяха прочетени и проверени за ZIP грешки."</string>
+    <string name="workbench_no_overlapping_files_with_enabled_modules_were_found" formatted="false">"При извършените проверки не бяха намерени припокриващи се файлове с активирани модули."</string>
+    <string name="workbench_overlapping_files_with_enabled_modules_review_them_before">"Припокриващи се файлове с активирани модули: %1$s. Прегледайте ги преди инсталиране."</string>
+    <string name="workbench_this_is_not_a_guarantee_of_compatibility_or" formatted="false">"Това не е гаранция за съвместимост или декларация за безопасност."</string>
+    <string name="workbench_save_report" formatted="false">"Запазване на отчета"</string>
+    <string name="workbench_what_commands_were_found" formatted="false">"Кои команди са намерени"</string>
+    <string name="workbench_these_are_commands_in_the_text_of_the" formatted="false">"Това са команди в текста на скриптовете, а не наблюдавани действия или списък с уязвимости."</string>
+    <string name="workbench_no_known_commands_found_unknown_methods_of_execution" formatted="false">"Няма намерени известни команди. Все още са възможни неизвестни методи за изпълнение."</string>
+    <string name="workbench_scripts_containing_variables_or_dynamic_constructs_their_results">"Скриптове, съдържащи променливи или динамични конструкции: %1$s. Техните резултати не бяха оценени."</string>
+    <string name="workbench_contains_selinux_rules" formatted="false">"• Съдържа SELinux правила."</string>
+    <string name="workbench_contains_custom_init_commands" formatted="false">"• Съдържа персонализирани команди за стартиране."</string>
+    <string name="workbench_native_files" formatted="false">"Собствени файлове: "</string>
+    <string name="workbench_hide_script_lines" formatted="false">"Скриване на редовете на скрипт"</string>
+    <string name="workbench_show_where_it_was_found" formatted="false">"Покажете къде е намерен"</string>
+    <string name="workbench_scripts_in_the_archive">"Скриптове в архива: %1$s."</string>
+    <string name="workbench_overlapping_files" formatted="false">"Припокриващи се файлове"</string>
+    <string name="workbench_enabled" formatted="false">"активиран"</string>
+    <string name="workbench_disabled" formatted="false">"деактивирано"</string>
+    <string name="workbench_additional_file_overlaps_are_listed_in_the_full" formatted="false">"Допълнителните припокривания на файлове са изброени в пълния отчет."</string>
+    <string name="workbench_test_run" formatted="false">"Пробно изпълнение"</string>
+    <string name="workbench_the_module_includes_a_supported_test_only_that" formatted="false">"Модулът включва поддържан тест. Само този тест ще се изпълнява в отделна празна работна папка, без достъп до мрежата, изпълнение на shell или инсталиране на модул."</string>
+    <string name="workbench_run_isolated_test" formatted="false">"Изпълнете изолиран тест"</string>
+    <string name="workbench_only_static_analysis_is_available_for_this_zip" formatted="false">"За този ZIP е наличен само статичен анализ."</string>
+    <string name="workbench_ordinary_shell_scripts_require_an_android_environment_this" formatted="false">"Обикновените shell скриптове изискват среда на Android. Тази тестова среда не ги изпълнява."</string>
+    <string name="workbench_the_author_did_not_include_a_supported_lipton" formatted="false">"Авторът не е включил поддържан тестов манифест lipton-lab.json."</string>
+    <string name="workbench_the_attached_test_contains_unsupported_or_incorrect_operations" formatted="false">"Прикаченият тест съдържа неподдържани или неправилни операции."</string>
+    <string name="workbench_unrestricted_root_was_not_used_as_a_fallback" formatted="false">"Неограниченият root не е използван като резервен вариант за изолация."</string>
+    <string name="workbench_games" formatted="false">"Игри"</string>
+    <string name="workbench_report_saved" formatted="false">"Отчетът е запазен."</string>
+    <string name="workbench_failed_to_save_report" formatted="false">"Неуспешно запазване на отчета."</string>
+    <string name="workbench_the_operation_finished_but_the_list_could_not" formatted="false">"Операцията завърши, но списъкът не можа да бъде обновен. Изберете „Опресняване“."</string>
+    <string name="workbench_unknown_error" formatted="false">"Неизвестна грешка"</string>
+    <string name="workbench_task_completed_the_result_is_saved_in_history" formatted="false">"Задачата е изпълнена. Резултатът се запазва в историята."</string>
+    <string name="workbench_result_not_confirmed" formatted="false">"Резултатът не е потвърден"</string>
+    <string name="workbench_cannot_communicate_with_lsud" formatted="false">"Не може да комуникира с lsud"</string>
+    <string name="workbench_failed_to_read_history" formatted="false">"Неуспешно четене на историята"</string>
+    <string name="workbench_the_selected_file_could_not_be_opened" formatted="false">"Избраният файл не можа да бъде отворен"</string>
+    <string name="workbench_zip_size_exceeds_64_mb" formatted="false">"Размерът на ZIP надвишава 64 MB"</string>
+    <string name="workbench_selected_zip" formatted="false">"Избрано ZIP"</string>
+    <string name="workbench_failed_to_check_zip" formatted="false">"Неуспешна проверка на ZIP"</string>
+    <string name="workbench_back" formatted="false">"Назад"</string>
+    <string name="workbench_updated" formatted="false">"Актуализирано."</string>
+    <string name="workbench_refresh" formatted="false">"Опресняване"</string>
+    <string name="workbench_module_sets" formatted="false">"Комплекти модули"</string>
+    <string name="workbench_tasks" formatted="false">"Задачи"</string>
+    <string name="workbench_check_zip" formatted="false">"Проверете ZIP"</string>
+    <string name="workbench_history" formatted="false">"История"</string>
+    <string name="workbench_could_not_complete_the_operation" formatted="false">"Операцията не можа да бъде завършена"</string>
+    <string name="workbench_finish_updating_liptonsu" formatted="false">"Завършете актуализирането на LiptonSU"</string>
+    <string name="workbench_to_switch_sets_on_boot_the_installed_service" formatted="false">"За да превключвате набори при зареждане, инсталираната услуга трябва да съответства на тази компилация на приложението. Ядрото и модулите не са флашнати."</string>
+    <string name="workbench_service_has_been_updated_no_reboot_was_performed" formatted="false">"Услугата е актуализирана. Не е извършено рестартиране."</string>
+    <string name="workbench_finish_updating" formatted="false">"Завършете актуализирането"</string>
+    <string name="workbench_recovery_needs_attention" formatted="false">"Възстановяването изисква внимание"</string>
+    <string name="workbench_previous_activation_has_not_been_fully_restored_the" formatted="false">"Предишното активиране не е напълно възстановено. Стартирането на модулни скриптове е блокирано, за да не се използва частично модифициран набор."</string>
+    <string name="workbench_switchover_scheduled" formatted="false">"Превключването е планирано"</string>
+    <string name="workbench_the_module_set_is_being_checked_during_boot" formatted="false">"Комплектът модули се проверява по време на зареждане"</string>
+    <string name="workbench_module_set" formatted="false">"Комплект модули"</string>
+    <string name="workbench_the_app_does_not_reboot_your_phone_an" formatted="false">"Приложението не рестартира телефона ви. Непотвърденото активиране се връща обратно при по-късно зареждане, ако демонът може да стартира."</string>
+    <string name="workbench_delayed_switching_cancelled" formatted="false">"Отложеното превключване е отменено."</string>
+    <string name="workbench_cancel_switching" formatted="false">"Отмяна на превключването"</string>
+    <string name="workbench_select_set" formatted="false">"Изберете набор"</string>
+    <string name="workbench_work" formatted="false">"Работа"</string>
+    <string name="workbench_no_modules" formatted="false">"Няма модули"</string>
+    <string name="workbench_select_modules_for_the_next_boot_module_data" formatted="false">"Изберете модули за следващото зареждане. Данните на модула не се изтриват или възстановяват."</string>
+    <string name="workbench_there_are_no_installed_modules_yet" formatted="false">"Все още няма инсталирани модули."</string>
+    <string name="workbench_currently_enabled" formatted="false">"В момента е активиран"</string>
+    <string name="workbench_currently_disabled" formatted="false">"В момента е деактивирано"</string>
+    <string name="workbench_set_name" formatted="false">"Задайте име"</string>
+    <string name="workbench_will_be_enabled_disabled">"Ще бъде активирано: %1$s · деактивирано: %2$s"</string>
+    <string name="workbench_apply_after_next_reboot">"Да се приложи ли „%1$s“ след следващото рестартиране?\n\n"</string>
+    <string name="workbench_enable">"Активиране: %1$s\n"</string>
+    <string name="workbench_disable">"Деактивиране: %1$s\n"</string>
+    <string name="workbench_the_states_of_the_modules_will_not_change" formatted="false">"Състоянията на модулите няма да се променят.\n"</string>
+    <string name="workbench_reboot_manually_when_ready_rollback_restores_enable_disable" formatted="false">"\nРестартирайте ръчно, когато сте готови. Връщането възстановява флагове за активиране/деактивиране, а не произволни записи, направени от модули."</string>
+    <string name="workbench_the_set_is_saved_and_scheduled_the_phone" formatted="false">"Наборът е записан и планиран. Телефонът не се рестартира."</string>
+    <string name="workbench_apply_after_reboot" formatted="false">"Прилагане след рестартиране"</string>
+    <string name="workbench_module_set_saved_nothing_has_been_switched" formatted="false">"Наборът модули е запазен. Нищо не е превключено."</string>
+    <string name="workbench_save_only" formatted="false">"Само запазване"</string>
+    <string name="workbench_saved_module_sets" formatted="false">"Запазени комплекти модули"</string>
+    <string name="workbench_modules">"%1$s · модули: %2$s"</string>
+    <string name="workbench_root_access_only_for_the_selected_task" formatted="false">"Root достъп само за избраната задача"</string>
+    <string name="workbench_works_only_with_files_in_a_managed_working" formatted="false">"Работи само с файлове в управлявана работна папка. Няма shell изпълнение, мрежов достъп, монтиране или дъщерни процеси. Системните директории и данните на други приложения не се показват."</string>
+    <string name="workbench_isolation_test_passed_a_separate_worker_created_read" formatted="false">"Тестът за изолация премина: отделен работник създаде, прочете и премахна своя тестов файл. Това не тества обикновените shell модули."</string>
+    <string name="workbench_check_the_isolation_on_this_phone" formatted="false">"Проверете изолацията на този телефон"</string>
+    <string name="workbench_the_test_uses_only_its_temporary_file_in" formatted="false">"Тестът използва само своя временен файл в отделна работна папка."</string>
+    <string name="workbench_personal_folder" formatted="false">"Лична папка"</string>
+    <string name="workbench_working_folder_a_new_folder_will_be_created">"Работна папка: %1$s. След потвърждение ще бъде създадена нова папка."</string>
+    <string name="workbench_hide_folder_setting" formatted="false">"Скриване на настройката за папка"</string>
+    <string name="workbench_another_working_folder" formatted="false">"Друга работеща папка"</string>
+    <string name="workbench_new_folder_name" formatted="false">"Ново име на папка"</string>
+    <string name="workbench_use_latin_letters_numbers_and_hyphens_other_apps" formatted="false">"Използвайте латински букви, цифри и тирета. Папките на други приложения не се показват."</string>
+    <string name="workbench_select_file_from_folder" formatted="false">"Изберете файл от папка"</string>
+    <string name="workbench_the_folder_is_empty_or_has_not_yet" formatted="false">"Папката е празна или все още не е създадена."</string>
+    <string name="workbench_some_files_are_of_unsupported_file_type_size" formatted="false">"Някои файлове са с неподдържан файлов тип, размер или разрешения. Приложението не ги променя автоматично."</string>
+    <string name="workbench_bytes">"%1$s · %2$s байта"</string>
+    <string name="workbench_write" formatted="false">"Пишете"</string>
+    <string name="workbench_read" formatted="false">"Прочетете"</string>
+    <string name="workbench_delete" formatted="false">"Изтриване"</string>
+    <string name="workbench_file_name" formatted="false">"Име на файл"</string>
+    <string name="workbench_new_content" formatted="false">"Ново съдържание"</string>
+    <string name="workbench_16384_bytes">"%1$s / 16384 байта"</string>
+    <string name="workbench_time_limit" formatted="false">"Ограничение във времето"</string>
+    <string name="workbench_s">"%1$s s"</string>
+    <string name="workbench_review_task" formatted="false">"Преглед на задачата"</string>
+    <string name="workbench_check_and_execute" formatted="false">"Проверете и изпълнете"</string>
+    <string name="workbench_nothing_runs_until_you_confirm_expiry_does_not" formatted="false">"Нищо не се изпълнява, докато не потвърдите. Изтичането не отменя записи, които вече са завършени."</string>
+    <string name="workbench_the_session_has_been_saved_in_history" formatted="false">"Сесията е запазена в историята."</string>
+    <string name="workbench_written_bytes">"Написано: %1$s · %2$s байта"</string>
+    <string name="workbench_delete_2">"Изтриване: %1$s"</string>
+    <string name="workbench_open_history" formatted="false">"Отваряне на хронологията"</string>
+    <string name="workbench_check_module_before_installation" formatted="false">"Проверете модула преди инсталиране"</string>
+    <string name="workbench_choose_a_zip_the_app_checks_its_archive" formatted="false">"Изберете ZIP. Приложението проверява своите архивни данни, търси известни скриптови команди и сравнява припокриващи се файлове."</string>
+    <string name="workbench_select_zip" formatted="false">"Изберете ZIP"</string>
+    <string name="workbench_select_another_zip" formatted="false">"Изберете друг ZIP"</string>
+    <string name="workbench_to_retest_select_zip_again" formatted="false">"За да тествате отново, изберете отново ZIP."</string>
+    <string name="workbench_run_only_the_attached_test_in_a_new" formatted="false">"Да се изпълни ли само прикачения тест в нова изолирана папка? Модулът няма да се инсталира, неговите shell скриптове няма да се изпълняват."</string>
+    <string name="workbench_technical_data_2" formatted="false">"\n\nТехнически данни\n"</string>
+    <string name="workbench_history_of_root_operations" formatted="false">"История на root операции"</string>
+    <string name="workbench_managed_tasks_and_available_root_grant_events_appear" formatted="false">"Управляваните задачи и наличните събития за root-grant се показват тук. Това не проследява всяко действие на обикновените root приложения."</string>
+    <string name="workbench_load_history" formatted="false">"Хронология на зареждането"</string>
+    <string name="workbench_sessions">"Сесии: %1$s"</string>
+    <string name="workbench_save_history" formatted="false">"Запазване на историята"</string>
+    <string name="workbench_exports_a_list_of_sessions_not_a_backup" formatted="false">"Експортира списък със сесии, а не резервно копие на всички файлове. Съдържанието на конкретна промяна може да бъде запазено от нейната карта."</string>
+    <string name="workbench_no_tasks_yet_the_result_of_the_first" formatted="false">"Все още няма задачи. Резултатът от първата изпълнена задача ще се появи тук автоматично."</string>
+    <string name="workbench_folder_operations">"Папка: %1$s · операции: %2$s"</string>
+    <string name="workbench_module_label">"Етикет на модула: %1$s"</string>
+    <string name="workbench_task_label">"Етикет на задача: %1$s"</string>
+    <string name="workbench_these_changes_have_already_been_undone" formatted="false">"Тези промени вече са отменени."</string>
+    <string name="workbench_nothing_to_undo_file_contents_did_not_change" formatted="false">"Нищо за отмяна: съдържанието на файла не е променено."</string>
+    <string name="workbench_the_files_changed_later_automatic_rollback_is_not" formatted="false">"Файловете се промениха по-късно. Автоматичното връщане назад не е налично."</string>
+    <string name="workbench_no_full_snapshot_of_the_result_automatic_rollback" formatted="false">"Няма пълна моментна снимка на резултата. Автоматичното връщане назад не е налично."</string>
+    <string name="workbench_supported_changes_can_be_reverted" formatted="false">"Поддържаните промени могат да бъдат отменени."</string>
+    <string name="workbench_what_has_changed" formatted="false">"Какво се е променило"</string>
+    <string name="workbench_restore_preview" formatted="false">"Възстановяване на визуализация"</string>
+    <string name="workbench_revert_changes" formatted="false">"Отмяна на промените"</string>
+    <string name="workbench_show_more_now_of">"Покажи повече · сега %1$s от %2$s"</string>
+    <string name="workbench_root_grants_kernel_events" formatted="false">"Root предоставя · събития на ядрото"</string>
+    <string name="workbench_pid_code">"%1$s · PID %2$s · код %3$s"</string>
+    <string name="workbench_kernel_events_require_the_existing_sulog_feature_the" formatted="false">"Събитията на ядрото изискват съществуващата функция sulog. Приложението не го активира без ваше знание."</string>
+    <string name="workbench_working_folder">"Работна папка: %1$s"</string>
+    <string name="workbench_a_new_empty_working_folder_will_be_created" formatted="false">"Ще бъде създадена нова празна работна папка."</string>
+    <string name="workbench_now" formatted="false">"Сега"</string>
+    <string name="workbench_restore" formatted="false">"Възстановяване"</string>
+    <string name="workbench_the_file_will_be_read">"Файлът „%1$s“ ще бъде прочетен."</string>
+    <string name="workbench_planned" formatted="false">"Планирано"</string>
+    <string name="workbench_time_limit_s_no_network_shell_execution_or">"Време: %1$s s. Няма мрежа, изпълнение на shell или дъщерни процеси."</string>
+    <string name="workbench_files_are_checked_again_before_writing_changes_made" formatted="false">"Файловете се проверяват отново преди запис. Промените, направени след визуализацията, не се презаписват."</string>
+    <string name="workbench_restore_2" formatted="false">"Възстановяване"</string>
+    <string name="workbench_execute" formatted="false">"Изпълнение"</string>
+    <string name="workbench_cancel" formatted="false">"Отказ"</string>
+    <string name="workbench_what_happened" formatted="false">"Какво се случи"</string>
+    <string name="workbench_no_file_content_changes_were_recorded" formatted="false">"Не са записани промени в съдържанието на файла."</string>
+    <string name="workbench_there_is_no_confirmed_result_for">"Няма потвърден резултат за %1$s."</string>
+    <string name="workbench_liptonsu_session_information" formatted="false">"LiptonSU · информация за сесията\n"</string>
+    <string name="workbench_save_change_details" formatted="false">"Запазване на подробностите за промяната"</string>
+    <string name="workbench_close" formatted="false">"Затваряне"</string>
+    <string name="workbench_confirmation" formatted="false">"Потвърждение"</string>
+    <string name="workbench_continue" formatted="false">"Продължи"</string>
+    <string name="workbench_liptonsu_checking_module">"LiptonSU · проверка на модул %1$s"</string>
+    <string name="workbench_the_module_was_not_executed_or_installed" formatted="false">"Модулът не е изпълнен или инсталиран."</string>
+    <string name="workbench_files_size_bytes">"Файлове: %1$s; размер: %2$s байта."</string>
+    <string name="workbench_commands_found_by_heuristics_not_observed_actions" formatted="false">"Команди, намерени от евристика, ненаблюдавани действия:"</string>
+    <string name="workbench_overlapping_files_2">"Припокриващи се файлове: %1$s."</string>
+    <string name="workbench_a_supported_isolated_test_is_available" formatted="false">"Наличен е поддържан изолиран тест."</string>
+    <string name="workbench_a_full_trial_run_of_this_module_is" formatted="false">"Пълно пробно изпълнение на този модул не се поддържа."</string>
+    <string name="workbench_liptonsu_history_of_managed_root_tasks" formatted="false">"LiptonSU · история на управляваните root задачи"</string>
+    <string name="workbench_this_is_not_a_complete_log_of_all" formatted="false">"Това не е пълен регистър на всички промени в Android."</string>
+    <string name="workbench_folder_session">"Папка: %1$s; сесия: %2$s"</string>
+    <string name="flight_recorder_general_script" formatted="false">"Общ скрипт"</string>
+    <string name="flight_recorder_script_started">"%1$s: стартиран скрипт%2$s"</string>
+    <string name="flight_recorder_background_launch_completion_was_not_tracked">"%1$s: стартиране във фонов режим%2$s; завършването не е проследено"</string>
+    <string name="flight_recorder_script_exited">"%1$s: изход от скрипта · %2$s"</string>
+    <string name="flight_recorder_launch_or_wait_error">"%1$s: грешка при стартиране или изчакване · %2$s"</string>
+    <string name="flight_recorder_timed_out_this_does_not_confirm_that_the">"%1$s: времето за изчакване изтече; това не потвърждава, че скриптът е спрял"</string>
+    <string name="flight_recorder_stage_error">"Грешка на етапа %1$s · %2$s"</string>
+    <string name="flight_recorder_stage">"Етап %1$s: "</string>
+    <string name="flight_recorder_new_processes">"нови процеси %1$s, "</string>
+    <string name="flight_recorder_mounts_added">"монтираните %1$s, "</string>
+    <string name="flight_recorder_removed">"премахна %1$s."</string>
+    <string name="flight_recorder_this_is_a_general_snapshot_not_proof_of" formatted="false">"\nТова е обща моментна снимка, а не доказателство за действията на конкретен модул."</string>
+    <string name="flight_recorder_added" formatted="false">"Добавено"</string>
+    <string name="flight_recorder_removed_2" formatted="false">"Премахнато"</string>
+    <string name="flight_recorder_limited_task_started_folder">"Стартирала ограничена задача · папка %1$s"</string>
+    <string name="flight_recorder_limited_task_ended">"Ограничената задача приключи %1$s"</string>
+    <string name="flight_recorder_module_set">"Набор модули: %1$s"</string>
+    <string name="flight_recorder_module_set_switch_scheduled" formatted="false">"Насрочено превключване на набор от модули"</string>
+    <string name="flight_recorder_workbench_event">"Workbench събитие · %1$s"</string>
+    <string name="flight_recorder_log_unavailable_perhaps_the_daemon_has_not_yet" formatted="false">"Дневникът е недостъпен. Може би демонът все още не е актуализиран."</string>
+    <string name="flight_recorder_failed_to_read_log" formatted="false">"Неуспешно четене на регистрационния файл"</string>
+    <string name="flight_recorder_what_the_modules_did" formatted="false">"Какво направиха модулите"</string>
+    <string name="flight_recorder_script_launches_errors_and_boot_observations_recording_is" formatted="false">"Стартиране на скриптове, грешки и наблюдения при зареждане. Записването е по желание и не улавя всяко действие на модула."</string>
+    <string name="flight_recorder_reading" formatted="false">"Чете..."</string>
+    <string name="flight_recorder_recording_enabled" formatted="false">"Записът е активиран"</string>
+    <string name="flight_recorder_recording_disabled" formatted="false">"Записът е деактивиран"</string>
+    <string name="flight_recorder_events">"%1$s · събития: %2$s"</string>
+    <string name="flight_recorder_log_unavailable" formatted="false">"Недостъпен регистрационен файл"</string>
+    <string name="flight_recorder_failed_to_change_recording_setting" formatted="false">"Неуспешна промяна на настройката за запис"</string>
+    <string name="flight_recorder_see_what_happened" formatted="false">"Вижте какво се случи"</string>
+    <string name="flight_recorder_what_happened" formatted="false">"Какво се случи"</string>
+    <string name="flight_recorder_these_are_available_observations_not_complete_change_tracing" formatted="false">"Това са налични наблюдения, а не пълно проследяване на промените. Списъкът може да включва събития от няколко стартирания."</string>
+    <string name="flight_recorder_no_events_yet_enable_recording_to_capture_future" formatted="false">"Все още няма събития. Активирайте записа, за да заснемете бъдещи операции и етапи на зареждане."</string>
+    <string name="flight_recorder_the_last_50_events_are_shown_the_rest" formatted="false">"Показват се последните 50 събития. Останалите могат да бъдат запазени в отчет."</string>
+    <string name="flight_recorder_liptonsu_module_monitoring_not_a_complete_log_of" formatted="false">"LiptonSU · мониторинг на модула\nНе е пълен регистър на всички промени.\n\n"</string>
+    <string name="workbench_liptonsu_tools" formatted="false">"LiptonSU инструменти"</string>
+    <string name="settings_theme_style" formatted="false">Стил на темата</string>
+    <string name="theme_material3_expressive" formatted="false">Material 3 Expressive</string>
+    <string name="theme_material3_summary" formatted="false">Динамични цветове на устройството и изразителни форми</string>
+    <string name="theme_liquid_glass" formatted="false">Liquid Glass</string>
+    <string name="theme_glass_summary" formatted="false">Матово стъкло с размазване на живо и акцент от устройството</string>
+    <string name="theme_miui" formatted="false">MIUI / HyperOS</string>
+    <string name="theme_miui_summary" formatted="false">Плоски групирани карти и долна лента MIUI</string>
+    <string name="workbench_title">Инструменти</string>
+    <string name="overlay_status_title_builtin" formatted="false">Вграден OverlayFS на LiptonSU</string>
+    <string name="overlay_status_title_metamodule" formatted="false">Активен външен метамодул</string>
+    <string name="overlay_status_title_disabled" formatted="false">Вграденият OverlayFS е изключен</string>
+    <string name="overlay_status_title_checking" formatted="false">Проверка на OverlayFS…</string>
+    <string name="overlay_status_title_pending" formatted="false">Вграден OverlayFS (изисква обновяване)</string>
+    <string name="overlay_status_sub_active">Активно • %1$d модул(а), %2$d монтирания — без meta-overlayfs</string>
+    <string name="overlay_status_sub_ready" formatted="false">Готово • Няма модули за монтиране</string>
+    <string name="overlay_status_sub_metamodule" formatted="false">Прехвърлено към инсталирания метамодул</string>
+    <string name="overlay_status_sub_disabled" formatted="false">Изключено чрез /data/adb/ksu/.disable_builtin_mount</string>
+    <string name="overlay_status_sub_checking" formatted="false">Четене на състоянието…</string>
+    <string name="overlay_status_sub_pending" formatted="false">Отворете Инструменти LiptonSU и завършете обновяването</string>
+    <string name="flight_recorder_clear" formatted="false">Изчисти журнала</string>
+    <string name="flight_recorder_cleared" formatted="false">Журналът е изчистен</string>
+    <string name="flight_recorder_toggled_on" formatted="false">Записването е включено</string>
+    <string name="flight_recorder_root_event">Root събитие: %1$s · PID %2$d</string>
+    <string name="workbench_delete_set" formatted="false">Изтрий набора</string>
+    <string name="workbench_set_deleted" formatted="false">Наборът е изтрит</string>
+    <string name="workbench_contains_symlinks">Съдържа %1$d символни връзки (изолираният тест е изключен).</string>
+    <string name="theme_style_miui">HyperOS / MIUI</string>
+    <string name="theme_style_miui_summary">Чистый фон HyperOS, щит Безопасности, плитки 2×2 и цветные иконки</string>
+    <string name="hyper_tile_active">Активно</string>
+    <string name="hyper_tile_builtin">Вградено</string>
+    <string name="wb_tab_guard">Защита</string>
+    <string name="wb_tab_verify">Проверка</string>
+    <string name="wb_tab_rollback">Връщане</string>
+    <string name="wb_daemon_sync_needed">Обновите демон lsud для работы при загрузке</string>
+    <string name="wb_bp_status_line">Сбоев загрузки: %1$d из %2$d</string>
+    <string name="wb_bp_quarantined">Отключены защитой: %1$s</string>
+    <string name="wb_bp_restore_btn">Восстановить</string>
+    <string name="wb_bp_restored">Отключённые модули снова включены</string>
+    <string name="wb_bp_mode_smart">Умная изоляция</string>
+    <string name="wb_bp_mode_all">Отключать все</string>
+    <string name="wb_bp_threshold">Порог сбоев</string>
+    <string name="wb_bp_timeout">Таймаут загрузки</string>
+    <string name="wb_oneshot_sub">Однократная выдача root с автоотзывом</string>
+    <string name="wb_oneshot_grant_btn">Выдать 1 раз</string>
+    <string name="wb_idcheck_sub">SHA-256, CRC32, подпись, ELF arm64 и скрипты</string>
+    <string name="wb_idcheck_expected_hint">Ожидаемый SHA-256 (необязательно)</string>
+    <string name="wb_idcheck_pick_zip">Проверить ZIP-модуль</string>
+    <string name="wb_verdict_verified">Подтверждён</string>
+    <string name="wb_verdict_clean">Чист</string>
+    <string name="wb_verdict_warning">Внимание</string>
+    <string name="wb_verdict_failed">Ошибка</string>
+    <string name="wb_warn_author_changed">Автор отличается от установленного модуля</string>
+    <string name="wb_warn_downgrade">Версия ниже уже установленной</string>
+    <string name="wb_installed_check_title">Целостность установленных</string>
+    <string name="wb_check_btn">Проверить</string>
+    <string name="wb_baseline_btn">Снять эталон</string>
+    <string name="wb_rollback_sub">История версий для быстрого отката</string>
+    <string name="wb_snapshot_btn">Снимок всех</string>
+    <string name="wb_snapshot_saved">Точки отката сохранены</string>
+    <string name="wb_no_snapshots_yet">Сохранённых версий пока нет</string>
+    <string name="wb_current_badge">Текущая</string>
+    <string name="wb_rollback_btn">Откатить</string>
+    <string name="wb_rollback_staged_reboot">Откат на %1$s подготовлен (перезагрузите)</string>
+    <string name="workbench_no_modules_installed">Модули не установлены</string>
+    <string name="workbench_set_saved">Набор модулей сохранён</string>
+    <string name="workbench_save_set">Сохранить</string>
+    <string name="workbench_done_the_set_will_activate_on_the">Набор применится при следующей перезагрузке</string>
+    <string name="workbench_apply_on_next_boot">Применить</string>
+    <string name="workbench_no_recorded_operations_yet">Записей пока нет</string>
+    <string name="workbench_changes_reverted">Изменения отменены</string>
+    <string name="workbench_undo">Отменить</string>
 </resources>

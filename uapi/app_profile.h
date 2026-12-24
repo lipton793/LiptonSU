@@ -10,6 +10,7 @@
 #define KSU_SELINUX_DOMAIN 64
 
 #define FLAG_KSU_NO_NEW_PRIVS (1ULL << 0)
+#define FLAG_KSU_ONE_SHOT (1ULL << 1)
 
 struct root_profile {
     __s32 uid;
