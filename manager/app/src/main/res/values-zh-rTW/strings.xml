@@ -1,0 +1,702 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <string name="issue_report_title">遇到問題？</string>
+  <string name="issue_report_body">發現錯誤或者有改進建議？</string>
+  <string name="issue_report_body_2">請儘快告知我們！</string>
+  <string name="issue_report_github">透過 GitHub 反饋</string>
+  <string name="issue_report_telegram">透過 Telegram 反饋</string>
+  <string name="issue_report_github_link">https://github.com/KernelSU-Next/KernelSU-Next/issues</string>
+  <string name="issue_report_telegram_link">https://t.me/ksunext</string>
+  <string name="confirm">確認</string>
+  <string name="home">首頁</string>
+  <string name="home_not_installed">未安裝</string>
+  <string name="home_click_to_install">點此開始安裝</string>
+  <string name="home_working">工作中</string>
+  <string name="home_module_update_count">可更新模組： %d</string>
+  <string name="home_failure">不支援 | 未整合</string>
+  <string name="home_failure_tip">不支援非 GKI 核心。請將 KernelSU-Next 整合至您的核心中！</string>
+  <string name="home_kernel">核心版本</string>
+  <string name="hook_mode">Hook 模式</string>
+  <string name="enable">啟用</string>
+  <string name="disable">停用</string>
+  <string name="enabled">已啟用</string>
+  <string name="disabled">已停用</string>
+  <string name="home_android">Android 版本</string>
+  <string name="home_manager_version">管理器版本</string>
+  <string name="home_abi">ABI 清單</string>
+  <string name="home_selinux_status">SELinux 狀態</string>
+  <string name="selinux_status_disabled">已停用</string>
+  <string name="selinux_status_enforcing">執行中</string>
+  <string name="selinux_status_permissive">寬容</string>
+  <string name="selinux_status_unknown">未知</string>
+  <string name="superuser">超級使用者</string>
+  <string name="module_failed_to_enable">無法啟用模組：%s</string>
+  <string name="module_failed_to_disable">無法停用模組：%s</string>
+  <string name="module_empty">尚未安裝任何模組</string>
+  <string name="module">模組</string>
+  <string name="module_install_prompt_with_name">即將安裝以下模組：%1$s</string>
+  <string name="anykernel_flash_prompt">即將刷入以下內核 ZIP：%1$s</string>
+  <string name="module_sort_a_to_z">模組名稱（A → Z）</string>
+  <string name="module_sort_z_to_a">模組名稱（Z → A）</string>
+  <string name="module_size_low_to_high">模組大小（從小到大）</string>
+  <string name="module_size_high_to_low">模組大小（從大到小）</string>
+  <string name="uninstall">移除</string>
+  <string name="restore">還原</string>
+  <string name="module_install">安裝</string>
+  <string name="install">安裝</string>
+  <string name="reinstall">重新安裝</string>
+  <string name="reboot">重新啟動</string>
+  <string name="installed">已安裝</string>
+  <string name="uninstalled">重新啟動以完成移除</string>
+  <string name="settings">設定</string>
+  <string name="reboot_userspace">快速重新啟動</string>
+  <string name="reboot_recovery">重新啟動到 Recovery</string>
+  <string name="reboot_bootloader">重新啟動到 Bootloader</string>
+  <string name="reboot_download">重新啟動到 Download</string>
+  <string name="reboot_edl">重新啟動到 EDL</string>
+  <string name="about">關於</string>
+  <string name="module_uninstall_confirm">確定移除「%s」模組？</string>
+  <string name="module_uninstall_success">%s 已移除</string>
+  <string name="module_uninstall_failed">移除失敗</string>
+  <string name="module_restore_confirm">確定要還原模組 %s 嗎？</string>
+  <string name="module_restore_success">已還原 %s</string>
+  <string name="module_restore_failed">還原失敗： %s</string>
+  <string name="module_version">版本</string>
+  <string name="module_author">作者</string>
+  <string name="module_id">模組標識</string>
+  <string name="module_version_code">模組版本</string>
+  <string name="module_update_json">更新配置</string>
+  <string name="module_update_json_empty">無更新配置</string>
+  <string name="enable_developer_options">啟用開發人員選項</string>
+  <string name="enable_developer_options_summary">顯示僅適合開發人員的隱藏設置和調試訊息。</string>
+  <string name="refresh">重新整理</string>
+  <string name="show_system_apps">顯示系統應用</string>
+  <string name="hide_system_apps">隱藏系統應用</string>
+  <string name="export_log">匯出日誌</string>
+  <string name="safe_mode">安全模式</string>
+  <string name="reboot_to_apply">將在重新啟動時生效</string>
+  <string name="module_magisk_conflict">由於與 Magisk 有衝突，所有模組無法使用！</string>
+  <string name="unavailable">無法使用</string>
+  <string name="module_restore">還原模組</string>
+  <string name="module_restore_message">從最近的備份中還原模組。</string>
+  <string name="backup_restore">備份 &amp; 還原</string>
+  <string name="module_backup">備份模組</string>
+  <string name="module_backup_message">備份目前已安裝的模組。</string>
+  <string name="allowlist_restore">還原超級使用者列表</string>
+  <string name="allowlist_restore_message">從最近的備份中還原超級使用者列表。</string>
+  <string name="allowlist_backup">備份超級使用者列表</string>
+  <string name="allowlist_backup_message">備份目前配置的超級使用者列表。</string>
+  <string name="proceed">繼續</string>
+  <string name="cancel">取消</string>
+  <string name="about_source_code">在 %1$s 查看原始碼</string>
+  <string name="profile">應用程式設定檔</string>
+  <string name="profile_default">預設</string>
+  <string name="profile_template">範本</string>
+  <string name="profile_custom">自訂</string>
+  <string name="profile_name">設定檔名稱</string>
+  <string name="profile_namespace">掛載命名空間</string>
+  <string name="profile_namespace_inherited">繼承</string>
+  <string name="profile_namespace_global">全域</string>
+  <string name="profile_namespace_individual">私有</string>
+  <string name="profile_groups">組</string>
+  <string name="profile_capabilities">權能</string>
+  <string name="profile_selinux_context">SELinux</string>
+  <string name="profile_umount_modules">移除模組</string>
+  <string name="failed_to_update_app_profile">為 %s 更新應用程式設定檔失敗</string>
+  <string name="settings_umount_modules_default">預設移除模組</string>
+  <string name="settings_umount_modules_default_summary">程式設定中\"預設移除模組\"的全域預設值，如果啟用，將會為沒有配置的應用移除所有模組針對系統的修改。</string>
+  <string name="profile_selinux_domain">域</string>
+  <string name="profile_selinux_rules">規則</string>
+  <string name="module_update">更新</string>
+  <string name="module_update_available">更新可用</string>
+  <string name="module_updated">重新啟動以完成更新</string>
+  <string name="module_downloading">正在下載模組：%s</string>
+  <string name="module_start_downloading">準備下載模組：%s</string>
+  <string name="new_version_available">發現新版本：%1$s，點此升級。</string>
+  <string name="launch_app">啟動</string>
+  <string name="close">關閉</string>
+  <string name="force_stop_app">強制停止</string>
+  <string name="restart_app">重新啟動</string>
+  <string name="settings_amoled_mode">AMOLED 顯示模式</string>
+  <string name="settings_amoled_mode_summary">啓用 AMOLED 屏幕專用的純黑主題，減少視覺疲勞的同時節約電池使用。</string>
+  <string name="restart_required">需要重新啟動</string>
+  <string name="restart_app_message">請重啓程式確保改動生效。</string>
+  <string name="failed_to_update_sepolicy">為 %s 更新 SELinux 規則失敗</string>
+  <string name="su_not_allowed">無法為 %s 授予超級用戶權限</string>
+  <string name="module_changelog">更新日誌</string>
+  <string name="settings_profile_template">程式設定檔範本</string>
+  <string name="settings_profile_template_summary">管理本地和在線的程式設定檔範本。</string>
+  <string name="app_profile_template_create">新增範本</string>
+  <string name="app_profile_template_edit">編輯範本</string>
+  <string name="app_profile_template_id">範本標識</string>
+  <string name="app_profile_template_id_invalid">範本標識無效</string>
+  <string name="app_profile_template_name">名稱</string>
+  <string name="app_profile_template_description">說明</string>
+  <string name="app_profile_template_save">儲存</string>
+  <string name="app_profile_template_delete">刪除</string>
+  <string name="app_profile_template_view">查看範本</string>
+  <string name="app_profile_template_readonly">唯讀</string>
+  <string name="app_profile_template_id_exist">範本標識已經存在！</string>
+  <string name="app_profile_import_export">匯入／匯出</string>
+  <string name="app_profile_import_from_clipboard">從剪貼簿匯入</string>
+  <string name="app_profile_export_to_clipboard">匯出至剪貼板</string>
+  <string name="app_profile_template_export_empty">無可匯出的本地範本！</string>
+  <string name="app_profile_template_import_success">匯入成功</string>
+  <string name="app_profile_template_sync">與線上範本同步</string>
+  <string name="app_profile_template_save_failed">範本儲存失敗</string>
+  <string name="app_profile_template_import_empty">剪貼簿是空的</string>
+  <string name="module_changelog_failed">獲取更新日誌失敗：%s</string>
+  <string name="settings_check_update">檢查更新</string>
+  <string name="settings_check_update_summary">開啟本應用程式時，自動檢查更新</string>
+  <string name="grant_root_failed">獲取 root 失敗！點擊以重新啟動管理器。</string>
+  <string name="action">執行</string>
+  <string name="webui">WebUI</string>
+  <string name="open">開啟</string>
+  <string name="enable_web_debugging">啟用 WebView 偵錯</string>
+  <string name="enable_web_debugging_summary">可用於偵錯 WebUI，僅在需要時啟用。</string>
+  <string name="direct_install">直接安裝（推薦）</string>
+  <string name="select_file">選取檔案</string>
+  <string name="flash_module">刷入模組</string>
+  <string name="flash_anykernel">刷入 AnyKernel (.zip)</string>
+  <string name="install_inactive_slot">安裝到非使用中的槽位（OTA 更新後）</string>
+  <string name="install_inactive_slot_warning">將在重新啟動後 **強制** 切換到另一個槽位！\n注意只能在 OTA 更新完成後的重新啟動之前使用。\n確認？</string>
+  <string name="install_next">下一步</string>
+  <string name="select_file_tip">建議選擇 %1$s 分區鏡像!</string>
+  <string name="select_kmi">選擇 KMI</string>
+  <string name="settings_uninstall">移除</string>
+  <string name="settings_uninstall_temporary">暫時性移除</string>
+  <string name="settings_uninstall_permanent">永久性移除</string>
+  <string name="settings_restore_stock_image">還原原廠鏡像</string>
+  <string name="flashing">刷入中</string>
+  <string name="flash_success">刷入完成</string>
+  <string name="flash_failed">刷入失敗</string>
+  <string name="selected_lkm">已選擇的 LKM：%s</string>
+  <string name="save_log">儲存日誌</string>
+  <string name="log_saved">日誌已儲存</string>
+  <string name="send_log">分享日誌</string>
+  <string name="settings_language">語言設定</string>
+  <string name="system_default">系統預設值</string>
+  <string name="settings_banner">啓用橫幅</string>
+  <string name="settings_banner_summary">展示模組背景橫幅。</string>
+  <string name="customization">介面選項</string>
+  <string name="developer">開發者</string>
+  <string name="sucompat_disabled">SU 相容已停用</string>
+  <string name="zygisk_required">需要 Zygisk</string>
+  <string name="zygisk_status">Zygisk 注入</string>
+  <string name="zygisk">Zygisk</string>
+  <string name="home_superuser_count_singular">超級使用者</string>
+  <string name="home_superuser_count_plural">超級使用者</string>
+  <string name="home_module_count_singular">模組</string>
+  <string name="home_module_count_plural">模組</string>
+  <string name="module_sort_enabled_first">依啟用狀態優先排序</string>
+  <string name="module_sort_action_first">依支援執行優先排序</string>
+  <string name="module_sort_webui_first">依具備 WebUI 優先排序</string>
+  <string name="meta_module">核心模組</string>
+  <string name="donate">捐贈</string>
+  <string name="meta_module_screen">核心模組</string>
+  <string name="latest_version">已經是最新版本</string>
+  <string name="module_repo_screen">模組儲存庫</string>
+  <string name="loading">讀取中...</string>
+  <string name="retry">重試</string>
+  <string name="error_loading_modules">載入模組時發生錯誤</string>
+  <string name="module_shortcut_title">建立捷徑</string>
+  <string name="module_shortcut_name_label">捷徑名稱</string>
+  <string name="module_shortcut_icon_pick">選擇自訂圖示</string>
+  <string name="module_shortcut_add">新增捷徑到桌面</string>
+  <string name="module_shortcut_not_supported">啟動器不支援桌面捷徑。</string>
+  <string name="module_shortcut_created">已在桌面建立捷徑。</string>
+  <string name="module_shortcut_updated">已更新捷徑。</string>
+  <string name="module_shortcut">模組捷徑</string>
+  <string name="create_webui_shortcut">建立 WebUI 捷徑</string>
+  <string name="create_action_shortcut">建立執行捷徑</string>
+  <string name="customize_your_module_shortcut">自訂模組捷徑</string>
+  <string name="module_shortcut_icon_label">圖示</string>
+  <string name="module_shortcut_icon_changed">變更圖示</string>
+  <string name="module_shortcut_icon_tap_to_replace">點選替換</string>
+  <string name="module_shortcut_icon_select_from_gallery">從相簿選擇</string>
+  <string name="module_shortcut_pick_icon">選擇圖示</string>
+  <string name="set_selinux">SELinux 寬容模式</string>
+  <string name="set_selinux_summary">設定 SELinux 為寬容模式。</string>
+  <string name="main">主要的</string>
+  <string name="spoofed"></string>
+  <string name="select_build_type">選擇建置類型</string>
+  <string name="home_module_update_available">更新可用！</string>
+  <string name="non_free_repo">非自由軟體儲存庫</string>
+  <string name="non_free_repo_summary">包含使用非自由許可協議的模組。</string>
+  <string name="no_repositories_configured">未配置任何儲存庫。請在下方新增一個。</string>
+  <string name="add_repository">新增儲存庫</string>
+  <string name="reset_to_default">重設為預設值</string>
+  <string name="supported">支援</string>
+  <string name="home_susfs_version">SuSFS 版本</string>
+  <string name="settings_enable_su">傳統 SU 命令支援</string>
+  <string name="settings_enable_su_summary">暫時禁止任何應用程式透過 su 命令取得 Root 權限（現有的 Root 程序不受影響）。</string>
+  <string name="settings_enable_kernel_umount">核心層級移除模組</string>
+  <string name="settings_enable_kernel_umount_summary">在核心層級移除模組。</string>
+  <string name="settings_enable_avc_spoof">AVC spoofing</string>
+  <string name="settings_enable_avc_spoof_summary">修復日誌中 avc denial 導致的 Selinux 上下文洩漏。</string>
+  <string name="manage_repositories">管理儲存庫</string>
+  <string name="app_name">KernelSU-Next</string>
+  <string name="require_kernel_version">目前 KernelSU-Next 版本 %1$d 過低，管理員無法正常工作，請升級內核 KernelSU-Next 版本至 %2$d 或以上！</string>
+  <string name="profile_umount_modules_summary">啟用選項後，KernelSU 會將應用程式內遭模組修改的檔案恢復原狀。</string>
+  <string name="settings_uninstall_temporary_message">暫時移除 KernelSU Next， 設備下次重新啓動後還原至原始狀態。</string>
+  <string name="settings_uninstall_permanent_message">徹底永久移除 KernelSU Next，將失去 Root 權限及所有已安裝的模組。</string>
+  <string name="settings_restore_stock_image_message">還原原廠鏡像 (若存在備份)，一般在OTA前使用；如果需要移除 KernelSU Next, 請使用“永久移除”。</string>
+  <string name="backup_success">備份完成</string>
+  <string name="backup_failed">備份失敗</string>
+  <string name="restore_success">還原成功</string>
+  <string name="restore_failed">還原失敗</string>
+  <string name="jailbreak_mode">越獄模式</string>
+  <string name="contributors">貢獻人員</string>
+  <string name="support">技術支援</string>
+  <string name="home_metamodule_status">核心模組狀態</string>
+  <string name="home_seccomp_status">Secomp 狀態</string>
+  <string name="seccomp_status_not_supported">未支援</string>
+  <string name="seccomp_status_strict">嚴格的</string>
+  <string name="seccomp_status_filter">篩選器</string>
+  <string name="seccomp_status_disabled">已停用</string>
+  <string name="seccomp_status_unknown">未知的</string>
+  <string name="module_sort_stars_low_to_high">模組大小（從小到大）</string>
+  <string name="module_sort_stars_high_to_low">模組大小（從大到小）</string>
+  <string name="settings_adb_root">ADB Root</string>
+  <string name="settings_adb_root_summary">以 root 權限運行 adbd 守護進程</string>
+  <string name="settings_selinux_hide">隱藏 SELinux 修改</string>
+  <string name="settings_selinux_hide_summary">阻止應用程式檢測 SELinux 修改</string>
+  <string name="settings_selinux_hide_reboot_required">重新啟動後生效</string>
+  <string name="settings_selinux_hide_failed">錯誤: %d</string>
+  <string name="allow_shell">總是給 shell 授予 root 權限</string>
+  <string name="allow_shell_summary">總是允許 adb shell 調用 su ，非必要請勿開啟。</string>
+  <string name="enable_adb">啟動時強制啟用 ADB 調試</string>
+  <string name="enable_adb_summary">強制允許 USB 調試並取消 adb 認證，非必要請勿開啟。</string>
+  <string name="advanced_options">進階選項</string>
+  <string name="expand">展開</string>
+  <string name="feature_status_unsupported_summary">此內核不支援此功能</string>
+  <string name="feature_status_managed_summary">此功能由模組管理</string>
+  <string name="sulog_log_files">日誌檔案</string>
+  <string name="sulog_failed_to_load">載入SU 日誌失敗</string>
+  <string name="sulog_disabled_title">SU 日誌功能未啟用</string>
+  <string name="sulog_unsupported_title">SU 日誌記錄功能尚未被支援</string>
+  <string name="sulog_enable_action">啟用</string>
+  <string name="sulog_filter_title">按類型過濾</string>
+  <string name="sulog_clean_title">清除日誌</string>
+  <string name="sulog_filter_root_execve">執行 Root 進程</string>
+  <string name="sulog_filter_sucompat">傳統 SU</string>
+  <string name="sulog_filter_ioctl_grant_root">授予 root 權限</string>
+  <string name="sulog_filter_daemon_restart">Daemon 重新啟動</string>
+  <string name="sulog_entry_unknown_event">未知事件</string>
+  <string name="sulog_entry_description_sucompat">已攔截 /system/bin/su 請求</string>
+  <string name="sulog_entry_title_root_grant_request">Root 授權請求</string>
+  <string name="sulog_entry_description_ioctl_grant_root">已透過 KernelSU ioctl 授予 Root 權限</string>
+  <string name="sulog_entry_title_daemon_restarted">Daemon 已重新啟動</string>
+  <string name="sulog_entry_title_dropped_events">已捨棄事件</string>
+  <string name="require_manager_version">當前 KernelSU 管理器版本 %1$d 過低，KernelSU 無法正常工作。請將 KernelSU 管理器版本升級至 %2$d 或以上！</string>
+  <string name="profile_flags">標誌</string>
+  <string name="profile_flags_desc_no_new_privs">禁止從此 Root Profile 的上下文中通過 KernelSU 進一步提升權限。</string>
+  <string name="settings_sulog">SU 日誌</string>
+  <string name="settings_sulog_summary">將 root 請求記錄到 KernelSU 的 sulog 文件。</string>
+  <string name="home_working_version">版本：%1$s (%2$s)</string>
+  <string name="sulog_no_log_entries">沒有日誌條目</string>
+  <string name="sulog_dropped">已丟棄</string>
+  <string name="sulog_unknown">未知</string>
+  <string name="sulog_boot_id">啟動 ID：%1$s</string>
+  <string name="sulog_timestamp">時間戳：%1$s</string>
+  <string name="sulog_restart_number">第 %1$s 次重啟</string>
+  <string name="sulog_daemon_restarted">守護程序已重新啟動</string>
+  <string name="sulog_lost_count">丟失 %1$s 條</string>
+  <string name="sulog_pid">PID %1$s</string>
+  <string name="sulog_uid">UID %1$s</string>
+  <string name="sulog_status_success">成功</string>
+  <string name="sulog_status_exit">退出碼 %1$d</string>
+  <string name="home_lkm_update_available">有較新版本的隨附 LKM 可用。點擊以更新。</string>
+  <string name="home_lkm_custom">自訂</string>
+  <string name="require_kernel_version_gki">核心需要更新</string>
+  <string name="select_language">選擇語言</string>
+  <string name="export_log_unrooted">匯出日誌（非root）</string>
+  <string name="settings_navbar">導覽列</string>
+  <string name="settings_navbar_summary">啟用底部導覽列。</string>
+  <string name="settings_app_lock">應用程式鎖</string>
+  <string name="settings_app_lock_summary">當打開應用程式時需要驗證。</string>
+  <string name="settings_app_lock_timeout">寬限期</string>
+  <string name="settings_app_lock_timeout_immediate">立即</string>
+  <string name="settings_app_lock_timeout_1m">1 分鐘</string>
+  <string name="settings_app_lock_timeout_5m">5 分鐘</string>
+  <string name="biometric_prompt_subtitle">解鎖管理器</string>
+  <string name="biometric_prompt_subtitle_module">解鎖 %1$s</string>
+  <string name="settings_app_lock_no_credential">Secure screen lock required.</string>
+  <string name="enable_risk">Enable risk detection</string>
+  <string name="enable_risk_summary">Enable install-time risk detection for modules.</string>
+  <string name="feature_status_forced_summary">This feature is forced by boot config</string>
+  <string name="susfs_load_action">Load SUSFS LKM</string>
+  <string name="susfs_load_button">Load</string>
+  <string name="susfs_load_in_progress">Loading SUSFS LKM</string>
+  <string name="susfs_already_loaded">SUSFS already loaded</string>
+  <string name="susfs_load_summary">Load the SUSFS guard kernel module.</string>
+  <string name="susfs_load_summary_loading">Loading the SUSFS guard module.</string>
+  <string name="susfs_auto_load">Enable auto load</string>
+  <string name="susfs_auto_load_summary">Automatically load the SUSFS module during startup.</string>
+  <string name="susfs_auto_load_enabled">SUSFS auto-load enabled</string>
+  <string name="susfs_auto_load_disabled">SUSFS auto-load disabled</string>
+  <string name="susfs_auto_load_failed">Failed to update SUSFS auto-load</string>
+  <string name="susfs_load_success">SUSFS LKM loaded</string>
+  <string name="susfs_load_failed">Failed to load SUSFS LKM</string>
+  <string name="settings_shell_su_adb_only">Restrict shell root to ADB</string>
+  <string name="settings_shell_su_adb_only_summary">Extra check when Shell is granted root: only processes spawned by adbd or a KernelSU root process (e.g. an ADB module) can use it, preventing apps that obtain shell privileges from escalating to root</string>
+  <string name="install_block_modules">Block kernel modules (risky)</string>
+  <string name="install_block_modules_warning">Stop the listed kernel modules from loading at boot. Blocking a module the system depends on can make the device hang on the boot logo or bootloop (e.g. MediaTek mkp on some devices). Only enable this if you know the modules are safe to block on your device. To recover, flash the stock boot / init_boot image with fastboot.</string>
+  <string name="install_block_modules_list">Modules to block</string>
+  <string name="install_block_modules_summary">Comma-separated module names to stop from loading at boot, e.g. oplus_secure_guard. Leave empty to block nothing.</string>
+  <string name="install_block_modules_invalid">Module names may contain only letters, digits and underscores, each at most 64 characters.</string>
+  <string name="repo_edit_title">Edit Repository</string>
+  <string name="repo_enter_json_url">Enter the module repository JSON URL:</string>
+  <string name="repo_apply">Apply</string>
+  <string name="repo_download">Download</string>
+  <string name="repo_download_error">Error downloading module: %1$s</string>
+  <string name="repo_download_progress">Downloading %1$s</string>
+  <string name="webui_invalid_data_url">Invalid data URL</string>
+  <string name="auth_failed">Authentication failed: %1$s</string>
+  <string name="module_invalid_donate_url">Invalid donation URL</string>
+  <string name="log_saved_to">Log saved to %1$s</string>
+  <string name="feature_not_implemented">Not implemented yet</string>
+  <string name="flash_error_output">Error code: %1$d.\n %2$s Please save and check the log.\n</string>
+  <string name="contributor_lead_developer">Lead Developer</string>
+  <string name="contributor_kernel_author">KernelSU Author</string>
+  <string name="contributor_frontend_maintainer">Frontend Maintainer</string>
+  <string name="contributor_backend_maintainer">Backend Maintainer</string>
+  <string name="contributor_legacy_maintainer">Legacy Maintainer</string>
+  <string name="metamodule_load_failed">Failed to load module list</string>
+  <string name="unknown_error">Unknown error</string>
+  <string name="repo_no_modules">No modules found across all repositories</string>
+  <string name="webui_file_prepare_failed">Error preparing file: %1$s</string>
+  <string name="profile_selinux_domain_invalid">Domain must be in the format of user:role:type:level</string>
+  <string name="profile_selinux_rules_invalid">SELinux rules are invalid!</string>
+  <string name="module_unknown">Unknown Module</string>
+  <string name="template_example_title">Example</string>
+  <string name="template_example_description">This is an example template</string>
+  <string name="susfs_builtin_loaded">SUSFS is built into the kernel</string>
+  <string name="susfs_unload_button">Unload</string>
+  <string name="susfs_unload_in_progress">Unloading SUSFS LKM</string>
+  <string name="susfs_unload_success">SUSFS LKM unloaded</string>
+  <string name="susfs_unload_failed">Failed to unload SUSFS LKM</string>
+
+    <!-- LiptonSU Workbench localization. Automatic translation draft; keep indexed format arguments and technical terms. -->
+    <string name="workbench_completed" formatted="false">"已完成"</string>
+    <string name="workbench_not_completed" formatted="false">"未完成"</string>
+    <string name="workbench_no_completion_confirmation" formatted="false">"未完成確認"</string>
+    <string name="workbench_failed_to_check_result" formatted="false">"檢查結果失敗"</string>
+    <string name="workbench_configuration_accepted" formatted="false">"配置已接受"</string>
+    <string name="workbench_previous_configuration_restored" formatted="false">"恢復先前的配置"</string>
+    <string name="workbench_mounting" formatted="false">"安裝"</string>
+    <string name="workbench_unmount" formatted="false">"卸載"</string>
+    <string name="workbench_system_properties" formatted="false">"系統屬性"</string>
+    <string name="workbench_android_settings" formatted="false">"Android 設定"</string>
+    <string name="workbench_network_commands" formatted="false">"網路指令"</string>
+    <string name="workbench_starting_su" formatted="false">"開始 su"</string>
+    <string name="workbench_deleting_files" formatted="false">"刪除文件"</string>
+    <string name="workbench_raw_writes" formatted="false">"原始寫入"</string>
+    <string name="workbench_loading_a_kernel_module" formatted="false">"載入核心模組"</string>
+    <string name="workbench_selinux_changes" formatted="false">"SELinux 更改"</string>
+    <string name="workbench_dynamic_execution" formatted="false">"動態執行"</string>
+    <string name="workbench_files_changed_after_the_preview_the_task_was" formatted="false">"檔案在預覽後發生變更。任務沒有運行。再次查看更改。"</string>
+    <string name="workbench_the_files_have_already_changed_since_the_session" formatted="false">"自會話以來文件已變更。為了避免覆蓋新數據，恢復被取消。"</string>
+    <string name="workbench_the_liptonsu_service_update_is_incomplete_select_finish" formatted="false">"LiptonSU 服務更新不完整。選擇“完成更新”，然後重試。"</string>
+    <string name="workbench_there_are_no_changes_to_revert_in_this" formatted="false">"此會話中沒有要復原的變更。"</string>
+    <string name="workbench_the_file_was_not_found_in_the_selected" formatted="false">"在選定的工作資料夾中找不到該檔案。選擇現有文件或先建立一個。"</string>
+    <string name="workbench_required_isolation_could_not_be_established_on_this" formatted="false">"無法在此裝置上建立所需的隔離。此任務未使用不受限制的 root 運行。詳情請參閱報告。"</string>
+    <string name="workbench_zip_data_failed_the_integrity_check_no_module" formatted="false">"ZIP 資料未通過完整性檢查。沒有執行任何模組檔案。下載存檔的另一個副本。"</string>
+    <string name="workbench_zip_does_not_contain_a_valid_module_description" formatted="false">"ZIP 不包含有效的模組描述。確保選擇模組的安裝存檔，而不是來源存檔。"</string>
+    <string name="workbench_the_zip_contains_unsupported_paths_links_or_duplicate" formatted="false">"ZIP 包含不支援的路徑、連結或重複名稱。處理被拒絕；沒有執行任何文件。"</string>
+    <string name="workbench_the_task_has_timed_out_the_executor_is" formatted="false">"任務已逾時。執行者停止；已經發生的變化已記錄在歷史中。"</string>
+    <string name="workbench_a_module_includes_custom_init_commands_this_version" formatted="false">"模組包含自訂初始化命令。此版本無法安全地切換包含這些命令的模組集。"</string>
+    <string name="workbench_first_complete_the_already_prepared_installation_update_or" formatted="false">"首先，完成已準備好的模組安裝、更新或刪除。"</string>
+    <string name="workbench_a_module_set_switch_is_already_scheduled_wait" formatted="false">"模組組切換已被排程。等待它完成或取消掛起的切換。"</string>
+    <string name="workbench_the_installed_modules_have_changed_reopen_the_module" formatted="false">"安裝的模組已變更。重新打開模組集並查看它。"</string>
+    <string name="workbench_storage_limit_reached_nothing_was_deleted_automatically_save" formatted="false">"已達到儲存限制。沒有任何內容被自動刪除；在手動存檔之前保存歷史記錄。"</string>
+    <string name="workbench_the_file_was_created_outside_of_this_tool" formatted="false">"該檔案是在此工具之外建立的，並且具有不受支援的權限。其內容沒有改變。"</string>
+    <string name="workbench_the_operation_was_not_completed">"操作未完成。 %1$s"</string>
+    <string name="workbench_no_time_specified" formatted="false">"未指定時間"</string>
+    <string name="workbench_file_does_not_exist" formatted="false">"文件不存在"</string>
+    <string name="workbench_empty_file" formatted="false">"空文件"</string>
+    <string name="workbench_collapse_content" formatted="false">"折疊內容"</string>
+    <string name="workbench_show_in_full_characters">"完整顯示（%1$s 個字元）"</string>
+    <string name="workbench_error_code">"錯誤代碼 %1$s"</string>
+    <string name="workbench_hide_technical_data" formatted="false">"隱藏技術數據"</string>
+    <string name="workbench_technical_data" formatted="false">"技術數據"</string>
+    <string name="workbench_before" formatted="false">"之前"</string>
+    <string name="workbench_after" formatted="false">"後"</string>
+    <string name="workbench_static_analysis_is_complete_the_module_itself_was" formatted="false">"靜態分析完成。模組本身沒有被執行。"</string>
+    <string name="workbench_files_read_size_after_unpacking_mb">"檔案讀取：%1$s。解壓縮後大小：%2$s MB。"</string>
+    <string name="workbench_archive_data_was_read_and_checked_for_zip" formatted="false">"✓ 讀取存檔資料並檢查 ZIP 錯誤。"</string>
+    <string name="workbench_no_overlapping_files_with_enabled_modules_were_found" formatted="false">"在執行的檢查中未發現具有啟用模組的重疊檔案。"</string>
+    <string name="workbench_overlapping_files_with_enabled_modules_review_them_before">"與啟用的模組重疊的檔案：%1$s。安裝前檢查它們。"</string>
+    <string name="workbench_this_is_not_a_guarantee_of_compatibility_or" formatted="false">"這不是相容性保證或安全聲明。"</string>
+    <string name="workbench_save_report" formatted="false">"儲存報告"</string>
+    <string name="workbench_what_commands_were_found" formatted="false">"找到了什麼指令"</string>
+    <string name="workbench_these_are_commands_in_the_text_of_the" formatted="false">"這些是腳本文字中的命令，不是觀察到的操作或漏洞清單。"</string>
+    <string name="workbench_no_known_commands_found_unknown_methods_of_execution" formatted="false">"未找到已知指令。未知的執行方法仍然是可能的。"</string>
+    <string name="workbench_scripts_containing_variables_or_dynamic_constructs_their_results">"包含變數或動態建構的腳本：%1$s。他們的結果沒有被評估。"</string>
+    <string name="workbench_contains_selinux_rules" formatted="false">"• 包含SELinux 規則。"</string>
+    <string name="workbench_contains_custom_init_commands" formatted="false">"• 包含自訂初始化指令。"</string>
+    <string name="workbench_native_files" formatted="false">"本機文件： "</string>
+    <string name="workbench_hide_script_lines" formatted="false">"隱藏腳本行"</string>
+    <string name="workbench_show_where_it_was_found" formatted="false">"顯示它的發現地點"</string>
+    <string name="workbench_scripts_in_the_archive">"檔案中的腳本：%1$s。"</string>
+    <string name="workbench_overlapping_files" formatted="false">"重疊文件"</string>
+    <string name="workbench_enabled" formatted="false">"已啟用"</string>
+    <string name="workbench_disabled" formatted="false">"已停用"</string>
+    <string name="workbench_additional_file_overlaps_are_listed_in_the_full" formatted="false">"完整報告中列出了其他文件重疊。"</string>
+    <string name="workbench_test_run" formatted="false">"試運行"</string>
+    <string name="workbench_the_module_includes_a_supported_test_only_that" formatted="false">"此模組包括支援的測試。只有該測試將在單獨的空工作資料夾中運行，無需網路存取、shell 執行或模組安裝。"</string>
+    <string name="workbench_run_isolated_test" formatted="false">"執行隔離測試"</string>
+    <string name="workbench_only_static_analysis_is_available_for_this_zip" formatted="false">"此 ZIP 只能進行靜態分析。"</string>
+    <string name="workbench_ordinary_shell_scripts_require_an_android_environment_this" formatted="false">"普通的shell腳本需要Android環境。該測試環境不執行它們。"</string>
+    <string name="workbench_the_author_did_not_include_a_supported_lipton" formatted="false">"作者未包含受支援的 lipton-lab.json 測試清單。"</string>
+    <string name="workbench_the_attached_test_contains_unsupported_or_incorrect_operations" formatted="false">"附加測試包含不受支援或不正確的操作。"</string>
+    <string name="workbench_unrestricted_root_was_not_used_as_a_fallback" formatted="false">"無限制的root未用作隔離的後備。"</string>
+    <string name="workbench_games" formatted="false">"遊戲"</string>
+    <string name="workbench_report_saved" formatted="false">"報告已儲存。"</string>
+    <string name="workbench_failed_to_save_report" formatted="false">"無法儲存報告。"</string>
+    <string name="workbench_the_operation_finished_but_the_list_could_not" formatted="false">"操作完成，但清單無法刷新。選擇“刷新”。"</string>
+    <string name="workbench_unknown_error" formatted="false">"未知錯誤"</string>
+    <string name="workbench_task_completed_the_result_is_saved_in_history" formatted="false">"任務完成。結果被保存在歷史中。"</string>
+    <string name="workbench_result_not_confirmed" formatted="false">"結果未確認"</string>
+    <string name="workbench_cannot_communicate_with_lsud" formatted="false">"無法與 lsud 通訊"</string>
+    <string name="workbench_failed_to_read_history" formatted="false">"讀取歷史記錄失敗"</string>
+    <string name="workbench_the_selected_file_could_not_be_opened" formatted="false">"無法開啟所選文件"</string>
+    <string name="workbench_zip_size_exceeds_64_mb" formatted="false">"ZIP 大小超過 64 MB"</string>
+    <string name="workbench_selected_zip" formatted="false">"已選擇 ZIP"</string>
+    <string name="workbench_failed_to_check_zip" formatted="false">"檢查ZIP失敗"</string>
+    <string name="workbench_back" formatted="false">"返回"</string>
+    <string name="workbench_updated" formatted="false">"已更新。"</string>
+    <string name="workbench_refresh" formatted="false">"刷新"</string>
+    <string name="workbench_module_sets" formatted="false">"模組組"</string>
+    <string name="workbench_tasks" formatted="false">"任務"</string>
+    <string name="workbench_check_zip" formatted="false">"檢查ZIP"</string>
+    <string name="workbench_history" formatted="false">"歷史"</string>
+    <string name="workbench_could_not_complete_the_operation" formatted="false">"無法完成操作"</string>
+    <string name="workbench_finish_updating_liptonsu" formatted="false">"完成更新LiptonSU"</string>
+    <string name="workbench_to_switch_sets_on_boot_the_installed_service" formatted="false">"要在啟動時切換集，安裝的服務必須與此應用程式版本相符。內核和模組未刷新。"</string>
+    <string name="workbench_service_has_been_updated_no_reboot_was_performed" formatted="false">"服務已更新。沒有執行重新啟動。"</string>
+    <string name="workbench_finish_updating" formatted="false">"完成更新"</string>
+    <string name="workbench_recovery_needs_attention" formatted="false">"恢復需注意"</string>
+    <string name="workbench_previous_activation_has_not_been_fully_restored_the" formatted="false">"先前的活化尚未完全恢復。模組腳本的啟動被阻止，以免使用部分修改的集。"</string>
+    <string name="workbench_switchover_scheduled" formatted="false">"已安排切換"</string>
+    <string name="workbench_the_module_set_is_being_checked_during_boot" formatted="false">"啟動期間正在檢查模組集"</string>
+    <string name="workbench_module_set" formatted="false">"模組組"</string>
+    <string name="workbench_the_app_does_not_reboot_your_phone_an" formatted="false">"該應用程式不會重新啟動您的手機。如果守護程序可以啟動，則未確認的啟動將在稍後啟動時回滾。"</string>
+    <string name="workbench_delayed_switching_cancelled" formatted="false">"延遲切換已取消。"</string>
+    <string name="workbench_cancel_switching" formatted="false">"取消切換"</string>
+    <string name="workbench_select_set" formatted="false">"選擇設定"</string>
+    <string name="workbench_work" formatted="false">"工作"</string>
+    <string name="workbench_no_modules" formatted="false">"沒有模組"</string>
+    <string name="workbench_select_modules_for_the_next_boot_module_data" formatted="false">"選擇下次啟動的模組。模組資料不會被刪除或恢復。"</string>
+    <string name="workbench_there_are_no_installed_modules_yet" formatted="false">"尚未安裝模組。"</string>
+    <string name="workbench_currently_enabled" formatted="false">"目前已啟用"</string>
+    <string name="workbench_currently_disabled" formatted="false">"目前已停用"</string>
+    <string name="workbench_set_name" formatted="false">"設定名稱"</string>
+    <string name="workbench_will_be_enabled_disabled">"將啟用：%1$s · 停用：%2$s"</string>
+    <string name="workbench_apply_after_next_reboot">"下次重新啟動後套用「%1$s」嗎？\n\n"</string>
+    <string name="workbench_enable">"啟用：%1$s\n"</string>
+    <string name="workbench_disable">"已停用：%1$s\n"</string>
+    <string name="workbench_the_states_of_the_modules_will_not_change" formatted="false">"模組的狀態不會改變。\n"</string>
+    <string name="workbench_reboot_manually_when_ready_rollback_restores_enable_disable" formatted="false">"\n準備好後手動重新啟動。回滾恢復啟用/停用標誌，而不是模組進行的任意寫入。"</string>
+    <string name="workbench_the_set_is_saved_and_scheduled_the_phone" formatted="false">"該集已儲存併計劃。手機沒有重開機。"</string>
+    <string name="workbench_apply_after_reboot" formatted="false">"重啟後應用"</string>
+    <string name="workbench_module_set_saved_nothing_has_been_switched" formatted="false">"模組集已儲存。什麼都沒有改變。"</string>
+    <string name="workbench_save_only" formatted="false">"僅保存"</string>
+    <string name="workbench_saved_module_sets" formatted="false">"已儲存的模組集"</string>
+    <string name="workbench_modules">"%1$s · 模組：%2$s"</string>
+    <string name="workbench_root_access_only_for_the_selected_task" formatted="false">"僅限所選任務的根存取權限"</string>
+    <string name="workbench_works_only_with_files_in_a_managed_working" formatted="false">"僅適用於託管工作資料夾中的檔案。無 shell 執行、網路存取、安裝或子程序。系統目錄和其他應用程式的資料不會暴露。"</string>
+    <string name="workbench_isolation_test_passed_a_separate_worker_created_read" formatted="false">"隔離測試已通過：一個單獨的工作人員建立、讀取並刪除了其測試檔案。這不測試普通的shell模組。"</string>
+    <string name="workbench_check_the_isolation_on_this_phone" formatted="false">"檢查此手機上的隔離"</string>
+    <string name="workbench_the_test_uses_only_its_temporary_file_in" formatted="false">"測試僅使用單獨工作資料夾中的暫存檔案。"</string>
+    <string name="workbench_personal_folder" formatted="false">"個人資料夾"</string>
+    <string name="workbench_working_folder_a_new_folder_will_be_created">"工作資料夾：%1$s。確認後將建立一個新資料夾。"</string>
+    <string name="workbench_hide_folder_setting" formatted="false">"隱藏資料夾設置"</string>
+    <string name="workbench_another_working_folder" formatted="false">"另一個工作資料夾"</string>
+    <string name="workbench_new_folder_name" formatted="false">"新資料夾名稱"</string>
+    <string name="workbench_use_latin_letters_numbers_and_hyphens_other_apps" formatted="false">"使用拉丁字母、數字和連字號。其他應用程式的資料夾不會暴露。"</string>
+    <string name="workbench_select_file_from_folder" formatted="false">"從資料夾中選擇文件"</string>
+    <string name="workbench_the_folder_is_empty_or_has_not_yet" formatted="false">"資料夾為空或尚未建立。"</string>
+    <string name="workbench_some_files_are_of_unsupported_file_type_size" formatted="false">"某些檔案的檔案類型、大小或權限不受支援。應用程式不會自動更改它們。"</string>
+    <string name="workbench_bytes">"%1$s · %2$s 位元組"</string>
+    <string name="workbench_write" formatted="false">"寫"</string>
+    <string name="workbench_read" formatted="false">"讀"</string>
+    <string name="workbench_delete" formatted="false">"刪除"</string>
+    <string name="workbench_file_name" formatted="false">"檔案名"</string>
+    <string name="workbench_new_content" formatted="false">"新內容"</string>
+    <string name="workbench_16384_bytes">"%1$s / 16384 位元組"</string>
+    <string name="workbench_time_limit" formatted="false">"時間限制"</string>
+    <string name="workbench_s">"%1$s s"</string>
+    <string name="workbench_review_task" formatted="false">"審核任務"</string>
+    <string name="workbench_check_and_execute" formatted="false">"檢查並執行"</string>
+    <string name="workbench_nothing_runs_until_you_confirm_expiry_does_not" formatted="false">"在您確認之前不會執行任何操作。過期不會撤銷已經完成的寫入。"</string>
+    <string name="workbench_the_session_has_been_saved_in_history" formatted="false">"此會話已保存在歷史記錄中。"</string>
+    <string name="workbench_written_bytes">"已寫入：%1$s · %2$s 位元組"</string>
+    <string name="workbench_delete_2">"刪除：%1$s"</string>
+    <string name="workbench_open_history" formatted="false">"開啟歷史記錄"</string>
+    <string name="workbench_check_module_before_installation" formatted="false">"安裝前檢查模組"</string>
+    <string name="workbench_choose_a_zip_the_app_checks_its_archive" formatted="false">"選擇 ZIP。該應用程式檢查其存檔數據，查找已知的腳本命令，並比較重疊的檔案。"</string>
+    <string name="workbench_select_zip" formatted="false">"選擇ZIP"</string>
+    <string name="workbench_select_another_zip" formatted="false">"選擇另一個 ZIP"</string>
+    <string name="workbench_to_retest_select_zip_again" formatted="false">"若要重新測試，請再次選擇 ZIP。"</string>
+    <string name="workbench_run_only_the_attached_test_in_a_new" formatted="false">"僅在新的隔離資料夾中執行附加測試？該模組將不會安裝，其 shell 腳本將不會運作。"</string>
+    <string name="workbench_technical_data_2" formatted="false">"\n\n科技數據\n"</string>
+    <string name="workbench_history_of_root_operations" formatted="false">"root 操作歷史記錄"</string>
+    <string name="workbench_managed_tasks_and_available_root_grant_events_appear" formatted="false">"託管任務和可用的 root 授予事件顯示在此。這不會追蹤普通 root 應用程式的每個操作。"</string>
+    <string name="workbench_load_history" formatted="false">"載入歷史記錄"</string>
+    <string name="workbench_sessions">"會話：%1$s"</string>
+    <string name="workbench_save_history" formatted="false">"保存歷史記錄"</string>
+    <string name="workbench_exports_a_list_of_sessions_not_a_backup" formatted="false">"匯出會話列表，而不是所有檔案的備份。特定更改的內容可以從其卡中保存。"</string>
+    <string name="workbench_no_tasks_yet_the_result_of_the_first" formatted="false">"還沒有任務。第一個完成的任務的結果將自動出現在此。"</string>
+    <string name="workbench_folder_operations">"資料夾：%1$s · 操作：%2$s"</string>
+    <string name="workbench_module_label">"模組標籤：%1$s"</string>
+    <string name="workbench_task_label">"任務標籤：%1$s"</string>
+    <string name="workbench_these_changes_have_already_been_undone" formatted="false">"這些變更已被撤銷。"</string>
+    <string name="workbench_nothing_to_undo_file_contents_did_not_change" formatted="false">"無法撤銷：檔案內容未更改。"</string>
+    <string name="workbench_the_files_changed_later_automatic_rollback_is_not" formatted="false">"文件稍後更改。自動回滾不可用。"</string>
+    <string name="workbench_no_full_snapshot_of_the_result_automatic_rollback" formatted="false">"沒有結果的完整快照。自動回滾不可用。"</string>
+    <string name="workbench_supported_changes_can_be_reverted" formatted="false">"支援的變更可以恢復。"</string>
+    <string name="workbench_what_has_changed" formatted="false">"發生了什麼變化"</string>
+    <string name="workbench_restore_preview" formatted="false">"恢復預覽"</string>
+    <string name="workbench_revert_changes" formatted="false">"恢復更改"</string>
+    <string name="workbench_show_more_now_of">"顯示更多 · 現在 %1$s（共 %2$s）"</string>
+    <string name="workbench_root_grants_kernel_events" formatted="false">"Root 授予·內核事件"</string>
+    <string name="workbench_pid_code">"%1$s · PID %2$s · 代碼 %3$s"</string>
+    <string name="workbench_kernel_events_require_the_existing_sulog_feature_the" formatted="false">"核心事件需要現有的 sulog 功能。在您不知情的情況下，該應用程式不會啟用它。"</string>
+    <string name="workbench_working_folder">"工作資料夾：%1$s"</string>
+    <string name="workbench_a_new_empty_working_folder_will_be_created" formatted="false">"將會建立一個新的空工作資料夾。"</string>
+    <string name="workbench_now" formatted="false">"現在"</string>
+    <string name="workbench_restore" formatted="false">"恢復"</string>
+    <string name="workbench_the_file_will_be_read">"將讀取檔案“%1$s”。"</string>
+    <string name="workbench_planned" formatted="false">"計劃"</string>
+    <string name="workbench_time_limit_s_no_network_shell_execution_or">"時間限制：%1$s s。無網路、shell 執行或子進程。"</string>
+    <string name="workbench_files_are_checked_again_before_writing_changes_made" formatted="false">"在寫入之前再次檢查檔案。預覽後所做的更改不會被覆蓋。"</string>
+    <string name="workbench_restore_2" formatted="false">"恢復"</string>
+    <string name="workbench_execute" formatted="false">"執行"</string>
+    <string name="workbench_cancel" formatted="false">"取消"</string>
+    <string name="workbench_what_happened" formatted="false">"發生了什麼事"</string>
+    <string name="workbench_no_file_content_changes_were_recorded" formatted="false">"沒有記錄檔案內容變更。"</string>
+    <string name="workbench_there_is_no_confirmed_result_for">"%1$s 沒有確認結果。"</string>
+    <string name="workbench_liptonsu_session_information" formatted="false">"LiptonSU·會話訊息\n"</string>
+    <string name="workbench_save_change_details" formatted="false">"儲存變更詳細資訊"</string>
+    <string name="workbench_close" formatted="false">"關閉"</string>
+    <string name="workbench_confirmation" formatted="false">"確認"</string>
+    <string name="workbench_continue" formatted="false">"繼續"</string>
+    <string name="workbench_liptonsu_checking_module">"LiptonSU · 檢查模組%1$s"</string>
+    <string name="workbench_the_module_was_not_executed_or_installed" formatted="false">"該模組未執行或安裝。"</string>
+    <string name="workbench_files_size_bytes">"檔案：%1$s；大小：%2$s 位元組。"</string>
+    <string name="workbench_commands_found_by_heuristics_not_observed_actions" formatted="false">"透過啟發式發現的命令，而不是觀察到的操作："</string>
+    <string name="workbench_overlapping_files_2">"重疊檔案：%1$s。"</string>
+    <string name="workbench_a_supported_isolated_test_is_available" formatted="false">"支援的隔離測試可用。"</string>
+    <string name="workbench_a_full_trial_run_of_this_module_is" formatted="false">"不支援此模組的完整試運行。"</string>
+    <string name="workbench_liptonsu_history_of_managed_root_tasks" formatted="false">"LiptonSU · 託管 root 任務的歷史記錄"</string>
+    <string name="workbench_this_is_not_a_complete_log_of_all" formatted="false">"這不是所有 Android 變更的完整日誌。"</string>
+    <string name="workbench_folder_session">"資料夾：%1$s；會話：%2$s"</string>
+    <string name="flight_recorder_general_script" formatted="false">"通用腳本"</string>
+    <string name="flight_recorder_script_started">"%1$s：腳本已啟動%2$s"</string>
+    <string name="flight_recorder_background_launch_completion_was_not_tracked">"%1$s：後台啟動%2$s；未追蹤完成狀況"</string>
+    <string name="flight_recorder_script_exited">"%1$s：腳本已退出 · %2$s"</string>
+    <string name="flight_recorder_launch_or_wait_error">"%1$s：啟動或等待錯誤 · %2$s"</string>
+    <string name="flight_recorder_timed_out_this_does_not_confirm_that_the">"%1$s：超時；這並不能確認腳本已停止"</string>
+    <string name="flight_recorder_stage_error">"階段錯誤 %1$s · %2$s"</string>
+    <string name="flight_recorder_stage">"階段%1$s： "</string>
+    <string name="flight_recorder_new_processes">"新進程%1$s， "</string>
+    <string name="flight_recorder_mounts_added">"坐騎已加 %1$s， "</string>
+    <string name="flight_recorder_removed">"刪除了 %1$s。"</string>
+    <string name="flight_recorder_this_is_a_general_snapshot_not_proof_of" formatted="false">"\n這是一般快照，而不是特定模組操作的證明。"</string>
+    <string name="flight_recorder_added" formatted="false">"已新增"</string>
+    <string name="flight_recorder_removed_2" formatted="false">"已刪除"</string>
+    <string name="flight_recorder_limited_task_started_folder">"有限任務已開始 · 資料夾 %1$s"</string>
+    <string name="flight_recorder_limited_task_ended">"有限任務已結束 %1$s"</string>
+    <string name="flight_recorder_module_set">"模組集：%1$s"</string>
+    <string name="flight_recorder_module_set_switch_scheduled" formatted="false">"已安排模組組切換"</string>
+    <string name="flight_recorder_workbench_event">"Workbench 事件·%1$s"</string>
+    <string name="flight_recorder_log_unavailable_perhaps_the_daemon_has_not_yet" formatted="false">"日誌不可用。也許守護程式尚未更新。"</string>
+    <string name="flight_recorder_failed_to_read_log" formatted="false">"讀取日誌失敗"</string>
+    <string name="flight_recorder_what_the_modules_did" formatted="false">"模組做了什麼"</string>
+    <string name="flight_recorder_script_launches_errors_and_boot_observations_recording_is" formatted="false">"腳本啟動、錯誤和啟動觀察。記錄是可選擇的，並且不會捕獲每個模組操作。"</string>
+    <string name="flight_recorder_reading" formatted="false">"正在閱讀中..."</string>
+    <string name="flight_recorder_recording_enabled" formatted="false">"錄音已啟用"</string>
+    <string name="flight_recorder_recording_disabled" formatted="false">"錄音已停用"</string>
+    <string name="flight_recorder_events">"%1$s · 事件：%2$s"</string>
+    <string name="flight_recorder_log_unavailable" formatted="false">"日誌不可用"</string>
+    <string name="flight_recorder_failed_to_change_recording_setting" formatted="false">"更改錄音設定失敗"</string>
+    <string name="flight_recorder_see_what_happened" formatted="false">"看看發生了什麼"</string>
+    <string name="flight_recorder_what_happened" formatted="false">"發生了什麼事"</string>
+    <string name="flight_recorder_these_are_available_observations_not_complete_change_tracing" formatted="false">"這些是可用的觀察結果，而不是完整的變化追蹤。該清單可能包括來自多個靴子的事件。"</string>
+    <string name="flight_recorder_no_events_yet_enable_recording_to_capture_future" formatted="false">"尚未發生任何事件。啟用記錄以擷取未來的操作和啟動階段。"</string>
+    <string name="flight_recorder_the_last_50_events_are_shown_the_rest" formatted="false">"顯示最後 50 個事件。其餘的可以存到報告中。"</string>
+    <string name="flight_recorder_liptonsu_module_monitoring_not_a_complete_log_of" formatted="false">"LiptonSU·模組監控\n不是所有更改的完整日誌。\n\n"</string>
+    <string name="workbench_liptonsu_tools" formatted="false">"LiptonSU 工具"</string>
+    <string name="settings_theme_style" formatted="false">介面風格</string>
+    <string name="theme_material3_expressive" formatted="false">Material 3 Expressive</string>
+    <string name="theme_material3_summary" formatted="false">裝置動態取色與表現力圓角設計</string>
+    <string name="theme_liquid_glass" formatted="false">Liquid Glass 液態玻璃</string>
+    <string name="theme_glass_summary" formatted="false">跟隨系統強調色的即時背景模糊霧面玻璃</string>
+    <string name="theme_miui" formatted="false">MIUI / HyperOS</string>
+    <string name="theme_miui_summary" formatted="false">簡潔扁平分組卡片與原生 MIUI 導覽列</string>
+    <string name="workbench_title">LiptonSU 工具箱</string>
+    <string name="overlay_status_title_builtin" formatted="false">LiptonSU 內建 OverlayFS</string>
+    <string name="overlay_status_title_metamodule" formatted="false">外部元模組已啟用</string>
+    <string name="overlay_status_title_disabled" formatted="false">內建 OverlayFS 已停用</string>
+    <string name="overlay_status_title_checking" formatted="false">正在檢查 OverlayFS…</string>
+    <string name="overlay_status_title_pending" formatted="false">內建 OverlayFS（需要完成更新）</string>
+    <string name="overlay_status_sub_active">已生效 • %1$d 個模組，%2$d 處掛載 — 無需 meta-overlayfs</string>
+    <string name="overlay_status_sub_ready" formatted="false">就緒 • 暫無需要掛載的模組</string>
+    <string name="overlay_status_sub_metamodule" formatted="false">已交由已安裝的元模組處理</string>
+    <string name="overlay_status_sub_disabled" formatted="false">已透過 /data/adb/ksu/.disable_builtin_mount 停用</string>
+    <string name="overlay_status_sub_checking" formatted="false">正在讀取掛載狀態…</string>
+    <string name="overlay_status_sub_pending" formatted="false">開啟 LiptonSU 工具箱並點擊「完成更新」</string>
+    <string name="flight_recorder_clear" formatted="false">清除日誌</string>
+    <string name="flight_recorder_cleared" formatted="false">日誌已清除</string>
+    <string name="flight_recorder_toggled_on" formatted="false">已啟用模組記錄器</string>
+    <string name="flight_recorder_root_event">Root 事件：%1$s · PID %2$d</string>
+    <string name="workbench_delete_set" formatted="false">刪除模組組合</string>
+    <string name="workbench_set_deleted" formatted="false">模組組合已刪除</string>
+    <string name="workbench_contains_symlinks">包含 %1$d 個符號連結（已停用隔離試運行）。</string>
+    <string name="theme_style_miui">HyperOS / MIUI</string>
+    <string name="theme_style_miui_summary">Pure black/light surfaces, glowing Security shield, 2x2 bento &amp; colourful badges</string>
+    <string name="hyper_tile_active">已啟用</string>
+    <string name="hyper_tile_builtin">核心內建</string>
+    <string name="wb_tab_guard">防護</string>
+    <string name="wb_tab_verify">校驗</string>
+    <string name="wb_tab_rollback">回滾</string>
+    <string name="wb_daemon_sync_needed">Update lsud boot binary to activate changes</string>
+    <string name="wb_bp_status_line">啟動失敗計數: %1$d / %2$d</string>
+    <string name="wb_bp_quarantined">已隔離模組: %1$s</string>
+    <string name="wb_bp_restore_btn">恢復模組</string>
+    <string name="wb_bp_restored">已重新啟用被隔離模組</string>
+    <string name="wb_bp_mode_smart">智慧隔離</string>
+    <string name="wb_bp_mode_all">全部停用</string>
+    <string name="wb_bp_threshold">觸發閾值</string>
+    <string name="wb_bp_timeout">啟動逾時</string>
+    <string name="wb_oneshot_sub">單次授予 Root 後自動收回</string>
+    <string name="wb_oneshot_grant_btn">單次授權</string>
+    <string name="wb_idcheck_sub">SHA-256、CRC32、簽章與 ELF 校驗</string>
+    <string name="wb_idcheck_expected_hint">預期 SHA-256（選填）</string>
+    <string name="wb_idcheck_pick_zip">校驗模組 ZIP</string>
+    <string name="wb_verdict_verified">已驗證</string>
+    <string name="wb_verdict_clean">正常</string>
+    <string name="wb_verdict_warning">警告</string>
+    <string name="wb_verdict_failed">失敗</string>
+    <string name="wb_warn_author_changed">Author differs from installed module</string>
+    <string name="wb_warn_downgrade">Lower versionCode than installed module</string>
+    <string name="wb_installed_check_title">已安裝模組完整性</string>
+    <string name="wb_check_btn">檢查模組</string>
+    <string name="wb_baseline_btn">儲存基線</string>
+    <string name="wb_rollback_sub">依模組儲存多版本快照</string>
+    <string name="wb_snapshot_btn">全部快照</string>
+    <string name="wb_snapshot_saved">回滾快照已儲存</string>
+    <string name="wb_no_snapshots_yet">尚無歷史版本</string>
+    <string name="wb_current_badge">目前</string>
+    <string name="wb_rollback_btn">回滾</string>
+    <string name="wb_rollback_staged_reboot">已準備回滾至 %1$s（重啟生效）</string>
+    <string name="workbench_no_modules_installed">未安装任何模块</string>
+    <string name="workbench_set_saved">模块组合已保存</string>
+    <string name="workbench_save_set">保存组合</string>
+    <string name="workbench_done_the_set_will_activate_on_the">将在下次重启时切换组合</string>
+    <string name="workbench_apply_on_next_boot">应用</string>
+    <string name="workbench_no_recorded_operations_yet">暂无记录</string>
+    <string name="workbench_changes_reverted">已撤销更改</string>
+    <string name="workbench_undo">撤销</string>
+</resources>

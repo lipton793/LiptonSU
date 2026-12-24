@@ -1,0 +1,702 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <string name="issue_report_title">Bạn đang gặp vấn đề?</string>
+  <string name="issue_report_body">Bạn gặp lỗi hay muốn góp ý?</string>
+  <string name="issue_report_body_2">Hãy báo cáo ngay khi có thể!</string>
+  <string name="issue_report_github">Báo cáo trên GitHub</string>
+  <string name="issue_report_telegram">Liên hệ qua Telegram</string>
+  <string name="issue_report_github_link">https://github.com/KernelSU-Next/KernelSU-Next/issues</string>
+  <string name="issue_report_telegram_link">https://t.me/ksunext</string>
+  <string name="confirm">Xác nhận</string>
+  <string name="home">Trang chủ</string>
+  <string name="home_not_installed">Chưa cài đặt</string>
+  <string name="home_click_to_install">Nhấn để cài đặt</string>
+  <string name="home_working">Đang hoạt động</string>
+  <string name="home_module_update_count">Cập nhật: %d</string>
+  <string name="home_failure">Không hỗ trợ | Chưa được tích hợp</string>
+  <string name="home_failure_tip">Kernel Non-GKI không được hỗ trợ. Hãy tích hợp trình điều khiển cũ KernelSU-Next vào kernel của bạn!</string>
+  <string name="home_kernel">Phiên bản Kernel</string>
+  <string name="hook_mode">Chế độ Hook</string>
+  <string name="enable">Bật</string>
+  <string name="disable">Tắt</string>
+  <string name="enabled">Đã bật</string>
+  <string name="disabled">Đã tắt</string>
+  <string name="home_android">Phiên bản Android</string>
+  <string name="home_manager_version">Phiên bản trình quản lý</string>
+  <string name="home_abi">Danh sách ABI</string>
+  <string name="home_selinux_status">Trạng thái SELinux</string>
+  <string name="selinux_status_disabled">Đã tắt</string>
+  <string name="selinux_status_enforcing">Thực thi</string>
+  <string name="selinux_status_permissive">Cho phép</string>
+  <string name="selinux_status_unknown">Không xác định</string>
+  <string name="superuser">Superuser</string>
+  <string name="module_failed_to_enable">Thất bại khi bật mô-đun: %s</string>
+  <string name="module_failed_to_disable">Thất bại khi tắt mô-đun: %s</string>
+  <string name="module_empty">Chưa có mô-đun nào được cài đặt</string>
+  <string name="module">Mô-đun</string>
+  <string name="module_install_prompt_with_name">Các mô-đun sau đây sẽ được cài đặt: %1$s</string>
+  <string name="anykernel_flash_prompt">Các zip kernel sau đây sẽ được flash: %1$s</string>
+  <string name="module_sort_a_to_z">Sắp xếp (A → Z)</string>
+  <string name="module_sort_z_to_a">Sắp xếp (Z → A)</string>
+  <string name="module_size_low_to_high">Sắp xếp (Thấp → Cao)</string>
+  <string name="module_size_high_to_low">Sắp xếp (Cao → Thấp)</string>
+  <string name="uninstall">Gỡ cài đặt</string>
+  <string name="restore">Khôi phục</string>
+  <string name="module_install">Cài đặt</string>
+  <string name="install">Cài đặt</string>
+  <string name="reinstall">Cài đặt lại</string>
+  <string name="reboot">Khởi động lại</string>
+  <string name="installed">Đã cài đặt</string>
+  <string name="uninstalled">Đã gỡ cài đặt</string>
+  <string name="settings">Cài đặt</string>
+  <string name="reboot_userspace">Khởi động lại mềm</string>
+  <string name="reboot_recovery">Khởi động lại vào Recovery</string>
+  <string name="reboot_bootloader">Khởi động lại vào Bootloader</string>
+  <string name="reboot_download">Khởi động lại vào Download</string>
+  <string name="reboot_edl">Khởi động lại vào EDL</string>
+  <string name="about">Về</string>
+  <string name="module_uninstall_confirm">Bạn có chắc muốn gỡ cài đặt mô-đun %s không?</string>
+  <string name="module_uninstall_success">%s đã được gỡ cài đặt</string>
+  <string name="module_uninstall_failed">Thất bại khi gỡ cài đặt: %s</string>
+  <string name="module_restore_confirm">Bạn có chắc muốn khôi phục mô-đun %s không?</string>
+  <string name="module_restore_success">%s đã được khôi phục</string>
+  <string name="module_restore_failed">Thất bại khi khôi phục: %s</string>
+  <string name="module_version">Phiên bản</string>
+  <string name="module_author">Tác giả</string>
+  <string name="module_id">ID</string>
+  <string name="module_version_code">Mã</string>
+  <string name="module_update_json">JSON Cập nhật</string>
+  <string name="module_update_json_empty">Rỗng</string>
+  <string name="enable_developer_options">Bật tùy chọn nhà phát triển</string>
+  <string name="enable_developer_options_summary">Hiện các cài đặt ẩn và thông tin gỡ lỗi chỉ dành cho nhà phát triển.</string>
+  <string name="refresh">Làm mới</string>
+  <string name="show_system_apps">Hiện các ứng dụng hệ thống</string>
+  <string name="hide_system_apps">Ẩn các ứng dụng hệ thống</string>
+  <string name="export_log">Xuất nhật ký</string>
+  <string name="safe_mode">Chế độ an toàn</string>
+  <string name="reboot_to_apply">Khởi động lại để có hiệu lực</string>
+  <string name="module_magisk_conflict">Các mô-đun không khả dụng do xung đột với Magisk!</string>
+  <string name="unavailable">Không khả dụng</string>
+  <string name="module_restore">Khôi phục mô-đun</string>
+  <string name="module_restore_message">Khôi phục các mô-đun từ bản sao lưu gần nhất.</string>
+  <string name="backup_restore">Sao lưu &amp; Khôi phục</string>
+  <string name="module_backup">Sao lưu mô-đun</string>
+  <string name="module_backup_message">Sao lưu các mô-đun hiện đã được cài đặt.</string>
+  <string name="allowlist_restore">Khôi phục allowlist</string>
+  <string name="allowlist_restore_message">Khôi phục allowlist từ bản sao lưu gần đây.</string>
+  <string name="allowlist_backup">Sao lưu allowlist</string>
+  <string name="allowlist_backup_message">Sao lưu allowlist hiện đã được cấu hình.</string>
+  <string name="proceed">Tiến hành</string>
+  <string name="cancel">Hủy</string>
+  <string name="about_source_code">Xem mã nguồn tại %1$s</string>
+  <string name="profile">Hồ sơ Ứng dụng</string>
+  <string name="profile_default">Mặc định</string>
+  <string name="profile_template">Mẫu</string>
+  <string name="profile_custom">Tùy chỉnh</string>
+  <string name="profile_name">Tên hồ sơ</string>
+  <string name="profile_namespace">Không gian tên gắn kết</string>
+  <string name="profile_namespace_inherited">Thừa hưởng</string>
+  <string name="profile_namespace_global">Toàn cầu</string>
+  <string name="profile_namespace_individual">Riêng biệt</string>
+  <string name="profile_groups">Nhóm</string>
+  <string name="profile_capabilities">Tính tương thích</string>
+  <string name="profile_selinux_context">Ngữ cảnh SELinux</string>
+  <string name="profile_umount_modules">Bỏ gắn kết mô-đun</string>
+  <string name="failed_to_update_app_profile">Thất bại khi cập nhật Hồ sơ Ứng dụng cho %s</string>
+  <string name="settings_umount_modules_default">Bỏ gắn kết mô-đun</string>
+  <string name="settings_umount_modules_default_summary">Giá trị mặc định toàn cầu cho \"Bỏ gắn kết mô-đun\" trong Hồ sơ Ứng dụng. Nếu được bật, nó sẽ loại bỏ tất cả các sửa đổi mô-đun đối với hệ thống cho các ứng dụng không có hồ sơ được thiết lập.</string>
+  <string name="profile_selinux_domain">Tên miền</string>
+  <string name="profile_selinux_rules">Quy tắc</string>
+  <string name="module_update">Cập nhật</string>
+  <string name="module_update_available">Cập nhật</string>
+  <string name="module_updated">Đã cập nhật</string>
+  <string name="module_downloading">Đang tải xuống mô-đun: %s</string>
+  <string name="module_start_downloading">Bắt đầu tải xuống: %s</string>
+  <string name="new_version_available">Phiên bản mới %1$s (%2$d) đã có sẵn, nhấn để nâng cấp!</string>
+  <string name="launch_app">Khởi chạy</string>
+  <string name="close">Đóng</string>
+  <string name="force_stop_app">Buộc dừng</string>
+  <string name="restart_app">Khởi động lại</string>
+  <string name="settings_amoled_mode">Chế độ AMOLED</string>
+  <string name="settings_amoled_mode_summary">Bật một chủ đề đen thuần khiết, hữu ích cho màn hình AMOLED để giảm mỏi mắt và tiết kiệm pin.</string>
+  <string name="restart_required">Yêu cầu khởi động lại</string>
+  <string name="restart_app_message">Ứng dụng cần khởi động lại để thay đổi này có hiệu lực.</string>
+  <string name="failed_to_update_sepolicy">Thất bại khi cập nhật quy tắc SELinux cho %s</string>
+  <string name="su_not_allowed">Không thể cấp quyền Superuser cho %s</string>
+  <string name="module_changelog">Nhật ký thay đổi</string>
+  <string name="settings_profile_template">Mẫu Hồ sơ Ứng dụng</string>
+  <string name="settings_profile_template_summary">Quản lý mẫu cục bộ và trực tuyến của Hồ sơ Ứng dụng.</string>
+  <string name="app_profile_template_create">Tạo mẫu</string>
+  <string name="app_profile_template_edit">Sửa mẫu</string>
+  <string name="app_profile_template_id">ID</string>
+  <string name="app_profile_template_id_invalid">ID mẫu không hợp lệ</string>
+  <string name="app_profile_template_name">Tên</string>
+  <string name="app_profile_template_description">Mô tả</string>
+  <string name="app_profile_template_save">Lưu</string>
+  <string name="app_profile_template_delete">Xoá</string>
+  <string name="app_profile_template_view">Xem mẫu</string>
+  <string name="app_profile_template_readonly">Chỉ đọc</string>
+  <string name="app_profile_template_id_exist">ID mẫu đã tồn tại!</string>
+  <string name="app_profile_import_export">Nhập/Xuất</string>
+  <string name="app_profile_import_from_clipboard">Nhập từ bảng nhớ tạm</string>
+  <string name="app_profile_export_to_clipboard">Xuất vào bảng nhớ tạm</string>
+  <string name="app_profile_template_export_empty">Không tìm thấy mẫu cục bộ để xuất!</string>
+  <string name="app_profile_template_import_success">Đã nhập thành công</string>
+  <string name="app_profile_template_sync">Đồng bộ hoá các mẫu trực tuyến</string>
+  <string name="app_profile_template_save_failed">Thất bại khi lưu mẫu</string>
+  <string name="app_profile_template_import_empty">Bảng nhớ tạm đang trống!</string>
+  <string name="module_changelog_failed">Lấy nhật ký thay đổi thất bại: %s</string>
+  <string name="settings_check_update">Kiểm tra cập nhật</string>
+  <string name="settings_check_update_summary">Tự động kiểm tra cập nhật khi mở ứng dụng.</string>
+  <string name="grant_root_failed">Cấp quyền root thất bại! Nhấn để khởi động lại tiến trình của trình quản lý.</string>
+  <string name="action">Hành động</string>
+  <string name="webui">WebUI</string>
+  <string name="open">Mở</string>
+  <string name="enable_web_debugging">Bật gỡ lỗi WebView</string>
+  <string name="enable_web_debugging_summary">Có thể sử dụng để gỡ lỗi WebUI. Vui lòng chỉ bật khi cần thiết.</string>
+  <string name="direct_install">Cài đặt trực tiếp (Khuyến nghị)</string>
+  <string name="select_file">Chọn một tệp</string>
+  <string name="flash_module">Flash Mô-đun</string>
+  <string name="flash_anykernel">Flash AnyKernel (.zip)</string>
+  <string name="install_inactive_slot">Cài đặt vào khe không hoạt động (Sau khi cập nhật OTA)</string>
+  <string name="install_inactive_slot_warning">Thiết bị của bạn sẽ **BUỘC** phải khởi động vào khe không hoạt động hiện tại sau một lần khởi động lại!\nChỉ sử dụng tuỳ chọn này sau khi OTA hoàn tất.\nTiếp tục?</string>
+  <string name="install_next">Tiếp tục</string>
+  <string name="select_file_tip">Phân vùng image %1$s được khuyến nghị!</string>
+  <string name="select_kmi">Chọn KMI</string>
+  <string name="settings_uninstall">Gỡ cài đặt</string>
+  <string name="settings_uninstall_temporary">Gỡ cài đặt tạm thời</string>
+  <string name="settings_uninstall_permanent">Gỡ cài đặt vĩnh viễn</string>
+  <string name="settings_restore_stock_image">Khôi phục image gốc</string>
+  <string name="flashing">Đang Flash</string>
+  <string name="flash_success">Flash thành công</string>
+  <string name="flash_failed">Flash thất bại</string>
+  <string name="selected_lkm">Đã chọn LKM: %s</string>
+  <string name="save_log">Lưu nhật ký</string>
+  <string name="log_saved">Đã lưu nhật ký</string>
+  <string name="send_log">Chia sẻ nhật ký</string>
+  <string name="settings_language">Ngôn ngữ</string>
+  <string name="system_default">Mặc định hệ thống</string>
+  <string name="settings_banner">Bật biểu ngữ</string>
+  <string name="settings_banner_summary">Hiện biểu ngữ nền cho các mô-đun.</string>
+  <string name="customization">Tùy chỉnh</string>
+  <string name="developer">Nhà phát triển</string>
+  <string name="sucompat_disabled">SUCOMPAT BỊ TẮT</string>
+  <string name="zygisk_required">Yêu cầu Zygisk</string>
+  <string name="zygisk_status">Tiêm Zygisk</string>
+  <string name="zygisk">Zygisk</string>
+  <string name="home_superuser_count_singular">Superuser</string>
+  <string name="home_superuser_count_plural">Superuser</string>
+  <string name="home_module_count_singular">Mô-đun</string>
+  <string name="home_module_count_plural">Mô-đun</string>
+  <string name="module_sort_enabled_first">Sắp xếp (Đã bật trước)</string>
+  <string name="module_sort_action_first">Sắp xếp (Hành động trước)</string>
+  <string name="module_sort_webui_first">Sắp xếp (WebUI trước)</string>
+  <string name="meta_module">Meta</string>
+  <string name="donate">Quyên góp</string>
+  <string name="meta_module_screen">Mô-đun Meta</string>
+  <string name="latest_version">Phiên bản Mới nhất</string>
+  <string name="module_repo_screen">Kho Mô-đun</string>
+  <string name="loading">Đang tải...</string>
+  <string name="retry">Thử lại</string>
+  <string name="error_loading_modules">Tải mô-đun lỗi</string>
+  <string name="module_shortcut_title">Tạo lối tắt</string>
+  <string name="module_shortcut_name_label">Tên lối tắt</string>
+  <string name="module_shortcut_icon_pick">Chọn biểu tượng tùy chỉnh</string>
+  <string name="module_shortcut_add">Thêm lối tắt</string>
+  <string name="module_shortcut_not_supported">Trình khởi chạy không hỗ trợ lối tắt desktop.</string>
+  <string name="module_shortcut_created">Lối tắt đã được tạo trên desktop.</string>
+  <string name="module_shortcut_updated">Lối tắt đã được cập nhật.</string>
+  <string name="module_shortcut">Lối tắt Mô-đun</string>
+  <string name="create_webui_shortcut">Tạo Lối tắt WebUI</string>
+  <string name="create_action_shortcut">Tạo Lối tắt Hành động</string>
+  <string name="customize_your_module_shortcut">Tùy chỉnh lối tắt mô-đun của bạn</string>
+  <string name="module_shortcut_icon_label">Biểu tượng</string>
+  <string name="module_shortcut_icon_changed">Thay đổi Biểu tượng</string>
+  <string name="module_shortcut_icon_tap_to_replace">Nhấn để thay thế</string>
+  <string name="module_shortcut_icon_select_from_gallery">Chọn từ bộ sưu tập</string>
+  <string name="module_shortcut_pick_icon">Chọn một Biểu tượng</string>
+  <string name="set_selinux">SELinux Cho phép</string>
+  <string name="set_selinux_summary">Đặt SELinux ở chế độ cho phép.</string>
+  <string name="main">Chính</string>
+  <string name="spoofed">Được giả mạo</string>
+  <string name="select_build_type">Chọn loại bản dựng</string>
+  <string name="home_module_update_available">Cập nhật!</string>
+  <string name="non_free_repo">Kho Không Miễn phí</string>
+  <string name="non_free_repo_summary">Bao gồm các mô-đun có giấy phép không miễn phí.</string>
+  <string name="no_repositories_configured">Chưa có kho nào được cấu hình. Hãy thêm một cái bên dưới.</string>
+  <string name="add_repository">Thêm Kho</string>
+  <string name="reset_to_default">Đặt lại về Mặc định</string>
+  <string name="supported">Được hỗ trợ</string>
+  <string name="home_susfs_version">Phiên bản SuSFS</string>
+  <string name="settings_enable_su">Tính tương thích SU</string>
+  <string name="settings_enable_su_summary">Cho phép bất kỳ ứng dụng nào có khả năng giành quyền root thông qua lệnh ⁠su (các tiến trình root hiện có sẽ không bị ảnh hưởng).</string>
+  <string name="settings_enable_kernel_umount">Kernel bỏ gắn kết</string>
+  <string name="settings_enable_kernel_umount_summary">Bỏ gắn kết mô-đun ở cấp độ kernel.</string>
+  <string name="settings_enable_avc_spoof">Giả mạo AVC</string>
+  <string name="settings_enable_avc_spoof_summary">Khắc phục lỗi rò rỉ ngữ cảnh selinux do từ chối avc gây ra trong nhật ký kiểm tra.</string>
+  <string name="manage_repositories">Quản lý Kho</string>
+  <string name="app_name">KernelSU-Next</string>
+  <string name="require_kernel_version">Phiên bản KernelSU-Next hiện tại %1$d quá thấp để trình quản lý có thể hoạt động bình thường. Vui lòng nâng cấp lên phiên bản %2$d hoặc cao hơn!</string>
+  <string name="profile_umount_modules_summary">Bật tùy chọn này sẽ cho phép KernelSU-Next khôi phục bất kỳ tệp nào đã được sửa đổi bởi các mô-đun cho ứng dụng này.</string>
+  <string name="settings_uninstall_temporary_message">Tạm thời gỡ cài đặt KernelSU-Next, khôi phục về trạng thái ban đầu sau lần khởi động lại tiếp theo.</string>
+  <string name="settings_uninstall_permanent_message">Gỡ cài đặt KernelSU-Next (root và tất cả các mô-đun) hoàn toàn và vĩnh viễn.</string>
+  <string name="settings_restore_stock_image_message">Khôi phục về image gốc (nếu có một bản sao lưu tồn tại), thường được sử dụng trước OTA; nếu bạn cần gỡ hẳn KernelSU-Next, hãy sử dụng \"Gỡ cài đặt vĩnh viễn\".</string>
+  <string name="backup_success">Sao lưu thành công</string>
+  <string name="backup_failed">Sao lưu thất bại</string>
+  <string name="restore_success">Khôi phục thành công</string>
+  <string name="restore_failed">Khôi phục thất bại</string>
+  <string name="jailbreak_mode">Chế độ Jailbreak</string>
+  <string name="contributors">Những người đóng góp</string>
+  <string name="support">Hỗ trợ</string>
+  <string name="home_metamodule_status">Trạng thái mô-đun meta</string>
+  <string name="home_seccomp_status">Trạng thái Seccomp</string>
+  <string name="seccomp_status_not_supported">Không được hỗ trợ</string>
+  <string name="seccomp_status_strict">Nghiêm ngặt</string>
+  <string name="seccomp_status_filter">Bộ lọc</string>
+  <string name="seccomp_status_disabled">Đã tắt</string>
+  <string name="seccomp_status_unknown">Không xác định</string>
+  <string name="module_sort_stars_low_to_high">Sắp xếp (Thấp → Cao)</string>
+  <string name="module_sort_stars_high_to_low">Sắp xếp (Cao → Thấp)</string>
+  <string name="settings_adb_root">ADB Root</string>
+  <string name="settings_adb_root_summary">Chạy tiến trình nền adbd với quyền root</string>
+  <string name="settings_selinux_hide">Ẩn sửa đổi SELinux</string>
+  <string name="settings_selinux_hide_summary">Ngăn chặn các ứng dụng phát hiện các thay đổi SELinux</string>
+  <string name="settings_selinux_hide_reboot_required">Khởi động lại để có hiệu lực</string>
+  <string name="settings_selinux_hide_failed">Lỗi: %d</string>
+  <string name="allow_shell">Luôn cấp quyền root cho Shell</string>
+  <string name="allow_shell_summary">Luôn cho phép adb shell gọi lệnh su. Không nên bật tùy chọn này trừ khi thực sự cần thiết.</string>
+  <string name="enable_adb">Buộc kích hoạt adb khi khởi động</string>
+  <string name="enable_adb_summary">Buộc kích hoạt chế độ gỡ lỗi USB và tắt xác thực adb. Không nên bật tùy chọn này trừ khi thực sự cần thiết.</string>
+  <string name="advanced_options">Tùy chọn nâng cao</string>
+  <string name="expand">Mở rộng</string>
+  <string name="feature_status_unsupported_summary">Kernel không hỗ trợ tính năng này</string>
+  <string name="feature_status_managed_summary">Tính năng này được quản lý bởi một module</string>
+  <string name="sulog_log_files">Tập tin nhật ký</string>
+  <string name="sulog_failed_to_load">Thất bại khi tải sulog</string>
+  <string name="sulog_disabled_title">SU log chưa bật</string>
+  <string name="sulog_unsupported_title">Không hỗ trợ SU log</string>
+  <string name="sulog_enable_action">Bật</string>
+  <string name="sulog_filter_title">Lọc theo loại</string>
+  <string name="sulog_clean_title">Xóa nhật ký</string>
+  <string name="sulog_filter_root_execve">Thực thi Root</string>
+  <string name="sulog_filter_sucompat">SU cổ điển</string>
+  <string name="sulog_filter_ioctl_grant_root">Cấp quyền Root</string>
+  <string name="sulog_filter_daemon_restart">Khởi động lại Daemon</string>
+  <string name="sulog_entry_unknown_event">Sự kiện không xác định</string>
+  <string name="sulog_entry_description_sucompat">Yêu cầu /system/bin/su bị chặn</string>
+  <string name="sulog_entry_title_root_grant_request">Yêu cầu cấp quyền Root</string>
+  <string name="sulog_entry_description_ioctl_grant_root">Đã cấp quyền thông qua KernelSU iotcl</string>
+  <string name="sulog_entry_title_daemon_restarted">Đã khởi động lại Daemon</string>
+  <string name="sulog_entry_title_dropped_events">Sự kiện bị hủy</string>
+  <string name="require_manager_version">Phiên bản trình quản lý KernelSU hiện tại %1$d quá thấp để KernelSU hoạt động đúng cách. Vui lòng nâng cấp trình quản lý lên phiên bản %2$d hoặc cao hơn!</string>
+  <string name="profile_flags">Cờ</string>
+  <string name="profile_flags_desc_no_new_privs">Ngăn chặn việc leo thang đặc quyền hơn nữa thông qua KernelSU từ bên trong phạm vi cấu hình root này.</string>
+  <string name="settings_sulog">Nhật ký SU</string>
+  <string name="settings_sulog_summary">Ghi lại các yêu cầu quyền root vào các tệp sulog của KernelSU.</string>
+  <string name="home_working_version"></string>
+  <string name="sulog_no_log_entries">Không có mục log nào</string>
+  <string name="sulog_dropped">Đã bỏ</string>
+  <string name="sulog_unknown">Không rõ</string>
+  <string name="sulog_boot_id">Boot ID: %1$s</string>
+  <string name="sulog_timestamp">Dấu thời gian: %1$s</string>
+  <string name="sulog_restart_number">Khởi động lại #%1$s</string>
+  <string name="sulog_daemon_restarted">Đã khởi động lại Daemon</string>
+  <string name="sulog_lost_count">%1$s mất</string>
+  <string name="sulog_pid">PID %1$s</string>
+  <string name="sulog_uid">UID %1$s</string>
+  <string name="sulog_status_success">Thành công</string>
+  <string name="sulog_status_exit">Thoát %1$d</string>
+  <string name="home_lkm_update_available">A newer bundled LKM is available. Tap to update.</string>
+  <string name="home_lkm_custom">Custom</string>
+  <string name="require_kernel_version_gki">Kernel update required</string>
+  <string name="select_language">Chọn ngôn ngữ</string>
+  <string name="export_log_unrooted">Export logs (non-root)</string>
+  <string name="settings_navbar">Navigation bar</string>
+  <string name="settings_navbar_summary">Enable the bottom navigation bar.</string>
+  <string name="settings_app_lock">App lock</string>
+  <string name="settings_app_lock_summary">Require authentication when opening the app.</string>
+  <string name="settings_app_lock_timeout">Grace period</string>
+  <string name="settings_app_lock_timeout_immediate">Immediate</string>
+  <string name="settings_app_lock_timeout_1m">1 minute</string>
+  <string name="settings_app_lock_timeout_5m">5 minutes</string>
+  <string name="biometric_prompt_subtitle">Unlock Manager</string>
+  <string name="biometric_prompt_subtitle_module">Unlock %1$s</string>
+  <string name="settings_app_lock_no_credential">Secure screen lock required.</string>
+  <string name="enable_risk">Enable risk detection</string>
+  <string name="enable_risk_summary">Enable install-time risk detection for modules.</string>
+  <string name="feature_status_forced_summary">This feature is forced by boot config</string>
+  <string name="susfs_load_action">Load SUSFS LKM</string>
+  <string name="susfs_load_button">Load</string>
+  <string name="susfs_load_in_progress">Loading SUSFS LKM</string>
+  <string name="susfs_already_loaded">SUSFS already loaded</string>
+  <string name="susfs_load_summary">Load the SUSFS guard kernel module.</string>
+  <string name="susfs_load_summary_loading">Loading the SUSFS guard module.</string>
+  <string name="susfs_auto_load">Enable auto load</string>
+  <string name="susfs_auto_load_summary">Automatically load the SUSFS module during startup.</string>
+  <string name="susfs_auto_load_enabled">SUSFS auto-load enabled</string>
+  <string name="susfs_auto_load_disabled">SUSFS auto-load disabled</string>
+  <string name="susfs_auto_load_failed">Failed to update SUSFS auto-load</string>
+  <string name="susfs_load_success">SUSFS LKM loaded</string>
+  <string name="susfs_load_failed">Failed to load SUSFS LKM</string>
+  <string name="settings_shell_su_adb_only">Restrict shell root to ADB</string>
+  <string name="settings_shell_su_adb_only_summary">Extra check when Shell is granted root: only processes spawned by adbd or a KernelSU root process (e.g. an ADB module) can use it, preventing apps that obtain shell privileges from escalating to root</string>
+  <string name="install_block_modules">Block kernel modules (risky)</string>
+  <string name="install_block_modules_warning">Stop the listed kernel modules from loading at boot. Blocking a module the system depends on can make the device hang on the boot logo or bootloop (e.g. MediaTek mkp on some devices). Only enable this if you know the modules are safe to block on your device. To recover, flash the stock boot / init_boot image with fastboot.</string>
+  <string name="install_block_modules_list">Modules to block</string>
+  <string name="install_block_modules_summary">Comma-separated module names to stop from loading at boot, e.g. oplus_secure_guard. Leave empty to block nothing.</string>
+  <string name="install_block_modules_invalid">Module names may contain only letters, digits and underscores, each at most 64 characters.</string>
+  <string name="repo_edit_title">Edit Repository</string>
+  <string name="repo_enter_json_url">Enter the module repository JSON URL:</string>
+  <string name="repo_apply">Apply</string>
+  <string name="repo_download">Download</string>
+  <string name="repo_download_error">Error downloading module: %1$s</string>
+  <string name="repo_download_progress">Downloading %1$s</string>
+  <string name="webui_invalid_data_url">Invalid data URL</string>
+  <string name="auth_failed">Authentication failed: %1$s</string>
+  <string name="module_invalid_donate_url">Invalid donation URL</string>
+  <string name="log_saved_to">Log saved to %1$s</string>
+  <string name="feature_not_implemented">Not implemented yet</string>
+  <string name="flash_error_output">Error code: %1$d.\n %2$s Please save and check the log.\n</string>
+  <string name="contributor_lead_developer">Lead Developer</string>
+  <string name="contributor_kernel_author">KernelSU Author</string>
+  <string name="contributor_frontend_maintainer">Frontend Maintainer</string>
+  <string name="contributor_backend_maintainer">Backend Maintainer</string>
+  <string name="contributor_legacy_maintainer">Legacy Maintainer</string>
+  <string name="metamodule_load_failed">Failed to load module list</string>
+  <string name="unknown_error">Unknown error</string>
+  <string name="repo_no_modules">No modules found across all repositories</string>
+  <string name="webui_file_prepare_failed">Error preparing file: %1$s</string>
+  <string name="profile_selinux_domain_invalid">Domain must be in the format of user:role:type:level</string>
+  <string name="profile_selinux_rules_invalid">SELinux rules are invalid!</string>
+  <string name="module_unknown">Unknown Module</string>
+  <string name="template_example_title">Example</string>
+  <string name="template_example_description">This is an example template</string>
+  <string name="susfs_builtin_loaded">SUSFS is built into the kernel</string>
+  <string name="susfs_unload_button">Unload</string>
+  <string name="susfs_unload_in_progress">Unloading SUSFS LKM</string>
+  <string name="susfs_unload_success">SUSFS LKM unloaded</string>
+  <string name="susfs_unload_failed">Failed to unload SUSFS LKM</string>
+
+    <!-- LiptonSU Workbench localization. Automatic translation draft; keep indexed format arguments and technical terms. -->
+    <string name="workbench_completed" formatted="false">"Đã hoàn thành"</string>
+    <string name="workbench_not_completed" formatted="false">"Chưa hoàn thành"</string>
+    <string name="workbench_no_completion_confirmation" formatted="false">"Không có xác nhận hoàn thành"</string>
+    <string name="workbench_failed_to_check_result" formatted="false">"Không kiểm tra được kết quả"</string>
+    <string name="workbench_configuration_accepted" formatted="false">"Cấu hình được chấp nhận"</string>
+    <string name="workbench_previous_configuration_restored" formatted="false">"Đã khôi phục cấu hình trước đó"</string>
+    <string name="workbench_mounting" formatted="false">"Gắn kết"</string>
+    <string name="workbench_unmount" formatted="false">"Ngắt kết nối"</string>
+    <string name="workbench_system_properties" formatted="false">"Thuộc tính hệ thống"</string>
+    <string name="workbench_android_settings" formatted="false">"Cài đặt Android"</string>
+    <string name="workbench_network_commands" formatted="false">"Lệnh mạng"</string>
+    <string name="workbench_starting_su" formatted="false">"Đang khởi động su"</string>
+    <string name="workbench_deleting_files" formatted="false">"Đang xóa tập tin"</string>
+    <string name="workbench_raw_writes" formatted="false">"Viết thô"</string>
+    <string name="workbench_loading_a_kernel_module" formatted="false">"Đang tải mô-đun hạt nhân"</string>
+    <string name="workbench_selinux_changes" formatted="false">"SELinux thay đổi"</string>
+    <string name="workbench_dynamic_execution" formatted="false">"Thực thi động"</string>
+    <string name="workbench_files_changed_after_the_preview_the_task_was" formatted="false">"Tệp đã thay đổi sau khi xem trước. Nhiệm vụ không được chạy. Xem lại các thay đổi một lần nữa."</string>
+    <string name="workbench_the_files_have_already_changed_since_the_session" formatted="false">"Các tệp đã thay đổi kể từ phiên. Để tránh ghi đè dữ liệu mới, quá trình khôi phục đã bị hủy."</string>
+    <string name="workbench_the_liptonsu_service_update_is_incomplete_select_finish" formatted="false">"Bản cập nhật dịch vụ LiptonSU chưa hoàn tất. Chọn “Hoàn tất cập nhật”, sau đó thử lại."</string>
+    <string name="workbench_there_are_no_changes_to_revert_in_this" formatted="false">"Không có thay đổi nào cần hoàn nguyên trong phiên này."</string>
+    <string name="workbench_the_file_was_not_found_in_the_selected" formatted="false">"Không tìm thấy tệp trong thư mục làm việc đã chọn. Chọn một tệp hiện có hoặc tạo một tệp trước."</string>
+    <string name="workbench_required_isolation_could_not_be_established_on_this" formatted="false">"Không thể thiết lập cách ly bắt buộc trên thiết bị này. Tác vụ không được chạy với root không hạn chế. Xem báo cáo để biết chi tiết."</string>
+    <string name="workbench_zip_data_failed_the_integrity_check_no_module" formatted="false">"Dữ liệu ZIP không kiểm tra được tính toàn vẹn. Không có tập tin mô-đun nào được thực thi. Tải xuống một bản sao khác của kho lưu trữ."</string>
+    <string name="workbench_zip_does_not_contain_a_valid_module_description" formatted="false">"ZIP không chứa mô tả mô-đun hợp lệ. Đảm bảo rằng kho lưu trữ cài đặt của mô-đun được chọn chứ không phải kho lưu trữ nguồn."</string>
+    <string name="workbench_the_zip_contains_unsupported_paths_links_or_duplicate" formatted="false">"ZIP chứa các đường dẫn, liên kết hoặc tên trùng lặp không được hỗ trợ. Việc xử lý bị từ chối; không có tập tin nào được thực thi."</string>
+    <string name="workbench_the_task_has_timed_out_the_executor_is" formatted="false">"Tác vụ đã hết thời gian chờ. Người thi hành án bị dừng lại; những thay đổi đã được thực hiện sẽ được hiển thị trong lịch sử."</string>
+    <string name="workbench_a_module_includes_custom_init_commands_this_version" formatted="false">"Một mô-đun bao gồm các lệnh init tùy chỉnh. Phiên bản này không thể chuyển đổi các bộ mô-đun chứa các lệnh đó một cách an toàn."</string>
+    <string name="workbench_first_complete_the_already_prepared_installation_update_or" formatted="false">"Trước tiên, hãy hoàn tất quá trình cài đặt, cập nhật hoặc gỡ bỏ các mô-đun đã được chuẩn bị sẵn."</string>
+    <string name="workbench_a_module_set_switch_is_already_scheduled_wait" formatted="false">"Công tắc bộ mô-đun đã được lên lịch. Đợi nó hoàn thành hoặc hủy công tắc đang chờ xử lý."</string>
+    <string name="workbench_the_installed_modules_have_changed_reopen_the_module" formatted="false">"Các mô-đun được cài đặt đã thay đổi. Mở lại bộ mô-đun và xem lại nó."</string>
+    <string name="workbench_storage_limit_reached_nothing_was_deleted_automatically_save" formatted="false">"Đã đạt đến giới hạn bộ nhớ. Không có gì bị xóa tự động; lưu lịch sử trước khi lưu trữ thủ công."</string>
+    <string name="workbench_the_file_was_created_outside_of_this_tool" formatted="false">"Tệp được tạo bên ngoài công cụ này và có các quyền không được hỗ trợ. Nội dung của nó không thay đổi."</string>
+    <string name="workbench_the_operation_was_not_completed">"Thao tác chưa hoàn tất. %1$s"</string>
+    <string name="workbench_no_time_specified" formatted="false">"Không xác định thời gian"</string>
+    <string name="workbench_file_does_not_exist" formatted="false">"Tệp không tồn tại"</string>
+    <string name="workbench_empty_file" formatted="false">"Tệp trống"</string>
+    <string name="workbench_collapse_content" formatted="false">"Thu gọn nội dung"</string>
+    <string name="workbench_show_in_full_characters">"Hiển thị đầy đủ (%1$s ký tự)"</string>
+    <string name="workbench_error_code">"Mã lỗi %1$s"</string>
+    <string name="workbench_hide_technical_data" formatted="false">"Ẩn dữ liệu kỹ thuật"</string>
+    <string name="workbench_technical_data" formatted="false">"Dữ liệu kỹ thuật"</string>
+    <string name="workbench_before" formatted="false">"Trước"</string>
+    <string name="workbench_after" formatted="false">"Sau"</string>
+    <string name="workbench_static_analysis_is_complete_the_module_itself_was" formatted="false">"Phân tích tĩnh đã hoàn tất. Bản thân mô-đun đã không được thực thi."</string>
+    <string name="workbench_files_read_size_after_unpacking_mb">"Tệp đã đọc: %1$s. Kích thước sau khi giải nén: %2$s MB."</string>
+    <string name="workbench_archive_data_was_read_and_checked_for_zip" formatted="false">"✓ Dữ liệu lưu trữ đã được đọc và kiểm tra lỗi ZIP."</string>
+    <string name="workbench_no_overlapping_files_with_enabled_modules_were_found" formatted="false">"Không tìm thấy tệp chồng chéo nào với các mô-đun đã bật trong các lần kiểm tra được thực hiện."</string>
+    <string name="workbench_overlapping_files_with_enabled_modules_review_them_before">"Các tệp chồng chéo với các mô-đun đã bật: %1$s. Xem lại chúng trước khi cài đặt."</string>
+    <string name="workbench_this_is_not_a_guarantee_of_compatibility_or" formatted="false">"Đây không phải là sự đảm bảo về tính tương thích hoặc tuyên bố về sự an toàn."</string>
+    <string name="workbench_save_report" formatted="false">"Lưu báo cáo"</string>
+    <string name="workbench_what_commands_were_found" formatted="false">"Lệnh nào được tìm thấy"</string>
+    <string name="workbench_these_are_commands_in_the_text_of_the" formatted="false">"Đây là các lệnh trong văn bản của tập lệnh, không phải hành động được quan sát hoặc danh sách các lỗ hổng."</string>
+    <string name="workbench_no_known_commands_found_unknown_methods_of_execution" formatted="false">"Không tìm thấy lệnh đã biết. Các phương pháp thực hiện không xác định vẫn có thể thực hiện được."</string>
+    <string name="workbench_scripts_containing_variables_or_dynamic_constructs_their_results">"Tập lệnh chứa biến hoặc cấu trúc động: %1$s. Kết quả của họ không được đánh giá."</string>
+    <string name="workbench_contains_selinux_rules" formatted="false">"• Chứa các quy tắc SELinux."</string>
+    <string name="workbench_contains_custom_init_commands" formatted="false">"• Chứa các lệnh init tùy chỉnh."</string>
+    <string name="workbench_native_files" formatted="false">"Tệp gốc: "</string>
+    <string name="workbench_hide_script_lines" formatted="false">"Ẩn dòng script"</string>
+    <string name="workbench_show_where_it_was_found" formatted="false">"Hiển thị nơi nó được tìm thấy"</string>
+    <string name="workbench_scripts_in_the_archive">"Tập lệnh trong kho lưu trữ: %1$s."</string>
+    <string name="workbench_overlapping_files" formatted="false">"Tệp chồng chéo"</string>
+    <string name="workbench_enabled" formatted="false">"đã bật"</string>
+    <string name="workbench_disabled" formatted="false">"bị vô hiệu hóa"</string>
+    <string name="workbench_additional_file_overlaps_are_listed_in_the_full" formatted="false">"Các tệp trùng lặp bổ sung được liệt kê trong báo cáo đầy đủ."</string>
+    <string name="workbench_test_run" formatted="false">"Chạy thử"</string>
+    <string name="workbench_the_module_includes_a_supported_test_only_that" formatted="false">"Mô-đun này bao gồm một bài kiểm tra được hỗ trợ. Chỉ thử nghiệm đó mới chạy trong một thư mục làm việc trống riêng biệt, không có quyền truy cập mạng, thực thi shell hoặc cài đặt mô-đun."</string>
+    <string name="workbench_run_isolated_test" formatted="false">"Chạy thử nghiệm riêng biệt"</string>
+    <string name="workbench_only_static_analysis_is_available_for_this_zip" formatted="false">"Chỉ có phân tích tĩnh cho ZIP này."</string>
+    <string name="workbench_ordinary_shell_scripts_require_an_android_environment_this" formatted="false">"Các tập lệnh shell thông thường yêu cầu môi trường Android. Môi trường thử nghiệm này không thực thi chúng."</string>
+    <string name="workbench_the_author_did_not_include_a_supported_lipton" formatted="false">"Tác giả không bao gồm bảng kê khai thử nghiệm lipton-lab.json được hỗ trợ."</string>
+    <string name="workbench_the_attached_test_contains_unsupported_or_incorrect_operations" formatted="false">"Bài kiểm tra đính kèm chứa các thao tác không được hỗ trợ hoặc không chính xác."</string>
+    <string name="workbench_unrestricted_root_was_not_used_as_a_fallback" formatted="false">"root không hạn chế không được sử dụng làm phương án dự phòng cho quá trình cách ly."</string>
+    <string name="workbench_games" formatted="false">"Trò chơi"</string>
+    <string name="workbench_report_saved" formatted="false">"Đã lưu báo cáo."</string>
+    <string name="workbench_failed_to_save_report" formatted="false">"Không lưu được báo cáo."</string>
+    <string name="workbench_the_operation_finished_but_the_list_could_not" formatted="false">"Thao tác đã hoàn tất nhưng không thể làm mới danh sách. Chọn “Làm mới”."</string>
+    <string name="workbench_unknown_error" formatted="false">"Lỗi không xác định"</string>
+    <string name="workbench_task_completed_the_result_is_saved_in_history" formatted="false">"Nhiệm vụ đã hoàn thành. Kết quả được lưu trong lịch sử."</string>
+    <string name="workbench_result_not_confirmed" formatted="false">"Kết quả không được xác nhận"</string>
+    <string name="workbench_cannot_communicate_with_lsud" formatted="false">"Không thể giao tiếp với lsud"</string>
+    <string name="workbench_failed_to_read_history" formatted="false">"Không đọc được lịch sử"</string>
+    <string name="workbench_the_selected_file_could_not_be_opened" formatted="false">"Không thể mở được tệp đã chọn"</string>
+    <string name="workbench_zip_size_exceeds_64_mb" formatted="false">"Kích thước ZIP vượt quá 64 MB"</string>
+    <string name="workbench_selected_zip" formatted="false">"Đã chọn ZIP"</string>
+    <string name="workbench_failed_to_check_zip" formatted="false">"Không kiểm tra được ZIP"</string>
+    <string name="workbench_back" formatted="false">"Trở lại"</string>
+    <string name="workbench_updated" formatted="false">"Đã cập nhật."</string>
+    <string name="workbench_refresh" formatted="false">"Làm mới"</string>
+    <string name="workbench_module_sets" formatted="false">"Bộ mô-đun"</string>
+    <string name="workbench_tasks" formatted="false">"Nhiệm vụ"</string>
+    <string name="workbench_check_zip" formatted="false">"Kiểm tra ZIP"</string>
+    <string name="workbench_history" formatted="false">"Lịch sử"</string>
+    <string name="workbench_could_not_complete_the_operation" formatted="false">"Không thể hoàn thành thao tác"</string>
+    <string name="workbench_finish_updating_liptonsu" formatted="false">"Hoàn tất cập nhật LiptonSU"</string>
+    <string name="workbench_to_switch_sets_on_boot_the_installed_service" formatted="false">"Để chuyển các bộ khi khởi động, dịch vụ đã cài đặt phải phù hợp với bản dựng ứng dụng này. Hạt nhân và mô-đun không được flash."</string>
+    <string name="workbench_service_has_been_updated_no_reboot_was_performed" formatted="false">"Dịch vụ đã được cập nhật. Không có khởi động lại được thực hiện."</string>
+    <string name="workbench_finish_updating" formatted="false">"Cập nhật xong"</string>
+    <string name="workbench_recovery_needs_attention" formatted="false">"Việc khôi phục cần được chú ý"</string>
+    <string name="workbench_previous_activation_has_not_been_fully_restored_the" formatted="false">"Kích hoạt trước đó chưa được khôi phục hoàn toàn. Việc khởi chạy các tập lệnh mô-đun bị chặn để không sử dụng bộ đã sửa đổi một phần."</string>
+    <string name="workbench_switchover_scheduled" formatted="false">"Đã lên lịch chuyển đổi"</string>
+    <string name="workbench_the_module_set_is_being_checked_during_boot" formatted="false">"Bộ mô-đun đang được kiểm tra trong khi khởi động"</string>
+    <string name="workbench_module_set" formatted="false">"Bộ mô-đun"</string>
+    <string name="workbench_the_app_does_not_reboot_your_phone_an" formatted="false">"Ứng dụng không khởi động lại điện thoại của bạn. Kích hoạt chưa được xác nhận sẽ được khôi phục trong lần khởi động sau nếu daemon có thể khởi động."</string>
+    <string name="workbench_delayed_switching_cancelled" formatted="false">"Đã hủy chuyển đổi trễ."</string>
+    <string name="workbench_cancel_switching" formatted="false">"Hủy chuyển đổi"</string>
+    <string name="workbench_select_set" formatted="false">"Chọn bộ"</string>
+    <string name="workbench_work" formatted="false">"Công việc"</string>
+    <string name="workbench_no_modules" formatted="false">"Không có mô-đun nào"</string>
+    <string name="workbench_select_modules_for_the_next_boot_module_data" formatted="false">"Chọn mô-đun cho lần khởi động tiếp theo. Dữ liệu mô-đun không bị xóa hoặc khôi phục."</string>
+    <string name="workbench_there_are_no_installed_modules_yet" formatted="false">"Chưa có mô-đun nào được cài đặt."</string>
+    <string name="workbench_currently_enabled" formatted="false">"Hiện đã được bật"</string>
+    <string name="workbench_currently_disabled" formatted="false">"Hiện đang bị vô hiệu hóa"</string>
+    <string name="workbench_set_name" formatted="false">"Đặt tên"</string>
+    <string name="workbench_will_be_enabled_disabled">"Sẽ được bật: %1$s · bị tắt: %2$s"</string>
+    <string name="workbench_apply_after_next_reboot">"Áp dụng \"%1$s\" sau lần khởi động lại tiếp theo?\n\n"</string>
+    <string name="workbench_enable">"Bật: %1$s\n"</string>
+    <string name="workbench_disable">"Tắt: %1$s\n"</string>
+    <string name="workbench_the_states_of_the_modules_will_not_change" formatted="false">"Trạng thái của mô-đun sẽ không thay đổi.\n"</string>
+    <string name="workbench_reboot_manually_when_ready_rollback_restores_enable_disable" formatted="false">"\nKhởi động lại thủ công khi sẵn sàng. Khôi phục khôi phục các cờ bật/tắt, không phải các hoạt động ghi tùy ý do mô-đun thực hiện."</string>
+    <string name="workbench_the_set_is_saved_and_scheduled_the_phone" formatted="false">"Học phần đã được lưu và lên lịch. Điện thoại không khởi động lại."</string>
+    <string name="workbench_apply_after_reboot" formatted="false">"Áp dụng sau khi khởi động lại"</string>
+    <string name="workbench_module_set_saved_nothing_has_been_switched" formatted="false">"Đã lưu bộ mô-đun. Không có gì đã được chuyển đổi."</string>
+    <string name="workbench_save_only" formatted="false">"Chỉ lưu"</string>
+    <string name="workbench_saved_module_sets" formatted="false">"Bộ mô-đun đã lưu"</string>
+    <string name="workbench_modules">"%1$s · mô-đun: %2$s"</string>
+    <string name="workbench_root_access_only_for_the_selected_task" formatted="false">"Chỉ có quyền truy cập root đối với tác vụ đã chọn"</string>
+    <string name="workbench_works_only_with_files_in_a_managed_working" formatted="false">"Chỉ hoạt động với các tệp trong thư mục làm việc được quản lý. Không có quá trình thực thi, truy cập mạng, cài đặt hoặc tiến trình con shell. Thư mục hệ thống và dữ liệu của các ứng dụng khác không bị lộ."</string>
+    <string name="workbench_isolation_test_passed_a_separate_worker_created_read" formatted="false">"Kiểm tra cách ly đã vượt qua: một nhân viên riêng biệt đã tạo, đọc và xóa tệp kiểm tra của nó. Điều này không kiểm tra các mô-đun shell thông thường."</string>
+    <string name="workbench_check_the_isolation_on_this_phone" formatted="false">"Kiểm tra cách ly trên điện thoại này"</string>
+    <string name="workbench_the_test_uses_only_its_temporary_file_in" formatted="false">"Bài kiểm tra chỉ sử dụng tệp tạm thời trong một thư mục làm việc riêng."</string>
+    <string name="workbench_personal_folder" formatted="false">"Thư mục cá nhân"</string>
+    <string name="workbench_working_folder_a_new_folder_will_be_created">"Thư mục đang làm việc: %1$s. Một thư mục mới sẽ được tạo sau khi xác nhận."</string>
+    <string name="workbench_hide_folder_setting" formatted="false">"Ẩn cài đặt thư mục"</string>
+    <string name="workbench_another_working_folder" formatted="false">"Một thư mục đang làm việc khác"</string>
+    <string name="workbench_new_folder_name" formatted="false">"Tên thư mục mới"</string>
+    <string name="workbench_use_latin_letters_numbers_and_hyphens_other_apps" formatted="false">"Sử dụng các chữ cái, số và dấu gạch nối Latinh. Các thư mục của ứng dụng khác không bị lộ."</string>
+    <string name="workbench_select_file_from_folder" formatted="false">"Chọn tập tin từ thư mục"</string>
+    <string name="workbench_the_folder_is_empty_or_has_not_yet" formatted="false">"Thư mục trống hoặc chưa được tạo."</string>
+    <string name="workbench_some_files_are_of_unsupported_file_type_size" formatted="false">"Một số tệp có loại, kích thước hoặc quyền tệp không được hỗ trợ. Ứng dụng không tự động thay đổi chúng."</string>
+    <string name="workbench_bytes">"%1$s · %2$s byte"</string>
+    <string name="workbench_write" formatted="false">"Viết"</string>
+    <string name="workbench_read" formatted="false">"Đọc"</string>
+    <string name="workbench_delete" formatted="false">"Xóa"</string>
+    <string name="workbench_file_name" formatted="false">"Tên tệp"</string>
+    <string name="workbench_new_content" formatted="false">"Nội dung mới"</string>
+    <string name="workbench_16384_bytes">"%1$s / 16384 byte"</string>
+    <string name="workbench_time_limit" formatted="false">"Thời hạn"</string>
+    <string name="workbench_s">"%1$s giây"</string>
+    <string name="workbench_review_task" formatted="false">"Đánh giá nhiệm vụ"</string>
+    <string name="workbench_check_and_execute" formatted="false">"Kiểm tra và thực hiện"</string>
+    <string name="workbench_nothing_runs_until_you_confirm_expiry_does_not" formatted="false">"Không có gì chạy cho đến khi bạn xác nhận. Hết hạn không hoàn tác việc ghi đã hoàn thành."</string>
+    <string name="workbench_the_session_has_been_saved_in_history" formatted="false">"Phiên đã được lưu vào lịch sử."</string>
+    <string name="workbench_written_bytes">"Đã viết: %1$s · %2$s byte"</string>
+    <string name="workbench_delete_2">"Xóa: %1$s"</string>
+    <string name="workbench_open_history" formatted="false">"Lịch sử mở"</string>
+    <string name="workbench_check_module_before_installation" formatted="false">"Kiểm tra mô-đun trước khi cài đặt"</string>
+    <string name="workbench_choose_a_zip_the_app_checks_its_archive" formatted="false">"Chọn ZIP. Ứng dụng kiểm tra dữ liệu lưu trữ, tìm kiếm các lệnh tập lệnh đã biết và so sánh các tệp chồng chéo."</string>
+    <string name="workbench_select_zip" formatted="false">"Chọn ZIP"</string>
+    <string name="workbench_select_another_zip" formatted="false">"Chọn ZIP khác"</string>
+    <string name="workbench_to_retest_select_zip_again" formatted="false">"Để kiểm tra lại, hãy chọn lại ZIP."</string>
+    <string name="workbench_run_only_the_attached_test_in_a_new" formatted="false">"Chỉ chạy bài kiểm tra đính kèm trong một thư mục riêng biệt mới? Mô-đun sẽ không cài đặt, các tập lệnh shell của nó sẽ không chạy."</string>
+    <string name="workbench_technical_data_2" formatted="false">"\n\nDữ liệu kỹ thuật\n"</string>
+    <string name="workbench_history_of_root_operations" formatted="false">"Lịch sử hoạt động của root"</string>
+    <string name="workbench_managed_tasks_and_available_root_grant_events_appear" formatted="false">"Các tác vụ được quản lý và các sự kiện cấp quyền gốc có sẵn xuất hiện ở đây. Điều này không theo dõi mọi hành động của ứng dụng root thông thường."</string>
+    <string name="workbench_load_history" formatted="false">"Lịch sử tải"</string>
+    <string name="workbench_sessions">"Phiên: %1$s"</string>
+    <string name="workbench_save_history" formatted="false">"Lưu lịch sử"</string>
+    <string name="workbench_exports_a_list_of_sessions_not_a_backup" formatted="false">"Xuất danh sách các phiên chứ không phải bản sao lưu của tất cả các tệp. Nội dung của một thay đổi cụ thể có thể được lưu từ thẻ của nó."</string>
+    <string name="workbench_no_tasks_yet_the_result_of_the_first" formatted="false">"Chưa có nhiệm vụ nào. Kết quả của nhiệm vụ hoàn thành đầu tiên sẽ tự động xuất hiện ở đây."</string>
+    <string name="workbench_folder_operations">"Thư mục: %1$s · thao tác: %2$s"</string>
+    <string name="workbench_module_label">"Nhãn mô-đun: %1$s"</string>
+    <string name="workbench_task_label">"Nhãn nhiệm vụ: %1$s"</string>
+    <string name="workbench_these_changes_have_already_been_undone" formatted="false">"Những thay đổi này đã được hoàn tác."</string>
+    <string name="workbench_nothing_to_undo_file_contents_did_not_change" formatted="false">"Không có gì để hoàn tác: nội dung tệp không thay đổi."</string>
+    <string name="workbench_the_files_changed_later_automatic_rollback_is_not" formatted="false">"Các tập tin đã thay đổi sau đó. Tự động quay lại không có sẵn."</string>
+    <string name="workbench_no_full_snapshot_of_the_result_automatic_rollback" formatted="false">"Không có ảnh chụp nhanh đầy đủ về kết quả. Tự động quay lại không có sẵn."</string>
+    <string name="workbench_supported_changes_can_be_reverted" formatted="false">"Những thay đổi được hỗ trợ có thể được hoàn nguyên."</string>
+    <string name="workbench_what_has_changed" formatted="false">"Điều gì đã thay đổi"</string>
+    <string name="workbench_restore_preview" formatted="false">"Khôi phục bản xem trước"</string>
+    <string name="workbench_revert_changes" formatted="false">"Hoàn nguyên các thay đổi"</string>
+    <string name="workbench_show_more_now_of">"Hiển thị thêm · bây giờ %1$s của %2$s"</string>
+    <string name="workbench_root_grants_kernel_events" formatted="false">"Cấp quyền gốc · sự kiện kernel"</string>
+    <string name="workbench_pid_code">"%1$s · PID %2$s · mã %3$s"</string>
+    <string name="workbench_kernel_events_require_the_existing_sulog_feature_the" formatted="false">"Các sự kiện hạt nhân yêu cầu tính năng sulog hiện có. Ứng dụng không kích hoạt nó mà bạn không biết."</string>
+    <string name="workbench_working_folder">"Thư mục đang làm việc: %1$s"</string>
+    <string name="workbench_a_new_empty_working_folder_will_be_created" formatted="false">"Một thư mục làm việc trống mới sẽ được tạo."</string>
+    <string name="workbench_now" formatted="false">"Bây giờ"</string>
+    <string name="workbench_restore" formatted="false">"Khôi phục"</string>
+    <string name="workbench_the_file_will_be_read">"Tệp \"%1$s\" sẽ được đọc."</string>
+    <string name="workbench_planned" formatted="false">"Đã lên kế hoạch"</string>
+    <string name="workbench_time_limit_s_no_network_shell_execution_or">"Giới hạn thời gian: %1$s s. Không có mạng, thực thi shell hoặc các tiến trình con."</string>
+    <string name="workbench_files_are_checked_again_before_writing_changes_made" formatted="false">"Tệp được kiểm tra lại trước khi ghi. Những thay đổi được thực hiện sau khi xem trước sẽ không bị ghi đè."</string>
+    <string name="workbench_restore_2" formatted="false">"Khôi phục"</string>
+    <string name="workbench_execute" formatted="false">"Thực thi"</string>
+    <string name="workbench_cancel" formatted="false">"Hủy"</string>
+    <string name="workbench_what_happened" formatted="false">"Chuyện gì đã xảy ra vậy"</string>
+    <string name="workbench_no_file_content_changes_were_recorded" formatted="false">"Không có thay đổi nội dung tệp nào được ghi lại."</string>
+    <string name="workbench_there_is_no_confirmed_result_for">"Không có kết quả nào được xác nhận cho %1$s."</string>
+    <string name="workbench_liptonsu_session_information" formatted="false">"LiptonSU · thông tin phiên\n"</string>
+    <string name="workbench_save_change_details" formatted="false">"Lưu chi tiết thay đổi"</string>
+    <string name="workbench_close" formatted="false">"Đóng"</string>
+    <string name="workbench_confirmation" formatted="false">"Xác nhận"</string>
+    <string name="workbench_continue" formatted="false">"Tiếp tục"</string>
+    <string name="workbench_liptonsu_checking_module">"LiptonSU · kiểm tra mô-đun %1$s"</string>
+    <string name="workbench_the_module_was_not_executed_or_installed" formatted="false">"Mô-đun chưa được thực thi hoặc cài đặt."</string>
+    <string name="workbench_files_size_bytes">"Tệp: %1$s; kích thước: %2$s byte."</string>
+    <string name="workbench_commands_found_by_heuristics_not_observed_actions" formatted="false">"Các lệnh được tìm thấy bởi phương pháp phỏng đoán, không phải hành động được quan sát:"</string>
+    <string name="workbench_overlapping_files_2">"Tệp chồng chéo: %1$s."</string>
+    <string name="workbench_a_supported_isolated_test_is_available" formatted="false">"Đã có sẵn một thử nghiệm riêng biệt được hỗ trợ."</string>
+    <string name="workbench_a_full_trial_run_of_this_module_is" formatted="false">"Không hỗ trợ chạy thử đầy đủ mô-đun này."</string>
+    <string name="workbench_liptonsu_history_of_managed_root_tasks" formatted="false">"LiptonSU · lịch sử của các tác vụ root được quản lý"</string>
+    <string name="workbench_this_is_not_a_complete_log_of_all" formatted="false">"Đây không phải là nhật ký đầy đủ về tất cả các thay đổi của Android."</string>
+    <string name="workbench_folder_session">"Thư mục: %1$s; phiên: %2$s"</string>
+    <string name="flight_recorder_general_script" formatted="false">"Kịch bản chung"</string>
+    <string name="flight_recorder_script_started">"%1$s: tập lệnh đã bắt đầu%2$s"</string>
+    <string name="flight_recorder_background_launch_completion_was_not_tracked">"%1$s: khởi chạy nền%2$s; việc hoàn thành không được theo dõi"</string>
+    <string name="flight_recorder_script_exited">"%1$s: đã thoát tập lệnh · %2$s"</string>
+    <string name="flight_recorder_launch_or_wait_error">"%1$s: lỗi khởi chạy hoặc chờ · %2$s"</string>
+    <string name="flight_recorder_timed_out_this_does_not_confirm_that_the">"%1$s: đã hết thời gian chờ; điều này không xác nhận rằng tập lệnh đã dừng"</string>
+    <string name="flight_recorder_stage_error">"Lỗi giai đoạn %1$s · %2$s"</string>
+    <string name="flight_recorder_stage">"Giai đoạn %1$s: "</string>
+    <string name="flight_recorder_new_processes">"quy trình mới %1$s, "</string>
+    <string name="flight_recorder_mounts_added">"thú cưỡi đã được thêm %1$s, "</string>
+    <string name="flight_recorder_removed">"đã xóa %1$s."</string>
+    <string name="flight_recorder_this_is_a_general_snapshot_not_proof_of" formatted="false">"\nĐây là ảnh chụp nhanh chung, không phải bằng chứng về hoạt động của một mô-đun cụ thể."</string>
+    <string name="flight_recorder_added" formatted="false">"Đã thêm"</string>
+    <string name="flight_recorder_removed_2" formatted="false">"Đã xóa"</string>
+    <string name="flight_recorder_limited_task_started_folder">"Đã bắt đầu tác vụ giới hạn · thư mục %1$s"</string>
+    <string name="flight_recorder_limited_task_ended">"Nhiệm vụ giới hạn đã kết thúc %1$s"</string>
+    <string name="flight_recorder_module_set">"Bộ mô-đun: %1$s"</string>
+    <string name="flight_recorder_module_set_switch_scheduled" formatted="false">"Đã lên lịch chuyển đổi bộ mô-đun"</string>
+    <string name="flight_recorder_workbench_event">"Sự kiện Workbench · %1$s"</string>
+    <string name="flight_recorder_log_unavailable_perhaps_the_daemon_has_not_yet" formatted="false">"Nhật ký không có sẵn. Có lẽ daemon vẫn chưa được cập nhật."</string>
+    <string name="flight_recorder_failed_to_read_log" formatted="false">"Không đọc được nhật ký"</string>
+    <string name="flight_recorder_what_the_modules_did" formatted="false">"Mô-đun đã làm gì"</string>
+    <string name="flight_recorder_script_launches_errors_and_boot_observations_recording_is" formatted="false">"Khởi chạy tập lệnh, lỗi và quan sát khởi động. Ghi âm được chọn tham gia và không ghi lại mọi hành động của mô-đun."</string>
+    <string name="flight_recorder_reading" formatted="false">"Đang đọc..."</string>
+    <string name="flight_recorder_recording_enabled" formatted="false">"Đã bật tính năng ghi"</string>
+    <string name="flight_recorder_recording_disabled" formatted="false">"Đã tắt tính năng ghi"</string>
+    <string name="flight_recorder_events">"%1$s · sự kiện: %2$s"</string>
+    <string name="flight_recorder_log_unavailable" formatted="false">"Nhật ký không có sẵn"</string>
+    <string name="flight_recorder_failed_to_change_recording_setting" formatted="false">"Không thể thay đổi cài đặt ghi"</string>
+    <string name="flight_recorder_see_what_happened" formatted="false">"Xem chuyện gì đã xảy ra"</string>
+    <string name="flight_recorder_what_happened" formatted="false">"Chuyện gì đã xảy ra"</string>
+    <string name="flight_recorder_these_are_available_observations_not_complete_change_tracing" formatted="false">"Đây là những quan sát có sẵn, không phải là quá trình theo dõi thay đổi hoàn chỉnh. Danh sách có thể bao gồm các sự kiện từ một số lần khởi động."</string>
+    <string name="flight_recorder_no_events_yet_enable_recording_to_capture_future" formatted="false">"Chưa có sự kiện nào. Cho phép ghi để ghi lại các hoạt động và giai đoạn khởi động trong tương lai."</string>
+    <string name="flight_recorder_the_last_50_events_are_shown_the_rest" formatted="false">"50 sự kiện cuối cùng được hiển thị. Phần còn lại có thể được lưu vào một báo cáo."</string>
+    <string name="flight_recorder_liptonsu_module_monitoring_not_a_complete_log_of" formatted="false">"LiptonSU · giám sát mô-đun\nKhông phải là nhật ký đầy đủ của tất cả các thay đổi.\n\n"</string>
+    <string name="workbench_liptonsu_tools" formatted="false">"Công cụ LiptonSU"</string>
+    <string name="settings_theme_style" formatted="false">Kiểu giao diện</string>
+    <string name="theme_material3_expressive" formatted="false">Material 3 Expressive</string>
+    <string name="theme_material3_summary" formatted="false">Màu động từ thiết bị và hình khối sống động</string>
+    <string name="theme_liquid_glass" formatted="false">Liquid Glass</string>
+    <string name="theme_glass_summary" formatted="false">Kính mờ làm nhòe trực tiếp theo màu nhấn thiết bị</string>
+    <string name="theme_miui" formatted="false">MIUI / HyperOS</string>
+    <string name="theme_miui_summary" formatted="false">Thẻ phẳng theo nhóm và thanh điều hướng MIUI</string>
+    <string name="workbench_title">Công cụ</string>
+    <string name="overlay_status_title_builtin" formatted="false">OverlayFS tích hợp LiptonSU</string>
+    <string name="overlay_status_title_metamodule" formatted="false">Đang dùng metamodule ngoài</string>
+    <string name="overlay_status_title_disabled" formatted="false">OverlayFS tích hợp đã tắt</string>
+    <string name="overlay_status_title_checking" formatted="false">Đang kiểm tra OverlayFS…</string>
+    <string name="overlay_status_title_pending" formatted="false">OverlayFS tích hợp (cần hoàn tất cập nhật)</string>
+    <string name="overlay_status_sub_active">Hoạt động • %1$d mô-đun, %2$d điểm gắn — không cần meta-overlayfs</string>
+    <string name="overlay_status_sub_ready" formatted="false">Sẵn sàng • Không có mô-đun overlay để gắn</string>
+    <string name="overlay_status_sub_metamodule" formatted="false">Nhường cho metamodule đã cài</string>
+    <string name="overlay_status_sub_disabled" formatted="false">Đã tắt qua /data/adb/ksu/.disable_builtin_mount</string>
+    <string name="overlay_status_sub_checking" formatted="false">Đang đọc trạng thái gắn…</string>
+    <string name="overlay_status_sub_pending" formatted="false">Mở Công cụ LiptonSU và hoàn tất cập nhật</string>
+    <string name="flight_recorder_clear" formatted="false">Xóa nhật ký</string>
+    <string name="flight_recorder_cleared" formatted="false">Đã xóa nhật ký</string>
+    <string name="flight_recorder_toggled_on" formatted="false">Đã bật trình ghi mô-đun</string>
+    <string name="flight_recorder_root_event">Sự kiện root: %1$s · PID %2$d</string>
+    <string name="workbench_delete_set" formatted="false">Xóa bộ mô-đun</string>
+    <string name="workbench_set_deleted" formatted="false">Đã xóa bộ mô-đun</string>
+    <string name="workbench_contains_symlinks">Chứa %1$d liên kết tượng trưng (đã tắt thử nghiệm cô lập).</string>
+    <string name="theme_style_miui">HyperOS / MIUI</string>
+    <string name="theme_style_miui_summary">Pure black/light surfaces, glowing Security shield, 2x2 bento &amp; colourful badges</string>
+    <string name="hyper_tile_active">Đang bật</string>
+    <string name="hyper_tile_builtin">Tích hợp nhân</string>
+    <string name="wb_tab_guard">Bảo vệ</string>
+    <string name="wb_tab_verify">Kiểm tra</string>
+    <string name="wb_tab_rollback">Khôi phục</string>
+    <string name="wb_daemon_sync_needed">Update lsud boot binary to activate changes</string>
+    <string name="wb_bp_status_line">Failed boots: %1$d / %2$d</string>
+    <string name="wb_bp_quarantined">Quarantined modules: %1$s</string>
+    <string name="wb_bp_restore_btn">Restore modules</string>
+    <string name="wb_bp_restored">Quarantined modules re-enabled</string>
+    <string name="wb_bp_mode_smart">Smart isolate</string>
+    <string name="wb_bp_mode_all">Disable all</string>
+    <string name="wb_bp_threshold">Boot threshold</string>
+    <string name="wb_bp_timeout">Watchdog timeout</string>
+    <string name="wb_oneshot_sub">Grant root once, then revoke automatically</string>
+    <string name="wb_oneshot_grant_btn">Cấp 1 lần</string>
+    <string name="wb_idcheck_sub">SHA-256, CRC32, manifest, ELF ABI &amp; script scan</string>
+    <string name="wb_idcheck_expected_hint">Expected SHA-256 (optional)</string>
+    <string name="wb_idcheck_pick_zip">Kiểm tra ZIP</string>
+    <string name="wb_verdict_verified">Verified</string>
+    <string name="wb_verdict_clean">Clean</string>
+    <string name="wb_verdict_warning">Warning</string>
+    <string name="wb_verdict_failed">Failed</string>
+    <string name="wb_warn_author_changed">Author differs from installed module</string>
+    <string name="wb_warn_downgrade">Lower versionCode than installed module</string>
+    <string name="wb_installed_check_title">Installed modules integrity</string>
+    <string name="wb_check_btn">Kiểm tra</string>
+    <string name="wb_baseline_btn">Save baseline</string>
+    <string name="wb_rollback_sub">Multi-version snapshots per module</string>
+    <string name="wb_snapshot_btn">Snapshot all</string>
+    <string name="wb_snapshot_saved">Snapshots updated</string>
+    <string name="wb_no_snapshots_yet">No saved versions yet</string>
+    <string name="wb_current_badge">Current</string>
+    <string name="wb_rollback_btn">Quay lui</string>
+    <string name="wb_rollback_staged_reboot">Rollback to %1$s staged for reboot</string>
+    <string name="workbench_no_modules_installed">No modules installed</string>
+    <string name="workbench_set_saved">Module set saved</string>
+    <string name="workbench_save_set">Save set</string>
+    <string name="workbench_done_the_set_will_activate_on_the">Set queued for next reboot</string>
+    <string name="workbench_apply_on_next_boot">Apply</string>
+    <string name="workbench_no_recorded_operations_yet">No recorded events yet</string>
+    <string name="workbench_changes_reverted">Changes reverted</string>
+    <string name="workbench_undo">Undo</string>
+</resources>

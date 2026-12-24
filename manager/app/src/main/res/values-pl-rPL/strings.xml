@@ -1,0 +1,702 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <string name="issue_report_title">Masz problem?</string>
+  <string name="issue_report_body">Znalazłeś błąd lub chcesz podzielić się opinią?</string>
+  <string name="issue_report_body_2">Zgłoś to jak najszybciej!</string>
+  <string name="issue_report_github">Zgłoś na GitHub</string>
+  <string name="issue_report_telegram">Kontakt przez Telegram</string>
+  <string name="issue_report_github_link">https://github.com/KernelSU-Next/KernelSU-Next/issues</string>
+  <string name="issue_report_telegram_link">https://t.me/ksunext</string>
+  <string name="confirm">Potwierdź</string>
+  <string name="home">Strona główna</string>
+  <string name="home_not_installed">Nie zainstalowany</string>
+  <string name="home_click_to_install">Naciśnij, aby zainstalować</string>
+  <string name="home_working">Działa</string>
+  <string name="home_module_update_count">Aktualizacje: %d</string>
+  <string name="home_failure">Nieobsługiwany | Niezintegrowany</string>
+  <string name="home_failure_tip">Jądra Non-GKI nie są obsługiwane. Zintegruj sterownik z brancha legacy KernelSU-Next ze swoim jądrem!</string>
+  <string name="home_kernel">Wersja jądra</string>
+  <string name="hook_mode">Tryb przechwytywania</string>
+  <string name="enable">Włącz</string>
+  <string name="disable">Wyłącz</string>
+  <string name="enabled">Włączony</string>
+  <string name="disabled">Wyłączony</string>
+  <string name="home_android">Wersja Android</string>
+  <string name="home_manager_version">Wersja menedżera</string>
+  <string name="home_abi">Lista interfejsu binarnego aplikacji</string>
+  <string name="home_selinux_status">Status zasad SELinux</string>
+  <string name="selinux_status_disabled">Wyłączone</string>
+  <string name="selinux_status_enforcing">Wymuszające</string>
+  <string name="selinux_status_permissive">Pobłażliwy</string>
+  <string name="selinux_status_unknown">Nieznane</string>
+  <string name="superuser">Superuser</string>
+  <string name="module_failed_to_enable">Nie udało się włączyć modułu: %s</string>
+  <string name="module_failed_to_disable">Nie udało się wyłączyć modułu: %s</string>
+  <string name="module_empty">Brak zainstalowanych modułów</string>
+  <string name="module">Moduł</string>
+  <string name="module_install_prompt_with_name">Następujące moduły zostaną zainstalowane: %1$s</string>
+  <string name="anykernel_flash_prompt">Następujący zip jądra zostanie wgrany: %1$s</string>
+  <string name="module_sort_a_to_z">Sortuj (A → Z)</string>
+  <string name="module_sort_z_to_a">Sortuj (Z → A)</string>
+  <string name="module_size_low_to_high">Sortuj (Małe → Duże)</string>
+  <string name="module_size_high_to_low">Sortuj (Duże → Małe)</string>
+  <string name="uninstall">Odinstaluj</string>
+  <string name="restore">Przywróć</string>
+  <string name="module_install">Zainstaluj</string>
+  <string name="install">Zainstaluj</string>
+  <string name="reinstall">Reinstaluj</string>
+  <string name="reboot">Zrestartuj</string>
+  <string name="installed">Zainstalowane</string>
+  <string name="uninstalled">Odinstalowane</string>
+  <string name="settings">Ustawienia</string>
+  <string name="reboot_userspace">Miękki restart</string>
+  <string name="reboot_recovery">Zrestartuj do trybu recovery</string>
+  <string name="reboot_bootloader">Zrestartuj do trybu Bootloadera</string>
+  <string name="reboot_download">Zrestartuj do trybu Download</string>
+  <string name="reboot_edl">Zrestartuj do trybu EDL</string>
+  <string name="about">O</string>
+  <string name="module_uninstall_confirm">Czy na pewno chcesz odinstalować moduł %s?</string>
+  <string name="module_uninstall_success">%s odinstalowany</string>
+  <string name="module_uninstall_failed">Nie udało się odinstalować: %s</string>
+  <string name="module_restore_confirm">Czy na pewno chcesz przywrócić moduł %s?</string>
+  <string name="module_restore_success">%s przywrócony</string>
+  <string name="module_restore_failed">Nie udało się przywrócić: %s</string>
+  <string name="module_version">Wersja</string>
+  <string name="module_author">Autor</string>
+  <string name="module_id">Identyfikator</string>
+  <string name="module_version_code">Kod</string>
+  <string name="module_update_json">UpdateJson</string>
+  <string name="module_update_json_empty">Pusto</string>
+  <string name="enable_developer_options">Włącz opcje programisty</string>
+  <string name="enable_developer_options_summary">Pokaż ukryte ustawienia i informacje debugowania tylko dla programistów.</string>
+  <string name="refresh">Odśwież</string>
+  <string name="show_system_apps">Pokaż aplikacje systemowe</string>
+  <string name="hide_system_apps">Ukryj aplikacje systemowe</string>
+  <string name="export_log">Eksportuj dzienniki</string>
+  <string name="safe_mode">Tryb awaryjny</string>
+  <string name="reboot_to_apply">Zrestartuj, aby zastosować zmiany</string>
+  <string name="module_magisk_conflict">Moduły są niedostępne z powodu konfliktu z Magisk!</string>
+  <string name="unavailable">Niedostępne</string>
+  <string name="module_restore">Przywróć moduł</string>
+  <string name="module_restore_message">Przywróć moduły z ostatniej kopii zapasowej.</string>
+  <string name="backup_restore">Kopia zapasowa i przywracanie</string>
+  <string name="module_backup">Kopia zapasowa modułu</string>
+  <string name="module_backup_message">Kopia zapasowa aktualnie zainstalowanych modułów.</string>
+  <string name="allowlist_restore">Przywróć listę dozwolonych</string>
+  <string name="allowlist_restore_message">Przywróć listę dozwolonych z ostatniej kopii zapasowej.</string>
+  <string name="allowlist_backup">Kopia zapasowa listy dozwolonych</string>
+  <string name="allowlist_backup_message">Kopia zapasowa obecnie skonfigurowanej listy dozwolonych.</string>
+  <string name="proceed">Kontynuuj</string>
+  <string name="cancel">Anuluj</string>
+  <string name="about_source_code">Zobacz kod źródłowy na %1$s</string>
+  <string name="profile">Profil aplikacji</string>
+  <string name="profile_default">Domyślny</string>
+  <string name="profile_template">Szablon</string>
+  <string name="profile_custom">Niestandardowy</string>
+  <string name="profile_name">Nazwa profilu</string>
+  <string name="profile_namespace">Przestrzeń nazw montowania</string>
+  <string name="profile_namespace_inherited">Dziedziczona</string>
+  <string name="profile_namespace_global">Globalna</string>
+  <string name="profile_namespace_individual">Indywidualna</string>
+  <string name="profile_groups">Grupy</string>
+  <string name="profile_capabilities">Możliwości</string>
+  <string name="profile_selinux_context">Kontekst SELinuxa</string>
+  <string name="profile_umount_modules">Odmontuj moduły</string>
+  <string name="failed_to_update_app_profile">Nie udało się zaktualizować profilu aplikacji dla %s</string>
+  <string name="settings_umount_modules_default">Odmontuj moduły</string>
+  <string name="settings_umount_modules_default_summary">Globalna wartość domyślna dla opcji „Odmontuj moduły” w profilu aplikacji. Po włączeniu usunie ona wszystkie modyfikacje modułów w systemie dla aplikacji, które nie mają ustawionego profilu.</string>
+  <string name="profile_selinux_domain">Domena</string>
+  <string name="profile_selinux_rules">Zasady</string>
+  <string name="module_update">Zaktualizuj</string>
+  <string name="module_update_available">Zaktualizuj</string>
+  <string name="module_updated">Zaktualizowany</string>
+  <string name="module_downloading">Pobieranie modułu: %s</string>
+  <string name="module_start_downloading">Rozpoczynanie pobierania: %s</string>
+  <string name="new_version_available">Dostępna jest nowa wersja %1$s (%2$d) naciśnij, aby zaktualizować!</string>
+  <string name="launch_app">Uruchom</string>
+  <string name="close">Zamknij</string>
+  <string name="force_stop_app">Wymuś zatrzymanie</string>
+  <string name="restart_app">Zrestartuj</string>
+  <string name="settings_amoled_mode">Tryb AMOLED</string>
+  <string name="settings_amoled_mode_summary">Włącz czysto czarny motyw, przydatny dla ekranów AMOLED, aby zmniejszyć zmęczenie oczu oraz zużycie baterii.</string>
+  <string name="restart_required">Wymagany restart</string>
+  <string name="restart_app_message">Aplikacja wymaga restartu, aby zmiany została wprowadzona.</string>
+  <string name="failed_to_update_sepolicy">Nie udało się zaktualizować zasad bezpieczeństwa dla %s</string>
+  <string name="su_not_allowed">Nie można przyznać dostępu superuser do %s</string>
+  <string name="module_changelog">Dziennik zmian</string>
+  <string name="settings_profile_template">Szablon profilu aplikacji</string>
+  <string name="settings_profile_template_summary">Zarządzaj lokalnym i internetowym szablonem profilu aplikacji.</string>
+  <string name="app_profile_template_create">Stwórz szablon</string>
+  <string name="app_profile_template_edit">Edytuj szablon</string>
+  <string name="app_profile_template_id">Identyfikator</string>
+  <string name="app_profile_template_id_invalid">Błędny identyfikator szablonu</string>
+  <string name="app_profile_template_name">Nazwa</string>
+  <string name="app_profile_template_description">Opis</string>
+  <string name="app_profile_template_save">Zapisz</string>
+  <string name="app_profile_template_delete">Usuń</string>
+  <string name="app_profile_template_view">Zobacz szablon</string>
+  <string name="app_profile_template_readonly">Tylko do odczytu</string>
+  <string name="app_profile_template_id_exist">Szablon o takim identyfikatorze już istnieje!</string>
+  <string name="app_profile_import_export">Importuj/eksportuj</string>
+  <string name="app_profile_import_from_clipboard">Importuj ze schowka</string>
+  <string name="app_profile_export_to_clipboard">Eksportuj do schowka</string>
+  <string name="app_profile_template_export_empty">Nie można znaleźć lokalnego szablonu do wyeksportowania!</string>
+  <string name="app_profile_template_import_success">Zaimportowano pomyślnie</string>
+  <string name="app_profile_template_sync">Synchronizuj internetowe szablony</string>
+  <string name="app_profile_template_save_failed">Nie udało się zapisać szablonu</string>
+  <string name="app_profile_template_import_empty">Schowek jest pusty!</string>
+  <string name="module_changelog_failed">Pobranie changeloga nie powiodło się: %s</string>
+  <string name="settings_check_update">Sprawdzanie aktualizacji</string>
+  <string name="settings_check_update_summary">Automatycznie sprawdzaj dostępność aktualizacji podczas otwierania aplikacji.</string>
+  <string name="grant_root_failed">Nie udało się przyznać roota! Naciśnij, aby zrestartować proces menedżera.</string>
+  <string name="action">Akcja</string>
+  <string name="webui">WebUI</string>
+  <string name="open">Otwórz</string>
+  <string name="enable_web_debugging">Włącz debugowanie WebView</string>
+  <string name="enable_web_debugging_summary">Możesz użyć tej opcji w celu debugowania WebUI. Włącz tylko wtedy, gdy jest to konieczne.</string>
+  <string name="direct_install">Zainstaluj bezpośrednio (zalecane)</string>
+  <string name="select_file">Wybierz plik</string>
+  <string name="flash_module">Sflashuj moduł</string>
+  <string name="flash_anykernel">Sflashuj AnyKernel (.zip)</string>
+  <string name="install_inactive_slot">Zainstaluj do nieaktywnego gniazda (po OTA)</string>
+  <string name="install_inactive_slot_warning">Urządzenie zostanie **zmuszone** do uruchomienia się z bieżącego nieaktywnego gniazda po restarcie!\nUżyj tej opcji dopiero po zakończeniu operacji OTA.\nKontynuować?</string>
+  <string name="install_next">Dalej</string>
+  <string name="select_file_tip">Zalecany jest obraz partycji %1$s!</string>
+  <string name="select_kmi">Wybierz interfejs modułów jądra (KMI)</string>
+  <string name="settings_uninstall">Odinstaluj</string>
+  <string name="settings_uninstall_temporary">Odinstaluj tymczasowo</string>
+  <string name="settings_uninstall_permanent">Odinstaluj trwale</string>
+  <string name="settings_restore_stock_image">Przywróć obraz fabryczny</string>
+  <string name="flashing">Flashowanie</string>
+  <string name="flash_success">Sflashowano pomyślnie</string>
+  <string name="flash_failed">Sflashowanie nie powiodło się</string>
+  <string name="selected_lkm">Wybrano LKM: %s</string>
+  <string name="save_log">Zapisz logi</string>
+  <string name="log_saved">Logi zapisane</string>
+  <string name="send_log">Udostępnij logi</string>
+  <string name="settings_language">Język</string>
+  <string name="system_default">Domyślny systemowy</string>
+  <string name="settings_banner">Włącz banery</string>
+  <string name="settings_banner_summary">Pokaż banery w tle dla modułów.</string>
+  <string name="customization">Personalizacja</string>
+  <string name="developer">Programista</string>
+  <string name="sucompat_disabled">SUCOMPAT WYŁĄCZONE</string>
+  <string name="zygisk_required">Wymagany Zygisk</string>
+  <string name="zygisk_status">Wstrzyknięcie zygisk</string>
+  <string name="zygisk">Zygisk</string>
+  <string name="home_superuser_count_singular">Superuser</string>
+  <string name="home_superuser_count_plural">Superusers</string>
+  <string name="home_module_count_singular">Moduł</string>
+  <string name="home_module_count_plural">Moduły</string>
+  <string name="module_sort_enabled_first">Sortuj (najpierw włączone)</string>
+  <string name="module_sort_action_first">Sortuj (najpierw z akcją)</string>
+  <string name="module_sort_webui_first">Sortuj (najpierw z WebUI)</string>
+  <string name="meta_module">Meta</string>
+  <string name="donate">Wesprzyj</string>
+  <string name="meta_module_screen">Meta moduły</string>
+  <string name="latest_version">Najnowsza wersja</string>
+  <string name="module_repo_screen">Repozytorium modułów</string>
+  <string name="loading">Ładowanie...</string>
+  <string name="retry">Ponów</string>
+  <string name="error_loading_modules">Błąd ładowania modułów</string>
+  <string name="module_shortcut_title">Utwórz skrót</string>
+  <string name="module_shortcut_name_label">Nazwa skrótu</string>
+  <string name="module_shortcut_icon_pick">Wybierz niestandardową ikonę</string>
+  <string name="module_shortcut_add">Dodaj skrót</string>
+  <string name="module_shortcut_not_supported">Launcher nie obsługuje skrótów pulpitu.</string>
+  <string name="module_shortcut_created">Skrót utworzony na pulpicie.</string>
+  <string name="module_shortcut_updated">Skrót zaktualizowany.</string>
+  <string name="module_shortcut">Skrót modułu</string>
+  <string name="create_webui_shortcut">Utwórz skrót WebUI</string>
+  <string name="create_action_shortcut">Utwórz skrót akcji</string>
+  <string name="customize_your_module_shortcut">Dostosuj swój skrót modułu</string>
+  <string name="module_shortcut_icon_label">Ikona</string>
+  <string name="module_shortcut_icon_changed">Zmień ikonę</string>
+  <string name="module_shortcut_icon_tap_to_replace">Naciśnij, aby zastąpić</string>
+  <string name="module_shortcut_icon_select_from_gallery">Wybierz z galerii</string>
+  <string name="module_shortcut_pick_icon">Wybierz ikonę</string>
+  <string name="set_selinux">SELinux pobłażliwy</string>
+  <string name="set_selinux_summary">Ustaw SELinuxa na tryb pobłażliwy (Permissive).</string>
+  <string name="main">Główny</string>
+  <string name="spoofed">Sfałszowany</string>
+  <string name="select_build_type">Wybierz typ kompilacji</string>
+  <string name="home_module_update_available">Update!</string>
+  <string name="non_free_repo">Repozytorium nieotwartoźródłowych modułów</string>
+  <string name="non_free_repo_summary">Dołącz moduły z licencjami nieotwartoźródłowymi.</string>
+  <string name="no_repositories_configured">Nie skonfigurowano repozytoriów. Dodaj je poniżej.</string>
+  <string name="add_repository">Dodaj repozytorium</string>
+  <string name="reset_to_default">Zresetuj do domyślnych</string>
+  <string name="supported">Obsługiwane</string>
+  <string name="home_susfs_version">Wersja SuSFS</string>
+  <string name="settings_enable_su">Kompatybilność SU</string>
+  <string name="settings_enable_su_summary">Zezwól dowolnej aplikacji na uzyskanie uprawnień roota za pomocą polecenia ⁠su (na istniejące procesy roota nie będzie miało to wpływu).</string>
+  <string name="settings_enable_kernel_umount">Odmontowanie przez jądro</string>
+  <string name="settings_enable_kernel_umount_summary">Odmontuj moduły na poziomie jądra.</string>
+  <string name="settings_enable_avc_spoof">Sproofowanie AVC</string>
+  <string name="settings_enable_avc_spoof_summary">Naprawa wycieku kontekstu SELinux spowodowanego odmową AVC w logu audytu.</string>
+  <string name="manage_repositories">Zarządzaj repozytoriami</string>
+  <string name="app_name">KernelSU-Next</string>
+  <string name="require_kernel_version">Aktualna wersja KernelSU-Next %1$d jest zbyt niska, aby menedżer działał poprawnie. Uaktualnij do wersji %2$d lub wyższej!</string>
+  <string name="profile_umount_modules_summary">Włączenie tej opcji pozwoli KernelSU-Next przywrócić zmodyfikowane pliki przez moduły dla tej aplikacji.</string>
+  <string name="settings_uninstall_temporary_message">Tymczasowo odinstaluj KernelSU-Next, przywróć do stanu oryginalnego po następnym restarcie.</string>
+  <string name="settings_uninstall_permanent_message">Odinstaluj KernelSU-Next (root i wszystkie moduły) całkowicie i nieodwracalnie.</string>
+  <string name="settings_restore_stock_image_message">Przywróć domyślny obraz fabryczny (jeżeli istnieje), zwykle używany przed OTA; jeśli chcesz odinstalować KernelSU-Next, użyj \"Odinstaluj na stałe\".</string>
+  <string name="backup_success">Kopia zapasowa ukończona pomyślnie</string>
+  <string name="backup_failed">Nie udało się wykonać kopii zapasowej</string>
+  <string name="restore_success">Przywracanie ukończone pomyślnie</string>
+  <string name="restore_failed">Przywracanie nie powiodło się</string>
+  <string name="jailbreak_mode">Tryb jailbreak</string>
+  <string name="contributors">Współtwórcy</string>
+  <string name="support">Wsparcie</string>
+  <string name="home_metamodule_status">Status meta modułu</string>
+  <string name="home_seccomp_status">Status Seccomp</string>
+  <string name="seccomp_status_not_supported">Nieobsługiwane</string>
+  <string name="seccomp_status_strict">Ścisły</string>
+  <string name="seccomp_status_filter">Filtrowanie</string>
+  <string name="seccomp_status_disabled">Wyłączony</string>
+  <string name="seccomp_status_unknown">Nieznany</string>
+  <string name="module_sort_stars_low_to_high">Sortuj (Małe → Duże)</string>
+  <string name="module_sort_stars_high_to_low">Sortuj (Duże → Małe)</string>
+  <string name="settings_adb_root">ADB Root</string>
+  <string name="settings_adb_root_summary">Uruchom daemon adbd z uprawnieniami roota</string>
+  <string name="settings_selinux_hide">Ukryj modyfikacje SELinux</string>
+  <string name="settings_selinux_hide_summary">Zapobiegaj wykrywaniu przez aplikacje modyfikacji SELinux</string>
+  <string name="settings_selinux_hide_reboot_required">Zrestartuj, aby zastosować zmiany</string>
+  <string name="settings_selinux_hide_failed">Błąd: %d</string>
+  <string name="allow_shell">Zawsze udzielaj uprawnień roota dla powłoki</string>
+  <string name="allow_shell_summary">Zawsze zezwalaj powłoce adb na wywołanie su. Nie włączaj tej opcji, chyba że jest to absolutnie konieczne.</string>
+  <string name="enable_adb">Wymuś adb podczas uruchamiania</string>
+  <string name="enable_adb_summary">Wymusza włączenie debugowania USB i wyłącza uwierzytelnianie ADB. Nie włączaj tej opcji, chyba że jest to absolutnie konieczne.</string>
+  <string name="advanced_options">Opcje zaawansowane</string>
+  <string name="expand">Rozwiń</string>
+  <string name="feature_status_unsupported_summary">Jądro systemu nie obsługuje tej funkcji</string>
+  <string name="feature_status_managed_summary">Ta funkcja jest zarządza przez moduł</string>
+  <string name="sulog_log_files">Pliki logu</string>
+  <string name="sulog_failed_to_load">Nie udało się załadować logów su</string>
+  <string name="sulog_disabled_title">Logi su nie są włączone</string>
+  <string name="sulog_unsupported_title">Logi su są nieobsługiwane</string>
+  <string name="sulog_enable_action">Włącz</string>
+  <string name="sulog_filter_title">Filtruj według typu</string>
+  <string name="sulog_clean_title">Wyczyść logi</string>
+  <string name="sulog_filter_root_execve">Root execve</string>
+  <string name="sulog_filter_sucompat">Klasyczny SU</string>
+  <string name="sulog_filter_ioctl_grant_root">Przyznano uprawnienia roota</string>
+  <string name="sulog_filter_daemon_restart">Zrestartuj daemon</string>
+  <string name="sulog_entry_unknown_event">Nieznane zdarzenie</string>
+  <string name="sulog_entry_description_sucompat">Przechwycono żądanie /system/bin/su</string>
+  <string name="sulog_entry_title_root_grant_request">Żądanie przyznania roota</string>
+  <string name="sulog_entry_description_ioctl_grant_root">Przyznano dostęp do roota przez KernelSU ioctl</string>
+  <string name="sulog_entry_title_daemon_restarted">Deamon zrestartowany</string>
+  <string name="sulog_entry_title_dropped_events">Porzucone zdarzenia</string>
+  <string name="require_manager_version">Aktualna wersja KernelSU-Next (wbudowana w jądrze) %1$d jest zbyt niska, aby menedżer działał poprawnie. Zaktualizuj do wersji %2$d lub wyższej!</string>
+  <string name="profile_flags">Flagi</string>
+  <string name="profile_flags_desc_no_new_privs">Zapobiegaj dalszej eskalacji uprawnień przez KernelSU w kontekście tego profilu głównego.</string>
+  <string name="settings_sulog">Logi SU</string>
+  <string name="settings_sulog_summary">Rejestruj żądania roota do pliku logu su.</string>
+  <string name="home_working_version">Wersja: %1$s (%2$s)</string>
+  <string name="sulog_no_log_entries">Brak wpisów w logach</string>
+  <string name="sulog_dropped">Porzucony</string>
+  <string name="sulog_unknown">Nieznany</string>
+  <string name="sulog_boot_id">ID rozruchu: %1$s</string>
+  <string name="sulog_timestamp">Timestamp: %1$s</string>
+  <string name="sulog_restart_number">Zrestartowano #%1$s</string>
+  <string name="sulog_daemon_restarted">Daemon zrestartowany</string>
+  <string name="sulog_lost_count">%1$s stracono</string>
+  <string name="sulog_pid">PID %1$s</string>
+  <string name="sulog_uid">UID %1$s</string>
+  <string name="sulog_status_success">Powodzenie</string>
+  <string name="sulog_status_exit">Wyszedł %1$d</string>
+  <string name="home_lkm_update_available">Nowszy LKM jest dostępny. Dotknij, aby zaktualizować.</string>
+  <string name="home_lkm_custom">Niestandardowy</string>
+  <string name="require_kernel_version_gki">Wymagany update kernela</string>
+  <string name="select_language">Wybierz język</string>
+  <string name="export_log_unrooted">Eksportuj logi (non-root)</string>
+  <string name="settings_navbar">Pasek nawigacji</string>
+  <string name="settings_navbar_summary">Włącza dolny pasek nawigacji.</string>
+  <string name="settings_app_lock">Blokada aplikacji</string>
+  <string name="settings_app_lock_summary">Wymagaj autoryzacji przed otwarciem aplikacji.</string>
+  <string name="settings_app_lock_timeout">Zablokuj po</string>
+  <string name="settings_app_lock_timeout_immediate">Natychmiast</string>
+  <string name="settings_app_lock_timeout_1m">1 minuta</string>
+  <string name="settings_app_lock_timeout_5m">5 minut</string>
+  <string name="biometric_prompt_subtitle">Odblokuj Manager</string>
+  <string name="biometric_prompt_subtitle_module">Odblokuj %1$s</string>
+  <string name="settings_app_lock_no_credential">Wymagana bezpieczna metoda blokady.</string>
+  <string name="enable_risk">Włącz wykrywanie ryzyka</string>
+  <string name="enable_risk_summary">Włącz wykrywanie ryzyka dla modułów w trakcie ich instalacji.</string>
+  <string name="feature_status_forced_summary">Ta opcja została wymuszona przez konfigurację rozruchową</string>
+  <string name="susfs_load_action">Załaduj LKM SUSFS</string>
+  <string name="susfs_load_button">Załąduj</string>
+  <string name="susfs_load_in_progress">Ładowanie LKM SUSFS</string>
+  <string name="susfs_already_loaded">SUSFS jest aktualnie załadowane</string>
+  <string name="susfs_load_summary">Załaduj moduł kernela strażnika SUSFS.</string>
+  <string name="susfs_load_summary_loading">Ładowanie modułu strażnika SUSFS.</string>
+  <string name="susfs_auto_load">Włącz automatyczne ładowanie</string>
+  <string name="susfs_auto_load_summary">Automatycznie ładuj moduł SUSFS w trakcie rozruchu.</string>
+  <string name="susfs_auto_load_enabled">Automatyczne ładowanie SUSFS włączone</string>
+  <string name="susfs_auto_load_disabled">Automatyczne ładowanie SUSFS wyłączone</string>
+  <string name="susfs_auto_load_failed">Nie udało się zaaktualizować automatycznego ładowania SUSFS LKM</string>
+  <string name="susfs_load_success">LKM SUSFS załadowane</string>
+  <string name="susfs_load_failed">Nie udało się załadować SUSFS LKM</string>
+  <string name="settings_shell_su_adb_only">Ogranicz powłokę root tylko dla ADB</string>
+  <string name="settings_shell_su_adb_only_summary">Dodatkowe sprawdzenie, gdy powłoka ma przyznawanego roota: tylko procesy stworzone przez deamon adbd albo proces root KernelSU (np. moduły ADB) mogą, tego użyć blokuje to aplikację, które dostały uprawnienia do powłoki, aby nie mogły powodować eskalacji do roota</string>
+  <string name="install_block_modules">Blokada modułów kernela (ryzykowne!)</string>
+  <string name="install_block_modules_warning">Blokuje wylistowane moduły kernela aby się nie ładowały przy rozruchu systemu. Blokowanie modułów zależy od systemu bo na niektórych urządzeniach może spowodować to zawieszanie się telefonu na logu uruchamiania albo na bootloopach (np. MediaTek moduł mkp na niektórych urządzeniach). Włącz to tylko jeżeli wiesz jakie moduły są bezpieczne do zablokowania na Twoim urządzeniu. Aby przywrócić sflashuj stockową partycję boot / init_boot przy pomocy fastboot.</string>
+  <string name="install_block_modules_list">Moduły do zablokowania</string>
+  <string name="install_block_modules_summary">Oddzielone przecinkiem nazwy modułów, które mają nie być ładowane w trakcie rozruchu np. oplus_secure_guard. Zostaw to puste, aby nic nie blokować.</string>
+  <string name="install_block_modules_invalid">Nazwa modułu może zawierać tylko litery, cyfry i znak podłogi, maksymalnie 64 znaki.</string>
+  <string name="repo_edit_title">Edytuj repozytorium</string>
+  <string name="repo_enter_json_url">Wpisz URL JSON-a repozytorium z modułami:</string>
+  <string name="repo_apply">Zastosuj</string>
+  <string name="repo_download">Pobierz</string>
+  <string name="repo_download_error">Błąd w trakcie pobierania modułu: %1$s</string>
+  <string name="repo_download_progress">Pobieranie %1$s</string>
+  <string name="webui_invalid_data_url">Nieprawidłowy URL</string>
+  <string name="auth_failed">Autoryzacja nieudana: %1$s</string>
+  <string name="module_invalid_donate_url">Nieprawidłowy link do darowizny</string>
+  <string name="log_saved_to">Logi zapisane do %1$s</string>
+  <string name="feature_not_implemented">Nie zaimplementowane jeszcze</string>
+  <string name="flash_error_output">Kod błędu: %1$d.\n %2$s Proszę to zapisać i sprawdzić log.\n</string>
+  <string name="contributor_lead_developer">Główny deweloper</string>
+  <string name="contributor_kernel_author">Autor KernelSU</string>
+  <string name="contributor_frontend_maintainer">Autor frontendu</string>
+  <string name="contributor_backend_maintainer">Autor backendu</string>
+  <string name="contributor_legacy_maintainer">Autor branchu legacy</string>
+  <string name="metamodule_load_failed">Nie można załadować listy z modułami</string>
+  <string name="unknown_error">Nieznany błąd</string>
+  <string name="repo_no_modules">Nie znaleziono modułu we wszystkich repozytoriach</string>
+  <string name="webui_file_prepare_failed">Błąd przygotowywania pliku: %1$s</string>
+  <string name="profile_selinux_domain_invalid">Domena musi być w formacie użytkownik:rola:typ:poziom</string>
+  <string name="profile_selinux_rules_invalid">Zasady SELinux są nieprawidłowe!</string>
+  <string name="module_unknown">Nieznany moduł</string>
+  <string name="template_example_title">Przykład</string>
+  <string name="template_example_description">To jest przykład szablonu</string>
+  <string name="susfs_builtin_loaded">SUSFS jest wbudowany w kernel</string>
+  <string name="susfs_unload_button">Wyładuj</string>
+  <string name="susfs_unload_in_progress">Wyładowywanie SUSFS LKM</string>
+  <string name="susfs_unload_success">SUSFS LKM wyładowany</string>
+  <string name="susfs_unload_failed">Nie udało się wyładować SUSFS LKM</string>
+
+    <!-- LiptonSU Workbench localization. Automatic translation draft; keep indexed format arguments and technical terms. -->
+    <string name="workbench_completed" formatted="false">"Zakończono"</string>
+    <string name="workbench_not_completed" formatted="false">"Nieukończone"</string>
+    <string name="workbench_no_completion_confirmation" formatted="false">"Brak potwierdzenia ukończenia"</string>
+    <string name="workbench_failed_to_check_result" formatted="false">"Nie udało się sprawdzić wyniku"</string>
+    <string name="workbench_configuration_accepted" formatted="false">"Konfiguracja zaakceptowana"</string>
+    <string name="workbench_previous_configuration_restored" formatted="false">"Przywrócono poprzednią konfigurację"</string>
+    <string name="workbench_mounting" formatted="false">"Montaż"</string>
+    <string name="workbench_unmount" formatted="false">"Odmontuj"</string>
+    <string name="workbench_system_properties" formatted="false">"Właściwości systemu"</string>
+    <string name="workbench_android_settings" formatted="false">"Ustawienia Androida"</string>
+    <string name="workbench_network_commands" formatted="false">"Polecenia sieciowe"</string>
+    <string name="workbench_starting_su" formatted="false">"Rozpoczęcie su"</string>
+    <string name="workbench_deleting_files" formatted="false">"Usuwanie plików"</string>
+    <string name="workbench_raw_writes" formatted="false">"Zapisy surowe"</string>
+    <string name="workbench_loading_a_kernel_module" formatted="false">"Ładowanie modułu jądra"</string>
+    <string name="workbench_selinux_changes" formatted="false">"SELinux zmiany"</string>
+    <string name="workbench_dynamic_execution" formatted="false">"Wykonanie dynamiczne"</string>
+    <string name="workbench_files_changed_after_the_preview_the_task_was" formatted="false">"Pliki zmienione po podglądzie. Zadanie nie zostało uruchomione. Przejrzyj zmiany ponownie."</string>
+    <string name="workbench_the_files_have_already_changed_since_the_session" formatted="false">"Pliki zostały już zmienione od czasu sesji. Aby uniknąć nadpisania nowych danych, przywracanie zostało anulowane."</string>
+    <string name="workbench_the_liptonsu_service_update_is_incomplete_select_finish" formatted="false">"Aktualizacja usługi LiptonSU jest niekompletna. Wybierz „Zakończ aktualizację”, a następnie spróbuj ponownie."</string>
+    <string name="workbench_there_are_no_changes_to_revert_in_this" formatted="false">"W tej sesji nie ma żadnych zmian do przywrócenia."</string>
+    <string name="workbench_the_file_was_not_found_in_the_selected" formatted="false">"Plik nie został znaleziony w wybranym folderze roboczym. Wybierz istniejący plik lub najpierw utwórz go."</string>
+    <string name="workbench_required_isolation_could_not_be_established_on_this" formatted="false">"Na tym urządzeniu nie można było ustanowić wymaganej izolacji. Zadanie nie zostało uruchomione z nieograniczonym root. Szczegóły znajdziesz w raporcie."</string>
+    <string name="workbench_zip_data_failed_the_integrity_check_no_module" formatted="false">"Dane ZIP nie zostały sprawdzone pod względem integralności. Nie wykonano żadnych plików modułu. Pobierz kolejną kopię archiwum."</string>
+    <string name="workbench_zip_does_not_contain_a_valid_module_description" formatted="false">"ZIP nie zawiera prawidłowego opisu modułu. Upewnij się, że wybrane zostało archiwum instalacyjne modułu, a nie archiwum źródłowe."</string>
+    <string name="workbench_the_zip_contains_unsupported_paths_links_or_duplicate" formatted="false">"ZIP zawiera nieobsługiwane ścieżki, łącza lub zduplikowane nazwy. Odmówiono przetwarzania; żadne pliki nie zostały wykonane."</string>
+    <string name="workbench_the_task_has_timed_out_the_executor_is" formatted="false">"Upłynął limit czasu zadania. Executor zostaje zatrzymany; dokonane zmiany są widoczne w historii."</string>
+    <string name="workbench_a_module_includes_custom_init_commands_this_version" formatted="false">"Moduł zawiera niestandardowe polecenia inicjujące. W tej wersji nie można bezpiecznie przełączać zestawów modułów zawierających te polecenia."</string>
+    <string name="workbench_first_complete_the_already_prepared_installation_update_or" formatted="false">"Najpierw dokończ już przygotowaną instalację, aktualizację lub usunięcie modułów."</string>
+    <string name="workbench_a_module_set_switch_is_already_scheduled_wait" formatted="false">"Przełączenie zestawu modułów jest już zaplanowane. Poczekaj na zakończenie lub anuluj oczekującą zmianę."</string>
+    <string name="workbench_the_installed_modules_have_changed_reopen_the_module" formatted="false">"Zainstalowane moduły uległy zmianie. Otwórz ponownie zestaw modułów i przejrzyj go."</string>
+    <string name="workbench_storage_limit_reached_nothing_was_deleted_automatically_save" formatted="false">"Osiągnięto limit przechowywania. Nic nie zostało automatycznie usunięte; zapisz historię przed ręczną archiwizacją."</string>
+    <string name="workbench_the_file_was_created_outside_of_this_tool" formatted="false">"Plik został utworzony poza tym narzędziem i ma nieobsługiwane uprawnienia. Jej zawartość nie uległa zmianie."</string>
+    <string name="workbench_the_operation_was_not_completed">"Operacja nie została zakończona. %1$s"</string>
+    <string name="workbench_no_time_specified" formatted="false">"Nie określono czasu"</string>
+    <string name="workbench_file_does_not_exist" formatted="false">"Plik nie istnieje"</string>
+    <string name="workbench_empty_file" formatted="false">"Pusty plik"</string>
+    <string name="workbench_collapse_content" formatted="false">"Zwiń zawartość"</string>
+    <string name="workbench_show_in_full_characters">"Pokaż w całości (%1$s znaków)"</string>
+    <string name="workbench_error_code">"Kod błędu %1$s"</string>
+    <string name="workbench_hide_technical_data" formatted="false">"Ukryj dane techniczne"</string>
+    <string name="workbench_technical_data" formatted="false">"Dane techniczne"</string>
+    <string name="workbench_before" formatted="false">"Przed"</string>
+    <string name="workbench_after" formatted="false">"Potem"</string>
+    <string name="workbench_static_analysis_is_complete_the_module_itself_was" formatted="false">"Analiza statyczna została zakończona. Sam moduł nie został wykonany."</string>
+    <string name="workbench_files_read_size_after_unpacking_mb">"Przeczytane pliki: %1$s. Rozmiar po rozpakowaniu: %2$s MB."</string>
+    <string name="workbench_archive_data_was_read_and_checked_for_zip" formatted="false">"✓ Dane archiwalne zostały odczytane i sprawdzone pod kątem błędów ZIP."</string>
+    <string name="workbench_no_overlapping_files_with_enabled_modules_were_found" formatted="false">"W ramach przeprowadzonych kontroli nie znaleziono nakładających się plików z włączonymi modułami."</string>
+    <string name="workbench_overlapping_files_with_enabled_modules_review_them_before">"Nakładające się pliki z włączonymi modułami: %1$s. Przejrzyj je przed instalacją."</string>
+    <string name="workbench_this_is_not_a_guarantee_of_compatibility_or" formatted="false">"To nie jest gwarancja kompatybilności ani oświadczenie o bezpieczeństwie."</string>
+    <string name="workbench_save_report" formatted="false">"Zapisz raport"</string>
+    <string name="workbench_what_commands_were_found" formatted="false">"Jakie polecenia znaleziono"</string>
+    <string name="workbench_these_are_commands_in_the_text_of_the" formatted="false">"Są to polecenia zawarte w tekście skryptów, niezaobserwowane działania lub lista luk."</string>
+    <string name="workbench_no_known_commands_found_unknown_methods_of_execution" formatted="false">"Nie znaleziono znanych poleceń. Nieznane metody wykonania są nadal możliwe."</string>
+    <string name="workbench_scripts_containing_variables_or_dynamic_constructs_their_results">"Skrypty zawierające zmienne lub konstrukcje dynamiczne: %1$s. Ich wyniki nie były oceniane."</string>
+    <string name="workbench_contains_selinux_rules" formatted="false">"• Zawiera reguły SELinux."</string>
+    <string name="workbench_contains_custom_init_commands" formatted="false">"• Zawiera niestandardowe polecenia inicjujące."</string>
+    <string name="workbench_native_files" formatted="false">"Pliki natywne: "</string>
+    <string name="workbench_hide_script_lines" formatted="false">"Ukryj linie skryptu"</string>
+    <string name="workbench_show_where_it_was_found" formatted="false">"Pokaż, gdzie został znaleziony"</string>
+    <string name="workbench_scripts_in_the_archive">"Skrypty w archiwum: %1$s."</string>
+    <string name="workbench_overlapping_files" formatted="false">"Nakładające się pliki"</string>
+    <string name="workbench_enabled" formatted="false">"włączone"</string>
+    <string name="workbench_disabled" formatted="false">"wyłączone"</string>
+    <string name="workbench_additional_file_overlaps_are_listed_in_the_full" formatted="false">"Dodatkowe nakładające się pliki są wymienione w pełnym raporcie."</string>
+    <string name="workbench_test_run" formatted="false">"Uruchomienie testowe"</string>
+    <string name="workbench_the_module_includes_a_supported_test_only_that" formatted="false">"Moduł zawiera obsługiwany test. Tylko ten test zostanie uruchomiony w osobnym pustym folderze roboczym, bez dostępu do sieci, wykonania shell lub instalacji modułu."</string>
+    <string name="workbench_run_isolated_test" formatted="false">"Uruchom izolowany test"</string>
+    <string name="workbench_only_static_analysis_is_available_for_this_zip" formatted="false">"Dla tego ZIP dostępna jest wyłącznie analiza statyczna."</string>
+    <string name="workbench_ordinary_shell_scripts_require_an_android_environment_this" formatted="false">"Zwykłe skrypty shell wymagają środowiska Android. To środowisko testowe ich nie wykonuje."</string>
+    <string name="workbench_the_author_did_not_include_a_supported_lipton" formatted="false">"Autor nie załączył obsługiwanego manifestu testowego lipton-lab.json."</string>
+    <string name="workbench_the_attached_test_contains_unsupported_or_incorrect_operations" formatted="false">"Załączony test zawiera nieobsługiwane lub nieprawidłowe operacje."</string>
+    <string name="workbench_unrestricted_root_was_not_used_as_a_fallback" formatted="false">"Nieograniczony root nie został użyty jako rezerwowy element izolacji."</string>
+    <string name="workbench_games" formatted="false">"Gry"</string>
+    <string name="workbench_report_saved" formatted="false">"Raport zapisany."</string>
+    <string name="workbench_failed_to_save_report" formatted="false">"Nie udało się zapisać raportu."</string>
+    <string name="workbench_the_operation_finished_but_the_list_could_not" formatted="false">"Operacja została zakończona, ale nie można było odświeżyć listy. Wybierz „Odśwież”."</string>
+    <string name="workbench_unknown_error" formatted="false">"Nieznany błąd"</string>
+    <string name="workbench_task_completed_the_result_is_saved_in_history" formatted="false">"Zadanie zakończone. Wynik jest zapisywany w historii."</string>
+    <string name="workbench_result_not_confirmed" formatted="false">"Wynik nie został potwierdzony"</string>
+    <string name="workbench_cannot_communicate_with_lsud" formatted="false">"Nie można połączyć się z lsud"</string>
+    <string name="workbench_failed_to_read_history" formatted="false">"Nie udało się odczytać historii"</string>
+    <string name="workbench_the_selected_file_could_not_be_opened" formatted="false">"Nie można otworzyć wybranego pliku"</string>
+    <string name="workbench_zip_size_exceeds_64_mb" formatted="false">"Rozmiar ZIP przekracza 64 MB"</string>
+    <string name="workbench_selected_zip" formatted="false">"Wybrano ZIP"</string>
+    <string name="workbench_failed_to_check_zip" formatted="false">"Nie udało się sprawdzić ZIP"</string>
+    <string name="workbench_back" formatted="false">"Wróć"</string>
+    <string name="workbench_updated" formatted="false">"Zaktualizowano."</string>
+    <string name="workbench_refresh" formatted="false">"Odśwież"</string>
+    <string name="workbench_module_sets" formatted="false">"Zestawy modułów"</string>
+    <string name="workbench_tasks" formatted="false">"Zadania"</string>
+    <string name="workbench_check_zip" formatted="false">"Sprawdź ZIP"</string>
+    <string name="workbench_history" formatted="false">"Historia"</string>
+    <string name="workbench_could_not_complete_the_operation" formatted="false">"Nie można ukończyć operacji"</string>
+    <string name="workbench_finish_updating_liptonsu" formatted="false">"Zakończ aktualizację LiptonSU"</string>
+    <string name="workbench_to_switch_sets_on_boot_the_installed_service" formatted="false">"Aby przełączać zestawy podczas rozruchu, zainstalowana usługa musi być zgodna z tą wersją aplikacji. Jądro i moduły nie są flashowane."</string>
+    <string name="workbench_service_has_been_updated_no_reboot_was_performed" formatted="false">"Usługa została zaktualizowana. Nie wykonano ponownego uruchomienia."</string>
+    <string name="workbench_finish_updating" formatted="false">"Zakończ aktualizację"</string>
+    <string name="workbench_recovery_needs_attention" formatted="false">"Powrót do zdrowia wymaga uwagi"</string>
+    <string name="workbench_previous_activation_has_not_been_fully_restored_the" formatted="false">"Poprzednia aktywacja nie została w pełni przywrócona. Uruchamianie skryptów modułu jest blokowane, aby nie korzystać z częściowo zmodyfikowanego zestawu."</string>
+    <string name="workbench_switchover_scheduled" formatted="false">"Przełączenie zaplanowane"</string>
+    <string name="workbench_the_module_set_is_being_checked_during_boot" formatted="false">"Zestaw modułów jest sprawdzany podczas uruchamiania"</string>
+    <string name="workbench_module_set" formatted="false">"Zestaw modułów"</string>
+    <string name="workbench_the_app_does_not_reboot_your_phone_an" formatted="false">"Aplikacja nie uruchamia ponownie telefonu. Niepotwierdzona aktywacja zostanie wycofana przy późniejszym uruchomieniu, jeśli demon będzie mógł się uruchomić."</string>
+    <string name="workbench_delayed_switching_cancelled" formatted="false">"Opóźnione przełączanie anulowane."</string>
+    <string name="workbench_cancel_switching" formatted="false">"Anuluj przełączanie"</string>
+    <string name="workbench_select_set" formatted="false">"Wybierz zestaw"</string>
+    <string name="workbench_work" formatted="false">"Praca"</string>
+    <string name="workbench_no_modules" formatted="false">"Brak modułów"</string>
+    <string name="workbench_select_modules_for_the_next_boot_module_data" formatted="false">"Wybierz moduły do następnego rozruchu. Dane modułu nie są usuwane ani przywracane."</string>
+    <string name="workbench_there_are_no_installed_modules_yet" formatted="false">"Nie ma jeszcze zainstalowanych modułów."</string>
+    <string name="workbench_currently_enabled" formatted="false">"Obecnie włączone"</string>
+    <string name="workbench_currently_disabled" formatted="false">"Obecnie wyłączone"</string>
+    <string name="workbench_set_name" formatted="false">"Ustaw nazwę"</string>
+    <string name="workbench_will_be_enabled_disabled">"Zostanie włączone: %1$s · wyłączone: %2$s"</string>
+    <string name="workbench_apply_after_next_reboot">"Zastosować „%1$s” po następnym ponownym uruchomieniu?\n\n"</string>
+    <string name="workbench_enable">"Włącz: %1$s\n"</string>
+    <string name="workbench_disable">"Wyłącz: %1$s\n"</string>
+    <string name="workbench_the_states_of_the_modules_will_not_change" formatted="false">"Stany modułów nie ulegną zmianie.\n"</string>
+    <string name="workbench_reboot_manually_when_ready_rollback_restores_enable_disable" formatted="false">"\nUruchom ponownie ręcznie, gdy wszystko będzie gotowe. Wycofywanie przywraca flagi włączania/wyłączania, a nie dowolne zapisy dokonywane przez moduły."</string>
+    <string name="workbench_the_set_is_saved_and_scheduled_the_phone" formatted="false">"Zestaw został zapisany i zaplanowany. Telefon nie uruchomił się ponownie."</string>
+    <string name="workbench_apply_after_reboot" formatted="false">"Zastosuj po ponownym uruchomieniu"</string>
+    <string name="workbench_module_set_saved_nothing_has_been_switched" formatted="false">"Zestaw modułów zapisany. Nic nie zostało przełączone."</string>
+    <string name="workbench_save_only" formatted="false">"Tylko zapisz"</string>
+    <string name="workbench_saved_module_sets" formatted="false">"Zapisane zestawy modułów"</string>
+    <string name="workbench_modules">"%1$s · moduły: %2$s"</string>
+    <string name="workbench_root_access_only_for_the_selected_task" formatted="false">"Dostęp root tylko dla wybranego zadania"</string>
+    <string name="workbench_works_only_with_files_in_a_managed_working" formatted="false">"Działa tylko z plikami w zarządzanym folderze roboczym. Brak wykonania shell, dostępu do sieci, montowania lub procesów potomnych. Katalogi systemowe i dane innych aplikacji nie są ujawniane."</string>
+    <string name="workbench_isolation_test_passed_a_separate_worker_created_read" formatted="false">"Test izolacji zaliczony: oddzielny pracownik utworzył, odczytał i usunął swój plik testowy. Nie testuje to zwykłych modułów shell."</string>
+    <string name="workbench_check_the_isolation_on_this_phone" formatted="false">"Sprawdź izolację w tym telefonie"</string>
+    <string name="workbench_the_test_uses_only_its_temporary_file_in" formatted="false">"Test wykorzystuje jedynie plik tymczasowy w osobnym folderze roboczym."</string>
+    <string name="workbench_personal_folder" formatted="false">"Folder osobisty"</string>
+    <string name="workbench_working_folder_a_new_folder_will_be_created">"Folder roboczy: %1$s. Po potwierdzeniu zostanie utworzony nowy folder."</string>
+    <string name="workbench_hide_folder_setting" formatted="false">"Ukryj ustawienia folderu"</string>
+    <string name="workbench_another_working_folder" formatted="false">"Kolejny folder roboczy"</string>
+    <string name="workbench_new_folder_name" formatted="false">"Nowa nazwa folderu"</string>
+    <string name="workbench_use_latin_letters_numbers_and_hyphens_other_apps" formatted="false">"Używaj łacińskich liter, cyfr i łączników. Foldery innych aplikacji nie są widoczne."</string>
+    <string name="workbench_select_file_from_folder" formatted="false">"Wybierz plik z folderu"</string>
+    <string name="workbench_the_folder_is_empty_or_has_not_yet" formatted="false">"Folder jest pusty lub nie został jeszcze utworzony."</string>
+    <string name="workbench_some_files_are_of_unsupported_file_type_size" formatted="false">"Niektóre pliki mają nieobsługiwany typ, rozmiar lub uprawnienia. Aplikacja nie zmienia ich automatycznie."</string>
+    <string name="workbench_bytes">"%1$s · %2$s bajtów"</string>
+    <string name="workbench_write" formatted="false">"Napisz"</string>
+    <string name="workbench_read" formatted="false">"Przeczytaj"</string>
+    <string name="workbench_delete" formatted="false">"Usuń"</string>
+    <string name="workbench_file_name" formatted="false">"Nazwa pliku"</string>
+    <string name="workbench_new_content" formatted="false">"Nowa zawartość"</string>
+    <string name="workbench_16384_bytes">"%1$s / 16384 bajty"</string>
+    <string name="workbench_time_limit" formatted="false">"Limit czasu"</string>
+    <string name="workbench_s">"%1$s s"</string>
+    <string name="workbench_review_task" formatted="false">"Przejrzyj zadanie"</string>
+    <string name="workbench_check_and_execute" formatted="false">"Sprawdź i wykonaj"</string>
+    <string name="workbench_nothing_runs_until_you_confirm_expiry_does_not" formatted="false">"Nic nie będzie działać, dopóki nie potwierdzisz. Wygaśnięcie nie cofa zapisów, które zostały już zakończone."</string>
+    <string name="workbench_the_session_has_been_saved_in_history" formatted="false">"Sesja została zapisana w historii."</string>
+    <string name="workbench_written_bytes">"Zapisano: %1$s · %2$s bajtów"</string>
+    <string name="workbench_delete_2">"Usuń: %1$s"</string>
+    <string name="workbench_open_history" formatted="false">"Otwórz historię"</string>
+    <string name="workbench_check_module_before_installation" formatted="false">"Sprawdź moduł przed instalacją"</string>
+    <string name="workbench_choose_a_zip_the_app_checks_its_archive" formatted="false">"Wybierz ZIP. Aplikacja sprawdza swoje dane archiwalne, wyszukuje znane polecenia skryptowe i porównuje nakładające się pliki."</string>
+    <string name="workbench_select_zip" formatted="false">"Wybierz ZIP"</string>
+    <string name="workbench_select_another_zip" formatted="false">"Wybierz inny ZIP"</string>
+    <string name="workbench_to_retest_select_zip_again" formatted="false">"Aby powtórzyć test, wybierz ponownie ZIP."</string>
+    <string name="workbench_run_only_the_attached_test_in_a_new" formatted="false">"Uruchomić tylko załączony test w nowym izolowanym folderze? Moduł nie zostanie zainstalowany, jego skrypty shell nie zostaną uruchomione."</string>
+    <string name="workbench_technical_data_2" formatted="false">"\n\nDane techniczne\n"</string>
+    <string name="workbench_history_of_root_operations" formatted="false">"Historia operacji root"</string>
+    <string name="workbench_managed_tasks_and_available_root_grant_events_appear" formatted="false">"Tutaj pojawiają się zarządzane zadania i dostępne zdarzenia root-grant. Nie śledzi to wszystkich działań zwykłych aplikacji root."</string>
+    <string name="workbench_load_history" formatted="false">"Wczytaj historię"</string>
+    <string name="workbench_sessions">"Sesje: %1$s"</string>
+    <string name="workbench_save_history" formatted="false">"Zapisz historię"</string>
+    <string name="workbench_exports_a_list_of_sessions_not_a_backup" formatted="false">"Eksportuje listę sesji, a nie kopię zapasową wszystkich plików. Treść konkretnej zmiany można zapisać z jej karty."</string>
+    <string name="workbench_no_tasks_yet_the_result_of_the_first" formatted="false">"Nie ma jeszcze żadnych zadań. Wynik pierwszego wykonanego zadania pojawi się tutaj automatycznie."</string>
+    <string name="workbench_folder_operations">"Folder: %1$s · operacje: %2$s"</string>
+    <string name="workbench_module_label">"Etykieta modułu: %1$s"</string>
+    <string name="workbench_task_label">"Etykieta zadania: %1$s"</string>
+    <string name="workbench_these_changes_have_already_been_undone" formatted="false">"Te zmiany zostały już cofnięte."</string>
+    <string name="workbench_nothing_to_undo_file_contents_did_not_change" formatted="false">"Nic do cofnięcia: zawartość pliku nie uległa zmianie."</string>
+    <string name="workbench_the_files_changed_later_automatic_rollback_is_not" formatted="false">"Pliki zostały zmienione później. Automatyczne przywracanie nie jest dostępne."</string>
+    <string name="workbench_no_full_snapshot_of_the_result_automatic_rollback" formatted="false">"Brak pełnego obrazu wyniku. Automatyczne przywracanie nie jest dostępne."</string>
+    <string name="workbench_supported_changes_can_be_reverted" formatted="false">"Obsługiwane zmiany można cofnąć."</string>
+    <string name="workbench_what_has_changed" formatted="false">"Co się zmieniło"</string>
+    <string name="workbench_restore_preview" formatted="false">"Przywróć podgląd"</string>
+    <string name="workbench_revert_changes" formatted="false">"Cofnij zmiany"</string>
+    <string name="workbench_show_more_now_of">"Pokaż więcej · teraz %1$s z %2$s"</string>
+    <string name="workbench_root_grants_kernel_events" formatted="false">"Prawa roota · zdarzenia jądra"</string>
+    <string name="workbench_pid_code">"%1$s · PID %2$s · kod %3$s"</string>
+    <string name="workbench_kernel_events_require_the_existing_sulog_feature_the" formatted="false">"Zdarzenia jądra wymagają istniejącej funkcji sulog. Aplikacja nie umożliwia tego bez Twojej wiedzy."</string>
+    <string name="workbench_working_folder">"Folder roboczy: %1$s"</string>
+    <string name="workbench_a_new_empty_working_folder_will_be_created" formatted="false">"Zostanie utworzony nowy pusty folder roboczy."</string>
+    <string name="workbench_now" formatted="false">"Teraz"</string>
+    <string name="workbench_restore" formatted="false">"Przywróć"</string>
+    <string name="workbench_the_file_will_be_read">"Plik „%1$s” zostanie odczytany."</string>
+    <string name="workbench_planned" formatted="false">"Planowane"</string>
+    <string name="workbench_time_limit_s_no_network_shell_execution_or">"Limit czasu: %1$s s. Brak sieci, wykonanie shell lub procesy potomne."</string>
+    <string name="workbench_files_are_checked_again_before_writing_changes_made" formatted="false">"Pliki są ponownie sprawdzane przed zapisem. Zmiany dokonane po podglądzie nie są nadpisywane."</string>
+    <string name="workbench_restore_2" formatted="false">"Przywróć"</string>
+    <string name="workbench_execute" formatted="false">"Wykonaj"</string>
+    <string name="workbench_cancel" formatted="false">"Anuluj"</string>
+    <string name="workbench_what_happened" formatted="false">"Co się stało"</string>
+    <string name="workbench_no_file_content_changes_were_recorded" formatted="false">"Nie zarejestrowano żadnych zmian w zawartości pliku."</string>
+    <string name="workbench_there_is_no_confirmed_result_for">"Nie ma potwierdzonego wyniku dla %1$s."</string>
+    <string name="workbench_liptonsu_session_information" formatted="false">"LiptonSU · Informacje o sesji\n"</string>
+    <string name="workbench_save_change_details" formatted="false">"Zapisz szczegóły zmiany"</string>
+    <string name="workbench_close" formatted="false">"Zamknij"</string>
+    <string name="workbench_confirmation" formatted="false">"Potwierdzenie"</string>
+    <string name="workbench_continue" formatted="false">"Kontynuuj"</string>
+    <string name="workbench_liptonsu_checking_module">"LiptonSU · moduł sprawdzający %1$s"</string>
+    <string name="workbench_the_module_was_not_executed_or_installed" formatted="false">"Moduł nie został wykonany lub zainstalowany."</string>
+    <string name="workbench_files_size_bytes">"Pliki: %1$s; rozmiar: %2$s bajtów."</string>
+    <string name="workbench_commands_found_by_heuristics_not_observed_actions" formatted="false">"Polecenia znalezione przez heurystyki, nieobserwowane działania:"</string>
+    <string name="workbench_overlapping_files_2">"Nakładające się pliki: %1$s."</string>
+    <string name="workbench_a_supported_isolated_test_is_available" formatted="false">"Dostępny jest obsługiwany izolowany test."</string>
+    <string name="workbench_a_full_trial_run_of_this_module_is" formatted="false">"Pełna wersja próbna tego modułu nie jest obsługiwana."</string>
+    <string name="workbench_liptonsu_history_of_managed_root_tasks" formatted="false">"LiptonSU · historia zarządzanych zadań root"</string>
+    <string name="workbench_this_is_not_a_complete_log_of_all" formatted="false">"To nie jest pełny dziennik wszystkich zmian w Androidzie."</string>
+    <string name="workbench_folder_session">"Folder: %1$s; sesja: %2$s"</string>
+    <string name="flight_recorder_general_script" formatted="false">"Skrypt ogólny"</string>
+    <string name="flight_recorder_script_started">"%1$s: skrypt został uruchomiony%2$s"</string>
+    <string name="flight_recorder_background_launch_completion_was_not_tracked">"%1$s: uruchomienie w tle%2$s; zakończenie nie było śledzone"</string>
+    <string name="flight_recorder_script_exited">"%1$s: skrypt został zakończony · %2$s"</string>
+    <string name="flight_recorder_launch_or_wait_error">"%1$s: błąd uruchomienia lub oczekiwania · %2$s"</string>
+    <string name="flight_recorder_timed_out_this_does_not_confirm_that_the">"%1$s: przekroczono limit czasu; nie potwierdza to zatrzymania skryptu"</string>
+    <string name="flight_recorder_stage_error">"Błąd etapu %1$s · %2$s"</string>
+    <string name="flight_recorder_stage">"Etap %1$s: "</string>
+    <string name="flight_recorder_new_processes">"nowe procesy %1$s, "</string>
+    <string name="flight_recorder_mounts_added">"dodano wierzchowce %1$s, "</string>
+    <string name="flight_recorder_removed">"usunięto %1$s."</string>
+    <string name="flight_recorder_this_is_a_general_snapshot_not_proof_of" formatted="false">"\nTo jest ogólny zrzut ekranu, a nie dowód działania konkretnego modułu."</string>
+    <string name="flight_recorder_added" formatted="false">"Dodano"</string>
+    <string name="flight_recorder_removed_2" formatted="false">"Usunięto"</string>
+    <string name="flight_recorder_limited_task_started_folder">"Rozpoczęto ograniczone zadanie · folder %1$s"</string>
+    <string name="flight_recorder_limited_task_ended">"Ograniczone zadanie zakończyło się %1$s"</string>
+    <string name="flight_recorder_module_set">"Zestaw modułów: %1$s"</string>
+    <string name="flight_recorder_module_set_switch_scheduled" formatted="false">"Zaplanowano przełączenie zestawu modułów"</string>
+    <string name="flight_recorder_workbench_event">"Workbench zdarzenie · %1$s"</string>
+    <string name="flight_recorder_log_unavailable_perhaps_the_daemon_has_not_yet" formatted="false">"Log niedostępny. Być może demon nie został jeszcze zaktualizowany."</string>
+    <string name="flight_recorder_failed_to_read_log" formatted="false">"Nie udało się odczytać logu"</string>
+    <string name="flight_recorder_what_the_modules_did" formatted="false">"Co zrobiły moduły"</string>
+    <string name="flight_recorder_script_launches_errors_and_boot_observations_recording_is" formatted="false">"Uruchamianie skryptu, błędy i obserwacje podczas rozruchu. Nagrywanie jest dobrowolne i nie rejestruje wszystkich działań modułu."</string>
+    <string name="flight_recorder_reading" formatted="false">"Czytanie..."</string>
+    <string name="flight_recorder_recording_enabled" formatted="false">"Nagrywanie włączone"</string>
+    <string name="flight_recorder_recording_disabled" formatted="false">"Nagrywanie wyłączone"</string>
+    <string name="flight_recorder_events">"%1$s · zdarzenia: %2$s"</string>
+    <string name="flight_recorder_log_unavailable" formatted="false">"Log niedostępny"</string>
+    <string name="flight_recorder_failed_to_change_recording_setting" formatted="false">"Nie udało się zmienić ustawień nagrywania"</string>
+    <string name="flight_recorder_see_what_happened" formatted="false">"Zobacz, co się stało"</string>
+    <string name="flight_recorder_what_happened" formatted="false">"Co się stało"</string>
+    <string name="flight_recorder_these_are_available_observations_not_complete_change_tracing" formatted="false">"Są to dostępne obserwacje, a nie pełne śledzenie zmian. Na liście mogą znajdować się wydarzenia z kilku butów."</string>
+    <string name="flight_recorder_no_events_yet_enable_recording_to_capture_future" formatted="false">"Brak jeszcze wydarzeń. Włącz nagrywanie, aby uchwycić przyszłe operacje i etapy rozruchu."</string>
+    <string name="flight_recorder_the_last_50_events_are_shown_the_rest" formatted="false">"Wyświetlanych jest 50 ostatnich zdarzeń. Resztę można zapisać w raporcie."</string>
+    <string name="flight_recorder_liptonsu_module_monitoring_not_a_complete_log_of" formatted="false">"LiptonSU · monitorowanie modułu\nNie jest to pełny dziennik wszystkich zmian.\n\n"</string>
+    <string name="workbench_liptonsu_tools" formatted="false">"Narzędzia LiptonSU"</string>
+    <string name="settings_theme_style" formatted="false">Styl motywu</string>
+    <string name="theme_material3_expressive" formatted="false">Material 3 Expressive</string>
+    <string name="theme_material3_summary" formatted="false">Dynamiczne kolory urządzenia i wyraziste kształty</string>
+    <string name="theme_liquid_glass" formatted="false">Liquid Glass</string>
+    <string name="theme_glass_summary" formatted="false">Matowe szkło z rozmyciem tła i akcentem urządzenia</string>
+    <string name="theme_miui" formatted="false">MIUI / HyperOS</string>
+    <string name="theme_miui_summary" formatted="false">Płaskie grupowane karty i pasek dolny MIUI</string>
+    <string name="workbench_title">Narzędzia</string>
+    <string name="overlay_status_title_builtin" formatted="false">Wbudowany OverlayFS LiptonSU</string>
+    <string name="overlay_status_title_metamodule" formatted="false">Aktywny zewnętrzny metamoduł</string>
+    <string name="overlay_status_title_disabled" formatted="false">Wbudowany OverlayFS wyłączony</string>
+    <string name="overlay_status_title_checking" formatted="false">Sprawdzanie OverlayFS…</string>
+    <string name="overlay_status_title_pending" formatted="false">Wbudowany OverlayFS (wymagana aktualizacja)</string>
+    <string name="overlay_status_sub_active">Aktywne • modułów: %1$d, montowań: %2$d — bez meta-overlayfs</string>
+    <string name="overlay_status_sub_ready" formatted="false">Gotowe • Brak modułów overlay do zamontowania</string>
+    <string name="overlay_status_sub_metamodule" formatted="false">Obsługiwane przez zainstalowany metamoduł</string>
+    <string name="overlay_status_sub_disabled" formatted="false">Wyłączono przez /data/adb/ksu/.disable_builtin_mount</string>
+    <string name="overlay_status_sub_checking" formatted="false">Odczyt stanu montowania…</string>
+    <string name="overlay_status_sub_pending" formatted="false">Otwórz Narzędzia LiptonSU i zakończ aktualizację</string>
+    <string name="flight_recorder_clear" formatted="false">Wyczyść dziennik</string>
+    <string name="flight_recorder_cleared" formatted="false">Dziennik wyczyszczony</string>
+    <string name="flight_recorder_toggled_on" formatted="false">Rejestrator włączony</string>
+    <string name="flight_recorder_root_event">Zdarzenie root: %1$s · PID %2$d</string>
+    <string name="workbench_delete_set" formatted="false">Usuń zestaw modułów</string>
+    <string name="workbench_set_deleted" formatted="false">Zestaw modułów usunięty</string>
+    <string name="workbench_contains_symlinks">Zawiera %1$d dowiązań symbolicznych (test izolowany wyłączony).</string>
+    <string name="theme_style_miui">HyperOS / MIUI</string>
+    <string name="theme_style_miui_summary">Pure black/light surfaces, glowing Security shield, 2x2 bento &amp; colourful badges</string>
+    <string name="hyper_tile_active">Aktywne</string>
+    <string name="hyper_tile_builtin">Wbudowane</string>
+    <string name="wb_tab_guard">Ochrona</string>
+    <string name="wb_tab_verify">Weryfikacja</string>
+    <string name="wb_tab_rollback">Cofanie</string>
+    <string name="wb_daemon_sync_needed">Update lsud boot binary to activate changes</string>
+    <string name="wb_bp_status_line">Failed boots: %1$d / %2$d</string>
+    <string name="wb_bp_quarantined">Quarantined modules: %1$s</string>
+    <string name="wb_bp_restore_btn">Restore modules</string>
+    <string name="wb_bp_restored">Quarantined modules re-enabled</string>
+    <string name="wb_bp_mode_smart">Smart isolate</string>
+    <string name="wb_bp_mode_all">Disable all</string>
+    <string name="wb_bp_threshold">Boot threshold</string>
+    <string name="wb_bp_timeout">Watchdog timeout</string>
+    <string name="wb_oneshot_sub">Grant root once, then revoke automatically</string>
+    <string name="wb_oneshot_grant_btn">Nadaj 1x</string>
+    <string name="wb_idcheck_sub">SHA-256, CRC32, manifest, ELF ABI &amp; script scan</string>
+    <string name="wb_idcheck_expected_hint">Expected SHA-256 (optional)</string>
+    <string name="wb_idcheck_pick_zip">Sprawdź ZIP</string>
+    <string name="wb_verdict_verified">Verified</string>
+    <string name="wb_verdict_clean">Clean</string>
+    <string name="wb_verdict_warning">Warning</string>
+    <string name="wb_verdict_failed">Failed</string>
+    <string name="wb_warn_author_changed">Author differs from installed module</string>
+    <string name="wb_warn_downgrade">Lower versionCode than installed module</string>
+    <string name="wb_installed_check_title">Installed modules integrity</string>
+    <string name="wb_check_btn">Sprawdź</string>
+    <string name="wb_baseline_btn">Save baseline</string>
+    <string name="wb_rollback_sub">Multi-version snapshots per module</string>
+    <string name="wb_snapshot_btn">Snapshot all</string>
+    <string name="wb_snapshot_saved">Snapshots updated</string>
+    <string name="wb_no_snapshots_yet">No saved versions yet</string>
+    <string name="wb_current_badge">Current</string>
+    <string name="wb_rollback_btn">Cofnij</string>
+    <string name="wb_rollback_staged_reboot">Rollback to %1$s staged for reboot</string>
+    <string name="workbench_no_modules_installed">No modules installed</string>
+    <string name="workbench_set_saved">Module set saved</string>
+    <string name="workbench_save_set">Save set</string>
+    <string name="workbench_done_the_set_will_activate_on_the">Set queued for next reboot</string>
+    <string name="workbench_apply_on_next_boot">Apply</string>
+    <string name="workbench_no_recorded_operations_yet">No recorded events yet</string>
+    <string name="workbench_changes_reverted">Changes reverted</string>
+    <string name="workbench_undo">Undo</string>
+</resources>

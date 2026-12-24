@@ -1,0 +1,703 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <string name="issue_report_title">Sorun mu yaşıyorsunuz?</string>
+  <string name="issue_report_body">Bir hatayla mı karşılaştınız veya geri bildiriminiz mi var?</string>
+  <string name="issue_report_body_2">Mümkün olan en kısa sürede bildirin!</string>
+  <string name="issue_report_github">GitHub ile bildirin</string>
+  <string name="issue_report_telegram">Telegram üzerinden iletişim kurun</string>
+  <string name="issue_report_github_link">https://github.com/KernelSU-Next/KernelSU-Next/issues</string>
+  <string name="issue_report_telegram_link">https://t.me/ksunext</string>
+  <string name="confirm">Onayla</string>
+  <string name="home">Ana Ekran</string>
+  <string name="home_not_installed">Yüklenmedi</string>
+  <string name="home_click_to_install">Yüklemek için tıklayın</string>
+  <string name="home_working">Çalışıyor</string>
+  <string name="home_module_update_count">Güncellemeler: %d</string>
+  <string name="home_failure">Desteklenmiyor | Entegre edilmedi</string>
+  <string name="home_failure_tip">GKI olmayan çekirdekler desteklenmemektedir. KernelSU-Next eski sürücüsünü çekirdeğinize entegre edin!</string>
+  <string name="home_kernel">Çekirdek sürümü</string>
+  <string name="hook_mode">Kanca modu</string>
+  <string name="enable">Etkinleştir</string>
+  <string name="disable">Devre dışı bırak</string>
+  <string name="enabled">Etkin</string>
+  <string name="disabled">Devre dışı</string>
+  <string name="home_android">Android sürümü</string>
+  <string name="home_manager_version">Yönetici sürümü</string>
+  <string name="home_abi">ABI listesi</string>
+  <string name="home_selinux_status">SELinux durumu</string>
+  <string name="selinux_status_disabled">Devre dışı</string>
+  <string name="selinux_status_enforcing">Zorlanıyor</string>
+  <string name="selinux_status_permissive">Serbest</string>
+  <string name="selinux_status_unknown">Bilinmiyor</string>
+  <string name="superuser">Süper Kullanıcı</string>
+  <string name="module_failed_to_enable">Modül etkinleştirilemedi: %s</string>
+  <string name="module_failed_to_disable">Modül devre dışı bırakılamadı: %s</string>
+  <string name="module_empty">Yüklü modül yok</string>
+  <string name="module">Modül</string>
+  <string name="module_install_prompt_with_name">Bu modüller yüklenecektir: %1$s</string>
+  <string name="anykernel_flash_prompt">Aşağıdaki çekirdek zip dosyası yazılacaktır: %1$s</string>
+  <string name="module_sort_a_to_z">Sırala (A → Z)</string>
+  <string name="module_sort_z_to_a">Sırala (Z → A)</string>
+  <string name="module_size_low_to_high">Sırala (Düşük → Yüksek)</string>
+  <string name="module_size_high_to_low">Sırala (Yüksek → Düşük)</string>
+  <string name="uninstall">Kaldır</string>
+  <string name="restore">Geri yükle</string>
+  <string name="module_install">Yükle</string>
+  <string name="install">Yükle</string>
+  <string name="reinstall">Tekrar Yükle</string>
+  <string name="reboot">Yeniden başlat</string>
+  <string name="installed">Kuruldu</string>
+  <string name="uninstalled">Kaldırıldı</string>
+  <string name="settings">Ayarlar</string>
+  <string name="reboot_userspace">Güvenli yeniden başlatma</string>
+  <string name="reboot_recovery">Kurtarma modunda yeniden başlat</string>
+  <string name="reboot_bootloader">Önyükleyici modunda yeniden başlat</string>
+  <string name="reboot_download">İndirme modunda yeniden başlat</string>
+  <string name="reboot_edl">EDL modunda yeniden başlat</string>
+  <string name="about">Hakkında</string>
+  <string name="module_uninstall_confirm">%s modülünü kaldırmak istediğinize emin misiniz?</string>
+  <string name="module_uninstall_success">%s kaldırıldı</string>
+  <string name="module_uninstall_failed">Kaldırma başarısız oldu: %s</string>
+  <string name="module_restore_confirm">%s modülünü geri yüklemek istediğinize emin misiniz?</string>
+  <string name="module_restore_success">%s geri yüklendi</string>
+  <string name="module_restore_failed">Geri yükleme başarısız oldu: %s</string>
+  <string name="module_version">Sürüm</string>
+  <string name="module_author">Geliştirici</string>
+  <string name="module_id">Kimlik</string>
+  <string name="module_version_code">Kod</string>
+  <string name="module_update_json">Json\'u Güncelle</string>
+  <string name="module_update_json_empty">Boş</string>
+  <string name="enable_developer_options">Geliştirici seçeneklerini etkinleştir</string>
+  <string name="enable_developer_options_summary">Yalnızca geliştiricilere yönelik gizli ayarları ve hata ayıklama bilgilerini göster.</string>
+  <string name="refresh">Yenile</string>
+  <string name="show_system_apps">Sistem uygulamalarını göster</string>
+  <string name="hide_system_apps">Sistem uygulamalarını gizle</string>
+  <string name="export_log">Günlükleri dışa aktar</string>
+  <string name="safe_mode">Güvenli mod</string>
+  <string name="reboot_to_apply">Etkili olması için yeniden başlatın</string>
+  <string name="module_magisk_conflict">Magisk ile yaşanan bir çakışma nedeniyle modüller kullanılamıyor!</string>
+  <string name="unavailable">Mevcut değil</string>
+  <string name="module_restore">Modülü geri yükle</string>
+  <string name="module_restore_message">Modülleri son yedeklemeden geri yükleyin.</string>
+  <string name="backup_restore">Yedekle &amp; Geri Yükle</string>
+  <string name="module_backup">Modülü yedekle</string>
+  <string name="module_backup_message">Şu anda kurulu olan modülleri yedekleyin.</string>
+  <string name="allowlist_restore">İzin listesini geri yükle</string>
+  <string name="allowlist_restore_message">İzin listesini son yedeklemeden geri yükleyin.</string>
+  <string name="allowlist_backup">İzin listesini yedekle</string>
+  <string name="allowlist_backup_message">Şu anda yapılandırılmış izin listesini yedekleyin.</string>
+  <string name="proceed">Devam et</string>
+  <string name="cancel">İptal et</string>
+  <string name="about_source_code">Kaynak kodunu görüntüleyin: %1$s</string>
+  <string name="profile">Uygulama Profili</string>
+  <string name="profile_default">Varsayılan</string>
+  <string name="profile_template">Şablon</string>
+  <string name="profile_custom">Özel</string>
+  <string name="profile_name">Profil ismi</string>
+  <string name="profile_namespace">Bağlama alanadı</string>
+  <string name="profile_namespace_inherited">Devralınan</string>
+  <string name="profile_namespace_global">Küresel</string>
+  <string name="profile_namespace_individual">Özel</string>
+  <string name="profile_groups">Gruplar</string>
+  <string name="profile_capabilities">Yetenekler</string>
+  <string name="profile_selinux_context">SELinux bağlamı</string>
+  <string name="profile_umount_modules">Modüllerin bağlantısını kes</string>
+  <string name="failed_to_update_app_profile">%s için Uygulama Profili güncellenemedi</string>
+  <string name="settings_umount_modules_default">Modüllerin bağlantısını kes</string>
+  <string name="settings_umount_modules_default_summary">Uygulama profilinde \"Modüllerin bağlantısını kes\" ayarı için genel varsayılan değer. Etkinleştirilirse, profili ayarlanmamış tüm uygulamalar için sistemdeki tüm modül değişikliklerini kaldırır.</string>
+  <string name="profile_selinux_domain">Alan adı</string>
+  <string name="profile_selinux_rules">Kurallar</string>
+  <string name="module_update">Güncelle</string>
+  <string name="module_update_available">Güncelleme mevcut</string>
+  <string name="module_updated">Güncellendi</string>
+  <string name="module_downloading">Modül indiriliyor: %s</string>
+  <string name="module_start_downloading">İndirme başlıyor: %s</string>
+  <string name="new_version_available">Yeni sürüm %1$s (%2$d) mevcut, güncellemek için tıklayın!</string>
+  <string name="launch_app">Başlat</string>
+  <string name="close">Kapat</string>
+  <string name="force_stop_app">Durmaya zorla</string>
+  <string name="restart_app">Yeniden başlat</string>
+  <string name="settings_amoled_mode">AMOLED modu</string>
+  <string name="settings_amoled_mode_summary">Göz yorgunluğunu azaltmak ve pil tasarrufu sağlamak için AMOLED ekranlar için kullanışlı olan saf siyah temayı etkinleştirin.</string>
+  <string name="restart_required">Yeniden başlatma gerekli</string>
+  <string name="restart_app_message">Bu değişikliğin etkili olması için uygulamanın yeniden başlatılması gerekiyor.</string>
+  <string name="failed_to_update_sepolicy">%s için SELinux kuralları güncellenemedi</string>
+  <string name="su_not_allowed">%s\'ye süper kullanıcı izni verilemedi</string>
+  <string name="module_changelog">Değişiklik Notları</string>
+  <string name="settings_profile_template">Uygulama Profili şablonu</string>
+  <string name="settings_profile_template_summary">Uygulama Profilinin yerel ve çevrimiçi şablonunu yönetme.</string>
+  <string name="app_profile_template_create">Şablon oluştur</string>
+  <string name="app_profile_template_edit">Şablonu düzenle</string>
+  <string name="app_profile_template_id">Kimlik</string>
+  <string name="app_profile_template_id_invalid">Geçersiz şablon kimliği</string>
+  <string name="app_profile_template_name">Ad</string>
+  <string name="app_profile_template_description">Açıklama</string>
+  <string name="app_profile_template_save">Kaydet</string>
+  <string name="app_profile_template_delete">Sil</string>
+  <string name="app_profile_template_view">Şablonu görüntüle</string>
+  <string name="app_profile_template_readonly">Salt okunur</string>
+  <string name="app_profile_template_id_exist">Şablon kimliği zaten mevcut!</string>
+  <string name="app_profile_import_export">İçe Aktar / Dışa Aktar</string>
+  <string name="app_profile_import_from_clipboard">Panodan içe aktar</string>
+  <string name="app_profile_export_to_clipboard">Panoya aktar</string>
+  <string name="app_profile_template_export_empty">Dışa aktarılacak yerel şablon bulunamıyor!</string>
+  <string name="app_profile_template_import_success">Başarıyla içe aktarıldı</string>
+  <string name="app_profile_template_sync">Çevrimiçi şablonları senkronize et</string>
+  <string name="app_profile_template_save_failed">Şablon kaydedilemedi</string>
+  <string name="app_profile_template_import_empty">Pano boş!</string>
+  <string name="module_changelog_failed">Değişiklik notları alınamadı: %s</string>
+  <string name="settings_check_update">Güncellemeleri kontrol et</string>
+  <string name="settings_check_update_summary">Uygulamayı açarken güncellemeleri otomatik denetle.</string>
+  <string name="grant_root_failed">Kök erişimi verilemedi! Yönetici işlemini yeniden başlatmak için dokunun.</string>
+  <string name="action">Eylem</string>
+  <string name="webui">WebUI</string>
+  <string name="open">Aç</string>
+  <string name="enable_web_debugging">WebView hata ayıklamayı etkinleştir</string>
+  <string name="enable_web_debugging_summary">WebUI\'de hata ayıklamak için kullanılabilir. Lütfen yalnızca gerektiğinde etkinleştirin.</string>
+  <string name="direct_install">Doğrudan kurulum (Önerilen)</string>
+  <string name="select_file">Bir dosya seçin</string>
+  <string name="flash_module">Modülü flaşla</string>
+  <string name="flash_anykernel">AnyKernel flaşla (.zip)</string>
+  <string name="install_inactive_slot">Aktif olmayan yuvaya kur (OTA sonrası)</string>
+  <string name="install_inactive_slot_warning">Cihazınız yeniden başlatıldıktan sonra mevcut etkin olmayan yuvaya önyükleme yapmak için **ZORUNLU** olacaktır.\nBu seçeneği yalnızca OTA tamamlandıktan sonra kullanın.\nDevam?</string>
+  <string name="install_next">Sonraki</string>
+  <string name="select_file_tip">%1$s bölüm imajı önerilir!</string>
+  <string name="select_kmi">KMI seçin</string>
+  <string name="settings_uninstall">Kaldır</string>
+  <string name="settings_uninstall_temporary">Geçici olarak kaldır</string>
+  <string name="settings_uninstall_permanent">Kalıcı olarak kaldır</string>
+  <string name="settings_restore_stock_image">Stok imajı geri yükle</string>
+  <string name="flashing">Flaşlanıyor</string>
+  <string name="flash_success">Flaşlama başarılı</string>
+  <string name="flash_failed">Flaşlama başarısız</string>
+  <string name="selected_lkm">Seçili LKM: %s</string>
+  <string name="save_log">Günlükleri kaydet</string>
+  <string name="log_saved">Günlükler kaydedildi</string>
+  <string name="send_log">Günlükleri paylaş</string>
+  <string name="settings_language">Dil</string>
+  <string name="system_default">Sistem varsayılanı</string>
+  <string name="settings_banner">Afişleri etkinleştirin</string>
+  <string name="settings_banner_summary">Modüller için arka plan afişlerini gösterin.</string>
+  <string name="customization">Özelleştirme</string>
+  <string name="developer">Geliştirici</string>
+  <string name="sucompat_disabled">SUCOMPAT DEVRE DIŞI</string>
+  <string name="zygisk_required">Zygisk gerekli</string>
+  <string name="zygisk_status">Zygisk enjeksiyonu</string>
+  <string name="zygisk">Zygisk</string>
+  <string name="home_superuser_count_singular">Süper Kullanıcı</string>
+  <string name="home_superuser_count_plural">Süper Kullanıcılar</string>
+  <string name="home_module_count_singular">Modül</string>
+  <string name="home_module_count_plural">Modül</string>
+  <string name="module_sort_enabled_first">Sırala (Önce etkin)</string>
+  <string name="module_sort_action_first">Sırala (Önce eylem)</string>
+  <string name="module_sort_webui_first">Sırala (Önce WebUI)</string>
+  <string name="meta_module">Meta</string>
+  <string name="donate">Bağış</string>
+  <string name="meta_module_screen">Meta Modülü</string>
+  <string name="latest_version">Son Sürüm</string>
+  <string name="module_repo_screen">Modül Deposu</string>
+  <string name="loading">Yükleniyor...</string>
+  <string name="retry">Tekrar dene</string>
+  <string name="error_loading_modules">Modülleri yüklerken hata oluştu</string>
+  <string name="module_shortcut_title">Kısayol oluştur</string>
+  <string name="module_shortcut_name_label">Kısayol adı</string>
+  <string name="module_shortcut_icon_pick">Özel simge seçin</string>
+  <string name="module_shortcut_add">Kısayol ekle</string>
+  <string name="module_shortcut_not_supported">Launcher masaüstü kısayollarını desteklemiyor.</string>
+  <string name="module_shortcut_created">Masaüstünde kısayol oluşturuldu.</string>
+  <string name="module_shortcut_updated">Kısayol güncellendi.</string>
+  <string name="module_shortcut">Modül Kısayolu</string>
+  <string name="create_webui_shortcut">WebUI Kısayolu Oluştur</string>
+  <string name="create_action_shortcut">Eylem Kısayolu Oluştur</string>
+  <string name="customize_your_module_shortcut">Modül kısayolunuzu özelleştirin</string>
+  <string name="module_shortcut_icon_label">Simge</string>
+  <string name="module_shortcut_icon_changed">Simgeyi değiştir</string>
+  <string name="module_shortcut_icon_tap_to_replace">Değiştirmek için dokunun</string>
+  <string name="module_shortcut_icon_select_from_gallery">Galeriden seçin</string>
+  <string name="module_shortcut_pick_icon">Bir simge seç</string>
+  <string name="set_selinux">SELinux Serbest</string>
+  <string name="set_selinux_summary">SELinux\'u serbest moda ayarlayın.</string>
+  <string name="main">Ana</string>
+  <string name="spoofed">Taklit</string>
+  <string name="select_build_type">Yapı türünü seçin</string>
+  <string name="home_module_update_available">Güncelle!</string>
+  <string name="non_free_repo">Özgür Olmayan Depo</string>
+  <string name="non_free_repo_summary">Özgür olmayan lisanslara sahip modülleri dahil edin.</string>
+  <string name="no_repositories_configured">Yapılandırılmış depo yok. Aşağıdan bir tane ekleyin.</string>
+  <string name="add_repository">Depo Ekle</string>
+  <string name="reset_to_default">Varsayılana Sıfırla</string>
+  <string name="supported">Destekleniyor</string>
+  <string name="home_susfs_version">SuSFS sürümü</string>
+  <string name="settings_enable_su">SU uyumluluğu</string>
+  <string name="settings_enable_su_summary">Geçici olarak herhangi bir uygulamanın su komutu aracılığıyla root ayrıcalıkları elde etmesini devre dışı bırakır (mevcut root işlemleri etkilenmez).</string>
+  <string name="settings_enable_kernel_umount">Çekirdek bağlantısı</string>
+  <string name="settings_enable_kernel_umount_summary">Çekirdek düzeyinde modüllerin bağlantısını kesin.</string>
+  <string name="settings_enable_avc_spoof">AVC taklidi</string>
+  <string name="settings_enable_avc_spoof_summary">Denetim günlüğünde avc reddi nedeniyle oluşan selinux bağlam sızıntısını düzeltin.</string>
+  <string name="manage_repositories">Depoları Yönet</string>
+  <string name="app_name">KernelSU-Next</string>
+  <string name="require_kernel_version">Geçerli KernelSU Next sürümü %1$d, yöneticinin düzgün çalışması için çok düşük. Lütfen %2$d veya daha yüksek bir sürüme yükseltin!</string>
+  <string name="profile_umount_modules_summary">Bu seçeneğin etkinleştirilmesi, KernelSU Next\'in bu uygulama için modüller tarafından değiştirilen tüm dosyaları geri yüklemesine izin verecektir.</string>
+  <string name="settings_uninstall_temporary_message">KernelSU\'yu geçici olarak kaldırın, bir sonraki yeniden başlatmadan sonra orijinal duruma geri dönün.</string>
+  <string name="settings_uninstall_permanent_message">KernelSU-Next\'i (kök ve tüm modüller) tamamen ve kalıcı olarak kaldırın.</string>
+  <string name="settings_restore_stock_image_message">(eğer yedek varsa) Stok fabrika imajını geri yükleyin, genellikle OTA\'dan önce kullanılır; KernelSU\'yu kaldırmanız gerekiyorsa, lütfen \"Kalıcı olarak kaldır\" seçeneğini kullanın.</string>
+  <string name="backup_success">Yedekleme başarıyla tamamlandı</string>
+  <string name="backup_failed">Yedekleme başarısız oldu</string>
+  <string name="restore_success">Geri yükleme başarıyla tamamlandı</string>
+  <string name="restore_failed">Geri yükleme başarısız oldu</string>
+  <string name="jailbreak_mode">Jailbreak modu</string>
+  <string name="contributors">Katkıda Bulunanlar</string>
+  <string name="support">Destek</string>
+  <string name="home_metamodule_status">Metamodül durumu</string>
+  <string name="home_seccomp_status">Seccomp durumu</string>
+  <string name="seccomp_status_not_supported">Desteklenmiyor</string>
+  <string name="seccomp_status_strict">Katı</string>
+  <string name="seccomp_status_filter">Filtre</string>
+  <string name="seccomp_status_disabled">Devre dışı</string>
+  <string name="seccomp_status_unknown">Bilinmiyor</string>
+  <string name="module_sort_stars_low_to_high">Sırala (Düşük → Yüksek)</string>
+  <string name="module_sort_stars_high_to_low">Sırala (Yüksek → Düşük)</string>
+  <string name="settings_adb_root">ADB Root</string>
+  <string name="settings_adb_root_summary">Adbd daemon\'unu root yetkileriyle çalıştırın</string>
+  <string name="settings_selinux_hide">SELinux değişikliklerini gizle</string>
+  <string name="settings_selinux_hide_summary">Uygulamaların SELinux değişikliklerini algılamasını engelle</string>
+  <string name="settings_selinux_hide_reboot_required">Değişikliklerin yürürlüğe girmesi için yeniden başlatın</string>
+  <string name="settings_selinux_hide_failed">Selinux gizleme %d ayarı başarısız oldu</string>
+  <string name="allow_shell">Kabuk\'a her zaman root erişimi ver</string>
+  <string name="allow_shell_summary">Adb shell\'in su komutunu çalıştırmasına her zaman izin verin. Kesinlikle gerekli olmadıkça bu seçeneği etkinleştirmeyin.</string>
+  <string name="enable_adb">Önyükleme sırasında adb\'yi zorla etkinleştir</string>
+  <string name="enable_adb_summary">USB hata ayıklamayı zorla etkinleştir ve ADB kimlik doğrulamasını devre dışı bırak. Kesinlikle gerekli olmadıkça bunu etkinleştirme.</string>
+  <string name="advanced_options">Gelişmiş seçenekler</string>
+  <string name="expand">Genişlet</string>
+  <string name="feature_status_unsupported_summary">Çekirdek bu özelliği desteklemiyor</string>
+  <string name="feature_status_managed_summary">Bu özellik zaten bir modül tarafından yönetiliyor</string>
+  <string name="sulog_log_files">Günlük dosyaları</string>
+  <string name="sulog_failed_to_load">Sulog yüklenemedi</string>
+  <string name="sulog_disabled_title">SU Günlüğü etkinleştirilmedi</string>
+  <string name="sulog_unsupported_title">SU Günlüğü desteklenmiyor</string>
+  <string name="sulog_enable_action">Etkinleştir</string>
+  <string name="sulog_filter_title">Türe göre filtrele</string>
+  <string name="sulog_clean_title">Günlüğü temizle</string>
+  <string name="sulog_filter_root_execve">Root execve</string>
+  <string name="sulog_filter_sucompat">Klasik SU</string>
+  <string name="sulog_filter_ioctl_grant_root">Root erişimi ver</string>
+  <string name="sulog_filter_daemon_restart">Daemon\'u yeniden başlat</string>
+  <string name="sulog_entry_unknown_event">Bilinmeyen etkinlik</string>
+  <string name="sulog_entry_description_sucompat">/system/bin/su isteği engellendi</string>
+  <string name="sulog_entry_title_root_grant_request">Kök erişim izni talebi</string>
+  <string name="sulog_entry_description_ioctl_grant_root">KernelSU ioctl aracılığıyla kök erişimi verildi</string>
+  <string name="sulog_entry_title_daemon_restarted">Daemon yeniden başlatıldı</string>
+  <string name="sulog_entry_title_dropped_events">İptal edilen etkinlikler</string>
+  <string name="require_manager_version">Mevcut KernelSU-Next yöneticisi sürümü 
+%1$d, KernelSU-Next\'in düzgün çalışması için çok eski. Lütfen yöneticiyi %2$d veya daha yeni bir sürüme yükseltin!</string>
+  <string name="profile_flags">Flags</string>
+  <string name="profile_flags_desc_no_new_privs">Bu root profili üzerinden KernelSU kullanılarak daha fazla yetki alınmasını engelle.</string>
+  <string name="settings_sulog">SU Günlüğü</string>
+  <string name="settings_sulog_summary">Root isteklerini KernelSU sulog dosyalarına kaydet.</string>
+  <string name="home_working_version">Sürüm: %1$s (%2$s)</string>
+  <string name="sulog_no_log_entries">Günlük kaydı yok</string>
+  <string name="sulog_dropped">Dropped</string>
+  <string name="sulog_unknown">Unknown</string>
+  <string name="sulog_boot_id">Boot ID: %1$s</string>
+  <string name="sulog_timestamp">Timestamp: %1$s</string>
+  <string name="sulog_restart_number">Restart #%1$s</string>
+  <string name="sulog_daemon_restarted">Daemon yeniden başlatıldı</string>
+  <string name="sulog_lost_count">%1$s lost</string>
+  <string name="sulog_pid">PID %1$s</string>
+  <string name="sulog_uid">UID %1$s</string>
+  <string name="sulog_status_success">Başarılı</string>
+  <string name="sulog_status_exit">Çıkış Kodu: %1$d</string>
+  <string name="home_lkm_update_available">Yeni bir LKM sürümü mevcut. Güncellemek için dokunun.</string>
+  <string name="home_lkm_custom">Özel</string>
+  <string name="require_kernel_version_gki">Çekirdek güncellemesi gerekli</string>
+  <string name="select_language">Dil seçin</string>
+  <string name="export_log_unrooted">Günlükleri dışa aktar (root\'suz)</string>
+  <string name="settings_navbar">Gezinme çubuğu</string>
+  <string name="settings_navbar_summary">Alt gezinme çubuğunu etkinleştir.</string>
+  <string name="settings_app_lock">Uygulama kilidi</string>
+  <string name="settings_app_lock_summary">Uygulama açılırken parola/biyometrik iste.</string>
+  <string name="settings_app_lock_timeout">Bekleme süresi</string>
+  <string name="settings_app_lock_timeout_immediate">Hemen</string>
+  <string name="settings_app_lock_timeout_1m">1 dakika</string>
+  <string name="settings_app_lock_timeout_5m">5 dakika</string>
+  <string name="biometric_prompt_subtitle">Yöneticinin kildini açın</string>
+  <string name="biometric_prompt_subtitle_module">%1$s Kilidini Aç</string>
+  <string name="settings_app_lock_no_credential">Secure screen lock required.</string>
+  <string name="enable_risk">Enable risk detection</string>
+  <string name="enable_risk_summary">Enable install-time risk detection for modules.</string>
+  <string name="feature_status_forced_summary">This feature is forced by boot config</string>
+  <string name="susfs_load_action">Load SUSFS LKM</string>
+  <string name="susfs_load_button">Load</string>
+  <string name="susfs_load_in_progress">Loading SUSFS LKM</string>
+  <string name="susfs_already_loaded">SUSFS already loaded</string>
+  <string name="susfs_load_summary">Load the SUSFS guard kernel module.</string>
+  <string name="susfs_load_summary_loading">Loading the SUSFS guard module.</string>
+  <string name="susfs_auto_load">Enable auto load</string>
+  <string name="susfs_auto_load_summary">Automatically load the SUSFS module during startup.</string>
+  <string name="susfs_auto_load_enabled">SUSFS auto-load enabled</string>
+  <string name="susfs_auto_load_disabled">SUSFS auto-load disabled</string>
+  <string name="susfs_auto_load_failed">Failed to update SUSFS auto-load</string>
+  <string name="susfs_load_success">SUSFS LKM loaded</string>
+  <string name="susfs_load_failed">Failed to load SUSFS LKM</string>
+  <string name="settings_shell_su_adb_only">Restrict shell root to ADB</string>
+  <string name="settings_shell_su_adb_only_summary">Extra check when Shell is granted root: only processes spawned by adbd or a KernelSU root process (e.g. an ADB module) can use it, preventing apps that obtain shell privileges from escalating to root</string>
+  <string name="install_block_modules">Block kernel modules (risky)</string>
+  <string name="install_block_modules_warning">Stop the listed kernel modules from loading at boot. Blocking a module the system depends on can make the device hang on the boot logo or bootloop (e.g. MediaTek mkp on some devices). Only enable this if you know the modules are safe to block on your device. To recover, flash the stock boot / init_boot image with fastboot.</string>
+  <string name="install_block_modules_list">Modules to block</string>
+  <string name="install_block_modules_summary">Comma-separated module names to stop from loading at boot, e.g. oplus_secure_guard. Leave empty to block nothing.</string>
+  <string name="install_block_modules_invalid">Module names may contain only letters, digits and underscores, each at most 64 characters.</string>
+  <string name="repo_edit_title">Edit Repository</string>
+  <string name="repo_enter_json_url">Enter the module repository JSON URL:</string>
+  <string name="repo_apply">Apply</string>
+  <string name="repo_download">Download</string>
+  <string name="repo_download_error">Error downloading module: %1$s</string>
+  <string name="repo_download_progress">Downloading %1$s</string>
+  <string name="webui_invalid_data_url">Invalid data URL</string>
+  <string name="auth_failed">Authentication failed: %1$s</string>
+  <string name="module_invalid_donate_url">Invalid donation URL</string>
+  <string name="log_saved_to">Log saved to %1$s</string>
+  <string name="feature_not_implemented">Not implemented yet</string>
+  <string name="flash_error_output">Error code: %1$d.\n %2$s Please save and check the log.\n</string>
+  <string name="contributor_lead_developer">Lead Developer</string>
+  <string name="contributor_kernel_author">KernelSU Author</string>
+  <string name="contributor_frontend_maintainer">Frontend Maintainer</string>
+  <string name="contributor_backend_maintainer">Backend Maintainer</string>
+  <string name="contributor_legacy_maintainer">Legacy Maintainer</string>
+  <string name="metamodule_load_failed">Failed to load module list</string>
+  <string name="unknown_error">Unknown error</string>
+  <string name="repo_no_modules">No modules found across all repositories</string>
+  <string name="webui_file_prepare_failed">Error preparing file: %1$s</string>
+  <string name="profile_selinux_domain_invalid">Domain must be in the format of user:role:type:level</string>
+  <string name="profile_selinux_rules_invalid">SELinux rules are invalid!</string>
+  <string name="module_unknown">Unknown Module</string>
+  <string name="template_example_title">Example</string>
+  <string name="template_example_description">This is an example template</string>
+  <string name="susfs_builtin_loaded">SUSFS is built into the kernel</string>
+  <string name="susfs_unload_button">Unload</string>
+  <string name="susfs_unload_in_progress">Unloading SUSFS LKM</string>
+  <string name="susfs_unload_success">SUSFS LKM unloaded</string>
+  <string name="susfs_unload_failed">Failed to unload SUSFS LKM</string>
+
+    <!-- LiptonSU Workbench localization. Automatic translation draft; keep indexed format arguments and technical terms. -->
+    <string name="workbench_completed" formatted="false">"Tamamlandı"</string>
+    <string name="workbench_not_completed" formatted="false">"Tamamlanmadı"</string>
+    <string name="workbench_no_completion_confirmation" formatted="false">"Tamamlanma onayı yok"</string>
+    <string name="workbench_failed_to_check_result" formatted="false">"Sonuç kontrol edilemedi"</string>
+    <string name="workbench_configuration_accepted" formatted="false">"Yapılandırma kabul edildi"</string>
+    <string name="workbench_previous_configuration_restored" formatted="false">"Önceki yapılandırma geri yüklendi"</string>
+    <string name="workbench_mounting" formatted="false">"Montaj"</string>
+    <string name="workbench_unmount" formatted="false">"Bağlantıyı kes"</string>
+    <string name="workbench_system_properties" formatted="false">"Sistem özellikleri"</string>
+    <string name="workbench_android_settings" formatted="false">"Android Ayarları"</string>
+    <string name="workbench_network_commands" formatted="false">"Ağ komutları"</string>
+    <string name="workbench_starting_su" formatted="false">"su başlatılıyor"</string>
+    <string name="workbench_deleting_files" formatted="false">"Dosyalar siliniyor"</string>
+    <string name="workbench_raw_writes" formatted="false">"Ham yazmalar"</string>
+    <string name="workbench_loading_a_kernel_module" formatted="false">"Çekirdek modülü yükleniyor"</string>
+    <string name="workbench_selinux_changes" formatted="false">"SELinux değişiklikleri"</string>
+    <string name="workbench_dynamic_execution" formatted="false">"Dinamik yürütme"</string>
+    <string name="workbench_files_changed_after_the_preview_the_task_was" formatted="false">"Dosyalar önizlemeden sonra değiştirildi. Görev çalıştırılmadı. Değişiklikleri tekrar gözden geçirin."</string>
+    <string name="workbench_the_files_have_already_changed_since_the_session" formatted="false">"Dosyalar oturumdan bu yana zaten değişti. Yeni verilerin üzerine yazılmasını önlemek için geri yükleme iptal edildi."</string>
+    <string name="workbench_the_liptonsu_service_update_is_incomplete_select_finish" formatted="false">"LiptonSU hizmet güncellemesi tamamlanmadı. “Güncellemeyi bitir”i seçin ve tekrar deneyin."</string>
+    <string name="workbench_there_are_no_changes_to_revert_in_this" formatted="false">"Bu oturumda geri alınacak herhangi bir değişiklik yok."</string>
+    <string name="workbench_the_file_was_not_found_in_the_selected" formatted="false">"Dosya seçilen çalışma klasöründe bulunamadı. Mevcut bir dosyayı seçin veya önce bir tane oluşturun."</string>
+    <string name="workbench_required_isolation_could_not_be_established_on_this" formatted="false">"Bu cihazda gerekli izolasyon sağlanamadı. Görev sınırsız root ile çalıştırılmadı. Ayrıntılar için rapora bakın."</string>
+    <string name="workbench_zip_data_failed_the_integrity_check_no_module" formatted="false">"ZIP verileri bütünlük kontrolünde başarısız oldu. Hiçbir modül dosyası yürütülmedi. Arşivin başka bir kopyasını indirin."</string>
+    <string name="workbench_zip_does_not_contain_a_valid_module_description" formatted="false">"ZIP geçerli bir modül açıklaması içermiyor. Kaynak arşivin değil, modülün kurulum arşivinin seçildiğinden emin olun."</string>
+    <string name="workbench_the_zip_contains_unsupported_paths_links_or_duplicate" formatted="false">"ZIP desteklenmeyen yollar, bağlantılar veya yinelenen adlar içeriyor. İşleme reddedildi; hiçbir dosya yürütülmedi."</string>
+    <string name="workbench_the_task_has_timed_out_the_executor_is" formatted="false">"Görev zaman aşımına uğradı. Yürütücü durduruldu; daha önce yapılmış olan değişiklikler geçmişte gösterilir."</string>
+    <string name="workbench_a_module_includes_custom_init_commands_this_version" formatted="false">"Bir modül özel başlatma komutları içerir. Bu sürüm, bu komutları içeren modül kümelerini güvenli bir şekilde değiştiremez."</string>
+    <string name="workbench_first_complete_the_already_prepared_installation_update_or" formatted="false">"Öncelikle önceden hazırlanmış olan modüllerin kurulumunu, güncellenmesini veya kaldırılmasını tamamlayın."</string>
+    <string name="workbench_a_module_set_switch_is_already_scheduled_wait" formatted="false">"Bir modül seti anahtarı zaten planlanmış. Bekleyen anahtarın bitmesini bekleyin veya iptal edin."</string>
+    <string name="workbench_the_installed_modules_have_changed_reopen_the_module" formatted="false">"Kurulu modüller değişti. Modül setini yeniden açın ve inceleyin."</string>
+    <string name="workbench_storage_limit_reached_nothing_was_deleted_automatically_save" formatted="false">"Depolama sınırına ulaşıldı. Hiçbir şey otomatik olarak silinmedi; manuel olarak arşivlemeden önce geçmişi kaydedin."</string>
+    <string name="workbench_the_file_was_created_outside_of_this_tool" formatted="false">"Dosya bu aracın dışında oluşturulmuş ve desteklenmeyen izinlere sahip. İçeriği değişmedi."</string>
+    <string name="workbench_the_operation_was_not_completed">"İşlem tamamlanmadı. %1$s"</string>
+    <string name="workbench_no_time_specified" formatted="false">"Zaman belirtilmedi"</string>
+    <string name="workbench_file_does_not_exist" formatted="false">"Dosya mevcut değil"</string>
+    <string name="workbench_empty_file" formatted="false">"Boş dosya"</string>
+    <string name="workbench_collapse_content" formatted="false">"İçeriği daralt"</string>
+    <string name="workbench_show_in_full_characters">"Tam olarak göster (%1$s karakter)"</string>
+    <string name="workbench_error_code">"Hata kodu %1$s"</string>
+    <string name="workbench_hide_technical_data" formatted="false">"Teknik verileri gizle"</string>
+    <string name="workbench_technical_data" formatted="false">"Teknik veriler"</string>
+    <string name="workbench_before" formatted="false">"Önce"</string>
+    <string name="workbench_after" formatted="false">"Sonra"</string>
+    <string name="workbench_static_analysis_is_complete_the_module_itself_was" formatted="false">"Statik analiz tamamlandı. Modülün kendisi yürütülmedi."</string>
+    <string name="workbench_files_read_size_after_unpacking_mb">"Okunan dosyalar: %1$s. Paketi açtıktan sonraki boyut: %2$s MB."</string>
+    <string name="workbench_archive_data_was_read_and_checked_for_zip" formatted="false">"✓ Arşiv verileri okundu ve ZIP hataları açısından kontrol edildi."</string>
+    <string name="workbench_no_overlapping_files_with_enabled_modules_were_found" formatted="false">"Gerçekleştirilen kontrollerde etkin modüllere sahip hiçbir çakışan dosya bulunamadı."</string>
+    <string name="workbench_overlapping_files_with_enabled_modules_review_them_before">"Etkin modüllerle çakışan dosyalar: %1$s. Kurulumdan önce bunları inceleyin."</string>
+    <string name="workbench_this_is_not_a_guarantee_of_compatibility_or" formatted="false">"Bu bir uyumluluk garantisi veya bir güvenlik beyanı değildir."</string>
+    <string name="workbench_save_report" formatted="false">"Raporu kaydet"</string>
+    <string name="workbench_what_commands_were_found" formatted="false">"Hangi komutlar bulundu"</string>
+    <string name="workbench_these_are_commands_in_the_text_of_the" formatted="false">"Bunlar komut dosyalarının metnindeki komutlardır, gözlemlenen eylemler veya güvenlik açıkları listesi değildir."</string>
+    <string name="workbench_no_known_commands_found_unknown_methods_of_execution" formatted="false">"Bilinen komut bulunamadı. Bilinmeyen yürütme yöntemleri hala mümkündür."</string>
+    <string name="workbench_scripts_containing_variables_or_dynamic_constructs_their_results">"Değişkenler veya dinamik yapılar içeren komut dosyaları: %1$s. Sonuçları değerlendirilmedi."</string>
+    <string name="workbench_contains_selinux_rules" formatted="false">"• SELinux kurallarını içerir."</string>
+    <string name="workbench_contains_custom_init_commands" formatted="false">"• Özel başlatma komutlarını içerir."</string>
+    <string name="workbench_native_files" formatted="false">"Yerel dosyalar: "</string>
+    <string name="workbench_hide_script_lines" formatted="false">"Komut satırlarını gizle"</string>
+    <string name="workbench_show_where_it_was_found" formatted="false">"Nerede bulunduğunu göster"</string>
+    <string name="workbench_scripts_in_the_archive">"Arşivdeki komut dosyaları: %1$s."</string>
+    <string name="workbench_overlapping_files" formatted="false">"Çakışan dosyalar"</string>
+    <string name="workbench_enabled" formatted="false">"etkin"</string>
+    <string name="workbench_disabled" formatted="false">"devre dışı"</string>
+    <string name="workbench_additional_file_overlaps_are_listed_in_the_full" formatted="false">"Ek dosya çakışmaları raporun tamamında listelenmiştir."</string>
+    <string name="workbench_test_run" formatted="false">"Test çalıştırması"</string>
+    <string name="workbench_the_module_includes_a_supported_test_only_that" formatted="false">"Modül desteklenen bir test içerir. Yalnızca bu test ayrı bir boş çalışma klasöründe, ağ erişimi olmadan, shell çalıştırılmadan veya modül kurulumu olmadan çalıştırılacaktır."</string>
+    <string name="workbench_run_isolated_test" formatted="false">"Yalıtılmış testi çalıştır"</string>
+    <string name="workbench_only_static_analysis_is_available_for_this_zip" formatted="false">"Bu ZIP için yalnızca statik analiz mevcuttur."</string>
+    <string name="workbench_ordinary_shell_scripts_require_an_android_environment_this" formatted="false">"Sıradan shell komut dosyaları bir Android ortamı gerektirir. Bu test ortamı bunları yürütmez."</string>
+    <string name="workbench_the_author_did_not_include_a_supported_lipton" formatted="false">"Yazar, desteklenen bir lipton-lab.json test bildirimini eklememiştir."</string>
+    <string name="workbench_the_attached_test_contains_unsupported_or_incorrect_operations" formatted="false">"Ekteki test desteklenmeyen veya yanlış işlemler içeriyor."</string>
+    <string name="workbench_unrestricted_root_was_not_used_as_a_fallback" formatted="false">"Kısıtlanmamış root, izolasyon için bir geri dönüş olarak kullanılmadı."</string>
+    <string name="workbench_games" formatted="false">"Oyunlar"</string>
+    <string name="workbench_report_saved" formatted="false">"Rapor kaydedildi."</string>
+    <string name="workbench_failed_to_save_report" formatted="false">"Rapor kaydedilemedi."</string>
+    <string name="workbench_the_operation_finished_but_the_list_could_not" formatted="false">"İşlem tamamlandı ancak liste yenilenemedi. “Yenile”yi seçin."</string>
+    <string name="workbench_unknown_error" formatted="false">"Bilinmeyen hata"</string>
+    <string name="workbench_task_completed_the_result_is_saved_in_history" formatted="false">"Görev tamamlandı. Sonuç geçmişe kaydedilir."</string>
+    <string name="workbench_result_not_confirmed" formatted="false">"Sonuç onaylanmadı"</string>
+    <string name="workbench_cannot_communicate_with_lsud" formatted="false">"lsud ile iletişim kurulamıyor"</string>
+    <string name="workbench_failed_to_read_history" formatted="false">"Geçmiş okunamadı"</string>
+    <string name="workbench_the_selected_file_could_not_be_opened" formatted="false">"Seçilen dosya açılamadı"</string>
+    <string name="workbench_zip_size_exceeds_64_mb" formatted="false">"ZIP boyutu 64 MB\'ı aşıyor"</string>
+    <string name="workbench_selected_zip" formatted="false">"ZIP seçildi"</string>
+    <string name="workbench_failed_to_check_zip" formatted="false">"ZIP kontrol edilemedi"</string>
+    <string name="workbench_back" formatted="false">"Geri"</string>
+    <string name="workbench_updated" formatted="false">"Güncellendi."</string>
+    <string name="workbench_refresh" formatted="false">"Yenile"</string>
+    <string name="workbench_module_sets" formatted="false">"Modül setleri"</string>
+    <string name="workbench_tasks" formatted="false">"Görevler"</string>
+    <string name="workbench_check_zip" formatted="false">"ZIP\'yi kontrol edin"</string>
+    <string name="workbench_history" formatted="false">"Geçmiş"</string>
+    <string name="workbench_could_not_complete_the_operation" formatted="false">"İşlem tamamlanamadı"</string>
+    <string name="workbench_finish_updating_liptonsu" formatted="false">"LiptonSU güncellemesini bitir"</string>
+    <string name="workbench_to_switch_sets_on_boot_the_installed_service" formatted="false">"Önyükleme sırasında kümeleri değiştirmek için yüklü hizmetin bu uygulama yapısıyla eşleşmesi gerekir. Çekirdek ve modüller flashlanmaz."</string>
+    <string name="workbench_service_has_been_updated_no_reboot_was_performed" formatted="false">"Hizmet güncellendi. Yeniden başlatma yapılmadı."</string>
+    <string name="workbench_finish_updating" formatted="false">"Güncellemeyi bitir"</string>
+    <string name="workbench_recovery_needs_attention" formatted="false">"İyileşmeye dikkat edilmesi gerekiyor"</string>
+    <string name="workbench_previous_activation_has_not_been_fully_restored_the" formatted="false">"Önceki etkinleştirme tam olarak geri yüklenmedi. Kısmen değiştirilmiş bir kümenin kullanılmaması için modül komut dosyalarının başlatılması engellendi."</string>
+    <string name="workbench_switchover_scheduled" formatted="false">"Geçiş planlandı"</string>
+    <string name="workbench_the_module_set_is_being_checked_during_boot" formatted="false">"Modül seti önyükleme sırasında kontrol ediliyor"</string>
+    <string name="workbench_module_set" formatted="false">"Modül seti"</string>
+    <string name="workbench_the_app_does_not_reboot_your_phone_an" formatted="false">"Uygulama telefonunuzu yeniden başlatmıyor. Onaylanmamış bir etkinleştirme, eğer arka plan programı başlatılabilirse daha sonraki bir önyüklemede geri alınır."</string>
+    <string name="workbench_delayed_switching_cancelled" formatted="false">"Gecikmeli anahtarlama iptal edildi."</string>
+    <string name="workbench_cancel_switching" formatted="false">"Değiştirmeyi iptal et"</string>
+    <string name="workbench_select_set" formatted="false">"Ayarı seç"</string>
+    <string name="workbench_work" formatted="false">"İş"</string>
+    <string name="workbench_no_modules" formatted="false">"Modül yok"</string>
+    <string name="workbench_select_modules_for_the_next_boot_module_data" formatted="false">"Bir sonraki önyükleme için modülleri seçin. Modül verileri silinmez veya geri yüklenmez."</string>
+    <string name="workbench_there_are_no_installed_modules_yet" formatted="false">"Henüz kurulu modül yok."</string>
+    <string name="workbench_currently_enabled" formatted="false">"Şu anda etkin"</string>
+    <string name="workbench_currently_disabled" formatted="false">"Şu anda devre dışı"</string>
+    <string name="workbench_set_name" formatted="false">"Adı ayarla"</string>
+    <string name="workbench_will_be_enabled_disabled">"Etkinleştirilecek: %1$s · devre dışı bırakılacak: %2$s"</string>
+    <string name="workbench_apply_after_next_reboot">"Bir sonraki yeniden başlatmanın ardından \"%1$s\" uygulansın mı?\n\n"</string>
+    <string name="workbench_enable">"Etkinleştir: %1$s\n"</string>
+    <string name="workbench_disable">"Devre dışı bırak: %1$s\n"</string>
+    <string name="workbench_the_states_of_the_modules_will_not_change" formatted="false">"Modüllerin durumları değişmeyecek.\n"</string>
+    <string name="workbench_reboot_manually_when_ready_rollback_restores_enable_disable" formatted="false">"\nHazır olduğunuzda manuel olarak yeniden başlatın. Geri alma, modüller tarafından yapılan rastgele yazma işlemlerini değil, etkinleştirme/devre dışı bırakma işaretlerini geri yükler."</string>
+    <string name="workbench_the_set_is_saved_and_scheduled_the_phone" formatted="false">"Set kaydedildi ve programlandı. Telefon yeniden başlatılmadı."</string>
+    <string name="workbench_apply_after_reboot" formatted="false">"Yeniden başlatmanın ardından uygula"</string>
+    <string name="workbench_module_set_saved_nothing_has_been_switched" formatted="false">"Modül seti kaydedildi. Hiçbir şey değiştirilmedi."</string>
+    <string name="workbench_save_only" formatted="false">"Yalnızca kaydet"</string>
+    <string name="workbench_saved_module_sets" formatted="false">"Kaydedilen modül setleri"</string>
+    <string name="workbench_modules">"%1$s · modüller: %2$s"</string>
+    <string name="workbench_root_access_only_for_the_selected_task" formatted="false">"Yalnızca seçilen görev için kök erişimi"</string>
+    <string name="workbench_works_only_with_files_in_a_managed_working" formatted="false">"Yalnızca yönetilen bir çalışma klasöründeki dosyalarla çalışır. shell yürütmesi, ağ erişimi, bağlama veya alt işlemleri yok. Sistem dizinleri ve diğer uygulamaların verileri açığa çıkmaz."</string>
+    <string name="workbench_isolation_test_passed_a_separate_worker_created_read" formatted="false">"Yalıtım testi başarılı oldu: ayrı bir çalışan test dosyasını oluşturdu, okudu ve kaldırdı. Bu, sıradan shell modüllerini test etmez."</string>
+    <string name="workbench_check_the_isolation_on_this_phone" formatted="false">"Bu telefondaki izolasyonu kontrol edin"</string>
+    <string name="workbench_the_test_uses_only_its_temporary_file_in" formatted="false">"Test yalnızca geçici dosyasını ayrı bir çalışma klasöründe kullanır."</string>
+    <string name="workbench_personal_folder" formatted="false">"Kişisel klasör"</string>
+    <string name="workbench_working_folder_a_new_folder_will_be_created">"Çalışma klasörü: %1$s. Onaylandıktan sonra yeni bir klasör oluşturulacaktır."</string>
+    <string name="workbench_hide_folder_setting" formatted="false">"Klasör ayarını gizle"</string>
+    <string name="workbench_another_working_folder" formatted="false">"Başka bir çalışma klasörü"</string>
+    <string name="workbench_new_folder_name" formatted="false">"Yeni klasör adı"</string>
+    <string name="workbench_use_latin_letters_numbers_and_hyphens_other_apps" formatted="false">"Latin harfleri, sayıları ve kısa çizgileri kullanın. Diğer uygulamaların klasörleri gösterilmez."</string>
+    <string name="workbench_select_file_from_folder" formatted="false">"Klasörden dosya seç"</string>
+    <string name="workbench_the_folder_is_empty_or_has_not_yet" formatted="false">"Klasör boş veya henüz oluşturulmadı."</string>
+    <string name="workbench_some_files_are_of_unsupported_file_type_size" formatted="false">"Bazı dosyalar desteklenmeyen dosya türüne, boyutuna veya izinlerine sahip. Uygulama bunları otomatik olarak değiştirmez."</string>
+    <string name="workbench_bytes">"%1$s · %2$s bayt"</string>
+    <string name="workbench_write" formatted="false">"Yaz"</string>
+    <string name="workbench_read" formatted="false">"Oku"</string>
+    <string name="workbench_delete" formatted="false">"Sil"</string>
+    <string name="workbench_file_name" formatted="false">"Dosya adı"</string>
+    <string name="workbench_new_content" formatted="false">"Yeni içerik"</string>
+    <string name="workbench_16384_bytes">"%1$s / 16384 bayt"</string>
+    <string name="workbench_time_limit" formatted="false">"Zaman sınırı"</string>
+    <string name="workbench_s">"%1$s"</string>
+    <string name="workbench_review_task" formatted="false">"Görevi gözden geçir"</string>
+    <string name="workbench_check_and_execute" formatted="false">"Kontrol et ve çalıştır"</string>
+    <string name="workbench_nothing_runs_until_you_confirm_expiry_does_not" formatted="false">"Siz onaylayana kadar hiçbir şey çalışmıyor. Süre sonu, halihazırda tamamlanmış olan yazma işlemlerini geri almaz."</string>
+    <string name="workbench_the_session_has_been_saved_in_history" formatted="false">"Oturum geçmişe kaydedildi."</string>
+    <string name="workbench_written_bytes">"Yazıldı: %1$s · %2$s bayt"</string>
+    <string name="workbench_delete_2">"Sil: %1$s"</string>
+    <string name="workbench_open_history" formatted="false">"Geçmişi aç"</string>
+    <string name="workbench_check_module_before_installation" formatted="false">"Kurulumdan önce modülü kontrol edin"</string>
+    <string name="workbench_choose_a_zip_the_app_checks_its_archive" formatted="false">"Bir ZIP seçin. Uygulama, arşiv verilerini kontrol eder, bilinen komut dosyası komutlarını arar ve çakışan dosyaları karşılaştırır."</string>
+    <string name="workbench_select_zip" formatted="false">"ZIP\'yi seçin"</string>
+    <string name="workbench_select_another_zip" formatted="false">"Başka bir ZIP seçin"</string>
+    <string name="workbench_to_retest_select_zip_again" formatted="false">"Yeniden test etmek için ZIP\'yi tekrar seçin."</string>
+    <string name="workbench_run_only_the_attached_test_in_a_new" formatted="false">"Yalnızca ekteki test yeni bir izole klasörde mi çalıştırılsın? Modül kurulmayacak, shell komut dosyaları çalışmayacak."</string>
+    <string name="workbench_technical_data_2" formatted="false">"\n\nTeknik veriler\n"</string>
+    <string name="workbench_history_of_root_operations" formatted="false">"root işlemlerinin geçmişi"</string>
+    <string name="workbench_managed_tasks_and_available_root_grant_events_appear" formatted="false">"Yönetilen görevler ve mevcut kök hibe etkinlikleri burada görünür. Bu, sıradan root uygulamalarının her eylemini izlemez."</string>
+    <string name="workbench_load_history" formatted="false">"Yükleme geçmişi"</string>
+    <string name="workbench_sessions">"Oturumlar: %1$s"</string>
+    <string name="workbench_save_history" formatted="false">"Geçmişi kaydet"</string>
+    <string name="workbench_exports_a_list_of_sessions_not_a_backup" formatted="false">"Tüm dosyaların yedeğini değil, oturumların bir listesini dışa aktarır. Belirli bir değişikliğin içeriği kartından kaydedilebilir."</string>
+    <string name="workbench_no_tasks_yet_the_result_of_the_first" formatted="false">"Henüz görev yok. Tamamlanan ilk görevin sonucu burada otomatik olarak görünecektir."</string>
+    <string name="workbench_folder_operations">"Klasör: %1$s · işlemler: %2$s"</string>
+    <string name="workbench_module_label">"Modül etiketi: %1$s"</string>
+    <string name="workbench_task_label">"Görev etiketi: %1$s"</string>
+    <string name="workbench_these_changes_have_already_been_undone" formatted="false">"Bu değişiklikler zaten geri alındı."</string>
+    <string name="workbench_nothing_to_undo_file_contents_did_not_change" formatted="false">"Geri alınacak bir şey yok: dosya içeriği değişmedi."</string>
+    <string name="workbench_the_files_changed_later_automatic_rollback_is_not" formatted="false">"Dosyalar daha sonra değişti. Otomatik geri alma mevcut değildir."</string>
+    <string name="workbench_no_full_snapshot_of_the_result_automatic_rollback" formatted="false">"Sonucun tam anlık görüntüsü yok. Otomatik geri alma mevcut değildir."</string>
+    <string name="workbench_supported_changes_can_be_reverted" formatted="false">"Desteklenen değişiklikler geri alınabilir."</string>
+    <string name="workbench_what_has_changed" formatted="false">"Neler değişti"</string>
+    <string name="workbench_restore_preview" formatted="false">"Önizlemeyi geri yükle"</string>
+    <string name="workbench_revert_changes" formatted="false">"Değişiklikleri geri al"</string>
+    <string name="workbench_show_more_now_of">"Daha fazlasını göster · şimdi %1$s / %2$s"</string>
+    <string name="workbench_root_grants_kernel_events" formatted="false">"Kök yetkileri · çekirdek olayları"</string>
+    <string name="workbench_pid_code">"%1$s · PID %2$s · kod %3$s"</string>
+    <string name="workbench_kernel_events_require_the_existing_sulog_feature_the" formatted="false">"Çekirdek olayları mevcut sulog özelliğini gerektirir. Uygulama bilginiz olmadan bunu etkinleştirmez."</string>
+    <string name="workbench_working_folder">"Çalışma klasörü: %1$s"</string>
+    <string name="workbench_a_new_empty_working_folder_will_be_created" formatted="false">"Yeni bir boş çalışma klasörü oluşturulacak."</string>
+    <string name="workbench_now" formatted="false">"Şimdi"</string>
+    <string name="workbench_restore" formatted="false">"Geri Yükle"</string>
+    <string name="workbench_the_file_will_be_read">"\"%1$s\" dosyası okunacak."</string>
+    <string name="workbench_planned" formatted="false">"Planlandı"</string>
+    <string name="workbench_time_limit_s_no_network_shell_execution_or">"Zaman sınırı: %1$s sn. Ağ yok, shell yürütmesi yok veya alt süreç yok."</string>
+    <string name="workbench_files_are_checked_again_before_writing_changes_made" formatted="false">"Dosyalar yazılmadan önce tekrar kontrol edilir. Önizlemeden sonra yapılan değişikliklerin üzerine yazılmaz."</string>
+    <string name="workbench_restore_2" formatted="false">"Geri Yükle"</string>
+    <string name="workbench_execute" formatted="false">"Yürüt"</string>
+    <string name="workbench_cancel" formatted="false">"İptal et"</string>
+    <string name="workbench_what_happened" formatted="false">"Ne oldu"</string>
+    <string name="workbench_no_file_content_changes_were_recorded" formatted="false">"Hiçbir dosya içeriği değişikliği kaydedilmedi."</string>
+    <string name="workbench_there_is_no_confirmed_result_for">"%1$s için onaylanmış bir sonuç yok."</string>
+    <string name="workbench_liptonsu_session_information" formatted="false">"LiptonSU · oturum bilgisi\n"</string>
+    <string name="workbench_save_change_details" formatted="false">"Değişiklik ayrıntılarını kaydet"</string>
+    <string name="workbench_close" formatted="false">"Kapat"</string>
+    <string name="workbench_confirmation" formatted="false">"Onay"</string>
+    <string name="workbench_continue" formatted="false">"Devam et"</string>
+    <string name="workbench_liptonsu_checking_module">"LiptonSU · %1$s modülü kontrol ediliyor"</string>
+    <string name="workbench_the_module_was_not_executed_or_installed" formatted="false">"Modül yürütülmedi veya kurulmadı."</string>
+    <string name="workbench_files_size_bytes">"Dosyalar: %1$s; boyut: %2$s bayt."</string>
+    <string name="workbench_commands_found_by_heuristics_not_observed_actions" formatted="false">"Buluşsal yöntemle bulunan komutlar, gözlemlenen eylemler değil:"</string>
+    <string name="workbench_overlapping_files_2">"Çakışan dosyalar: %1$s."</string>
+    <string name="workbench_a_supported_isolated_test_is_available" formatted="false">"Desteklenen izole bir test mevcut."</string>
+    <string name="workbench_a_full_trial_run_of_this_module_is" formatted="false">"Bu modülün tam deneme çalıştırması desteklenmiyor."</string>
+    <string name="workbench_liptonsu_history_of_managed_root_tasks" formatted="false">"LiptonSU · yönetilen root görevlerinin geçmişi"</string>
+    <string name="workbench_this_is_not_a_complete_log_of_all" formatted="false">"Bu, tüm Android değişikliklerinin tam günlüğü değildir."</string>
+    <string name="workbench_folder_session">"Klasör: %1$s; oturum: %2$s"</string>
+    <string name="flight_recorder_general_script" formatted="false">"Genel komut dosyası"</string>
+    <string name="flight_recorder_script_started">"%1$s: komut dosyası %2$s başlatıldı"</string>
+    <string name="flight_recorder_background_launch_completion_was_not_tracked">"%1$s: arka planda başlatma%2$s; tamamlama takip edilmedi"</string>
+    <string name="flight_recorder_script_exited">"%1$s: komut dosyasından çıkıldı · %2$s"</string>
+    <string name="flight_recorder_launch_or_wait_error">"%1$s: başlatma veya bekleme hatası · %2$s"</string>
+    <string name="flight_recorder_timed_out_this_does_not_confirm_that_the">"%1$s: zaman aşımına uğradı; bu, betiğin durduğunu onaylamaz"</string>
+    <string name="flight_recorder_stage_error">"Aşama hatası %1$s · %2$s"</string>
+    <string name="flight_recorder_stage">"Aşama %1$s: "</string>
+    <string name="flight_recorder_new_processes">"yeni %1$s işlemi, "</string>
+    <string name="flight_recorder_mounts_added">"bineği %1$s eklendi, "</string>
+    <string name="flight_recorder_removed">"%1$s\'yi kaldırdı."</string>
+    <string name="flight_recorder_this_is_a_general_snapshot_not_proof_of" formatted="false">"\nBu genel bir anlık görüntüdür, belirli bir modülün eylemlerinin kanıtı değildir."</string>
+    <string name="flight_recorder_added" formatted="false">"Eklendi"</string>
+    <string name="flight_recorder_removed_2" formatted="false">"Kaldırıldı"</string>
+    <string name="flight_recorder_limited_task_started_folder">"Sınırlı görev başlatıldı · %1$s klasörü"</string>
+    <string name="flight_recorder_limited_task_ended">"Sınırlı görev %1$s ile sona erdi"</string>
+    <string name="flight_recorder_module_set">"Modül seti: %1$s"</string>
+    <string name="flight_recorder_module_set_switch_scheduled" formatted="false">"Modül seti geçişi planlandı"</string>
+    <string name="flight_recorder_workbench_event">"Workbench etkinliği · %1$s"</string>
+    <string name="flight_recorder_log_unavailable_perhaps_the_daemon_has_not_yet" formatted="false">"Günlük kullanılamıyor. Belki daemon henüz güncellenmemiştir."</string>
+    <string name="flight_recorder_failed_to_read_log" formatted="false">"Günlük okunamadı"</string>
+    <string name="flight_recorder_what_the_modules_did" formatted="false">"Modüller ne yaptı?"</string>
+    <string name="flight_recorder_script_launches_errors_and_boot_observations_recording_is" formatted="false">"Komut dosyası başlatmaları, hatalar ve önyükleme gözlemleri. Kayıt isteğe bağlıdır ve her modül eylemini yakalamaz."</string>
+    <string name="flight_recorder_reading" formatted="false">"Okunuyor..."</string>
+    <string name="flight_recorder_recording_enabled" formatted="false">"Kayıt etkinleştirildi"</string>
+    <string name="flight_recorder_recording_disabled" formatted="false">"Kayıt devre dışı bırakıldı"</string>
+    <string name="flight_recorder_events">"%1$s · etkinlikler: %2$s"</string>
+    <string name="flight_recorder_log_unavailable" formatted="false">"Günlük kullanılamıyor"</string>
+    <string name="flight_recorder_failed_to_change_recording_setting" formatted="false">"Kayıt ayarı değiştirilemedi"</string>
+    <string name="flight_recorder_see_what_happened" formatted="false">"Bakın ne oldu"</string>
+    <string name="flight_recorder_what_happened" formatted="false">"Ne oldu"</string>
+    <string name="flight_recorder_these_are_available_observations_not_complete_change_tracing" formatted="false">"Bunlar mevcut gözlemlerdir, tam değişim takibi değildir. Liste birkaç önyüklemeden gelen olayları içerebilir."</string>
+    <string name="flight_recorder_no_events_yet_enable_recording_to_capture_future" formatted="false">"Henüz etkinlik yok. Gelecekteki işlemleri ve önyükleme aşamalarını yakalamak için kaydı etkinleştirin."</string>
+    <string name="flight_recorder_the_last_50_events_are_shown_the_rest" formatted="false">"Son 50 olay gösterilir. Gerisi bir rapora kaydedilebilir."</string>
+    <string name="flight_recorder_liptonsu_module_monitoring_not_a_complete_log_of" formatted="false">"LiptonSU · modül izleme\nTüm değişikliklerin tam bir günlüğü değil.\n\n"</string>
+    <string name="workbench_liptonsu_tools" formatted="false">"LiptonSU araçları"</string>
+    <string name="settings_theme_style" formatted="false">Tema stili</string>
+    <string name="theme_material3_expressive" formatted="false">Material 3 Expressive</string>
+    <string name="theme_material3_summary" formatted="false">Dinamik cihaz renkleri ve etkileyici şekiller</string>
+    <string name="theme_liquid_glass" formatted="false">Liquid Glass</string>
+    <string name="theme_glass_summary" formatted="false">Cihaz vurgu rengiyle canlı bulanık buzlu cam</string>
+    <string name="theme_miui" formatted="false">MIUI / HyperOS</string>
+    <string name="theme_miui_summary" formatted="false">Düz gruplanmış kartlar ve MIUI alt çubuğu</string>
+    <string name="workbench_title">Araçlar</string>
+    <string name="overlay_status_title_builtin" formatted="false">Yerleşik LiptonSU OverlayFS</string>
+    <string name="overlay_status_title_metamodule" formatted="false">Harici Metamodül Etkin</string>
+    <string name="overlay_status_title_disabled" formatted="false">Yerleşik OverlayFS Devre Dışı</string>
+    <string name="overlay_status_title_checking" formatted="false">OverlayFS kontrol ediliyor…</string>
+    <string name="overlay_status_title_pending" formatted="false">Yerleşik OverlayFS (güncelleme gerekli)</string>
+    <string name="overlay_status_sub_active">Etkin • %1$d modül, %2$d bağlama — meta-overlayfs gerekmez</string>
+    <string name="overlay_status_sub_ready" formatted="false">Hazır • Bağlanacak overlay modülü yok</string>
+    <string name="overlay_status_sub_metamodule" formatted="false">Kurulu metamodüle bırakıldı</string>
+    <string name="overlay_status_sub_disabled" formatted="false">/data/adb/ksu/.disable_builtin_mount ile devre dışı</string>
+    <string name="overlay_status_sub_checking" formatted="false">Bağlama durumu okunuyor…</string>
+    <string name="overlay_status_sub_pending" formatted="false">LiptonSU Araçlarını açın ve güncellemeyi tamamlayın</string>
+    <string name="flight_recorder_clear" formatted="false">Günlüğü temizle</string>
+    <string name="flight_recorder_cleared" formatted="false">Günlük temizlendi</string>
+    <string name="flight_recorder_toggled_on" formatted="false">Kayıt etkinleştirildi</string>
+    <string name="flight_recorder_root_event">Root olayı: %1$s · PID %2$d</string>
+    <string name="workbench_delete_set" formatted="false">Modül setini sil</string>
+    <string name="workbench_set_deleted" formatted="false">Modül seti silindi</string>
+    <string name="workbench_contains_symlinks">%1$d sembolik bağlantı içeriyor (yalıtılmış test devre dışı).</string>
+    <string name="theme_style_miui">HyperOS / MIUI</string>
+    <string name="theme_style_miui_summary">Pure black/light surfaces, glowing Security shield, 2x2 bento &amp; colourful badges</string>
+    <string name="hyper_tile_active">Etkin</string>
+    <string name="hyper_tile_builtin">Çekirdekte</string>
+    <string name="wb_tab_guard">Koruma</string>
+    <string name="wb_tab_verify">Doğrulama</string>
+    <string name="wb_tab_rollback">Geri Alma</string>
+    <string name="wb_daemon_sync_needed">Update lsud boot binary to activate changes</string>
+    <string name="wb_bp_status_line">Failed boots: %1$d / %2$d</string>
+    <string name="wb_bp_quarantined">Quarantined modules: %1$s</string>
+    <string name="wb_bp_restore_btn">Restore modules</string>
+    <string name="wb_bp_restored">Quarantined modules re-enabled</string>
+    <string name="wb_bp_mode_smart">Smart isolate</string>
+    <string name="wb_bp_mode_all">Disable all</string>
+    <string name="wb_bp_threshold">Boot threshold</string>
+    <string name="wb_bp_timeout">Watchdog timeout</string>
+    <string name="wb_oneshot_sub">Grant root once, then revoke automatically</string>
+    <string name="wb_oneshot_grant_btn">1 Kez Ver</string>
+    <string name="wb_idcheck_sub">SHA-256, CRC32, manifest, ELF ABI &amp; script scan</string>
+    <string name="wb_idcheck_expected_hint">Expected SHA-256 (optional)</string>
+    <string name="wb_idcheck_pick_zip">ZIP Doğrula</string>
+    <string name="wb_verdict_verified">Verified</string>
+    <string name="wb_verdict_clean">Clean</string>
+    <string name="wb_verdict_warning">Warning</string>
+    <string name="wb_verdict_failed">Failed</string>
+    <string name="wb_warn_author_changed">Author differs from installed module</string>
+    <string name="wb_warn_downgrade">Lower versionCode than installed module</string>
+    <string name="wb_installed_check_title">Installed modules integrity</string>
+    <string name="wb_check_btn">Kontrol Et</string>
+    <string name="wb_baseline_btn">Save baseline</string>
+    <string name="wb_rollback_sub">Multi-version snapshots per module</string>
+    <string name="wb_snapshot_btn">Snapshot all</string>
+    <string name="wb_snapshot_saved">Snapshots updated</string>
+    <string name="wb_no_snapshots_yet">No saved versions yet</string>
+    <string name="wb_current_badge">Current</string>
+    <string name="wb_rollback_btn">Geri Al</string>
+    <string name="wb_rollback_staged_reboot">Rollback to %1$s staged for reboot</string>
+    <string name="workbench_no_modules_installed">No modules installed</string>
+    <string name="workbench_set_saved">Module set saved</string>
+    <string name="workbench_save_set">Save set</string>
+    <string name="workbench_done_the_set_will_activate_on_the">Set queued for next reboot</string>
+    <string name="workbench_apply_on_next_boot">Apply</string>
+    <string name="workbench_no_recorded_operations_yet">No recorded events yet</string>
+    <string name="workbench_changes_reverted">Changes reverted</string>
+    <string name="workbench_undo">Undo</string>
+</resources>

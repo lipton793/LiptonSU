@@ -1,0 +1,704 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <string name="issue_report_title">Знайшли проблему?</string>
+  <string name="issue_report_body">Зіштовхнулись з помилкою чи маєте відгук?</string>
+  <string name="issue_report_body_2">Повідомте нам!</string>
+  <string name="issue_report_github">Повідомити на GitHub</string>
+  <string name="issue_report_telegram">Написати в Telegram</string>
+  <string name="issue_report_github_link">https://github.com/KernelSU-Next/KernelSU-Next/issues</string>
+  <string name="issue_report_telegram_link">https://t.me/ksunext</string>
+  <string name="confirm">Підтвердити</string>
+  <string name="home">Домівка</string>
+  <string name="home_not_installed">Не встановлено</string>
+  <string name="home_click_to_install">Нажміть, щоб встановити</string>
+  <string name="home_working">Працює</string>
+  <string name="home_module_update_count">Оновлень: %d</string>
+  <string name="home_failure">Не підтримується | Не інтегрований</string>
+  <string name="home_failure_tip">Ядра без підтримки GKI не підтримуються. Інтегруйте legacy драйвер KernelSU-Next у своє ядро!</string>
+  <string name="home_kernel">Версія ядра</string>
+  <string name="hook_mode">Режим хука</string>
+  <string name="enable">Ввімкнути</string>
+  <string name="disable">Вимкнути</string>
+  <string name="enabled">Ввімкнено</string>
+  <string name="disabled">Вимкнено</string>
+  <string name="home_android">Версія Android</string>
+  <string name="home_manager_version">Версія менеджера</string>
+  <string name="home_abi">Список ABI</string>
+  <string name="home_selinux_status">Статус SELinux</string>
+  <string name="selinux_status_disabled">Вимкнено</string>
+  <string name="selinux_status_enforcing">Enforcing</string>
+  <string name="selinux_status_permissive">Permissive</string>
+  <string name="selinux_status_unknown">Невідомо</string>
+  <string name="superuser">Суперкористувач</string>
+  <string name="module_failed_to_enable">Не вдалось ввімкнути модуль: %s</string>
+  <string name="module_failed_to_disable">Не вдалось вимкнути модуль: %s</string>
+  <string name="module_empty">Ніяких модулів не встановлено</string>
+  <string name="module">Модуль</string>
+  <string name="module_install_prompt_with_name">Модулі, які будуть встановлені: %1$s</string>
+  <string name="anykernel_flash_prompt">Архів з ядром, який буде встановлено: %1$s</string>
+  <string name="module_sort_a_to_z">Сортувати (A → Я)</string>
+  <string name="module_sort_z_to_a">Сортувати (Я → А)</string>
+  <string name="module_size_low_to_high">Сортувати (Менший → Більший)</string>
+  <string name="module_size_high_to_low">Сортувати (Більший → Менший)</string>
+  <string name="uninstall">Видалити</string>
+  <string name="restore">Відновити</string>
+  <string name="module_install">Встановити</string>
+  <string name="install">Встановити</string>
+  <string name="reinstall">Перевстановити</string>
+  <string name="reboot">Перезавантажити</string>
+  <string name="installed">Встановлено</string>
+  <string name="uninstalled">Видалено</string>
+  <string name="settings">Налаштування</string>
+  <string name="reboot_userspace">М\'яке перезавантаження</string>
+  <string name="reboot_recovery">Перезавантажити в Recovery</string>
+  <string name="reboot_bootloader">Перезавантажити в Bootloader</string>
+  <string name="reboot_download">Перезавантажити в Download</string>
+  <string name="reboot_edl">Перезавантажити в EDL</string>
+  <string name="about">Деталі</string>
+  <string name="module_uninstall_confirm">Ви справді хочете видалити модуль %s?</string>
+  <string name="module_uninstall_success">%s видалено</string>
+  <string name="module_uninstall_failed">Не вдалось видалити: %s</string>
+  <string name="module_restore_confirm">Ви впевнені, що хочете видалити модуль %s?</string>
+  <string name="module_restore_success">%s відновлено</string>
+  <string name="module_restore_failed">Не вдалось відновити%s</string>
+  <string name="module_version">Версія</string>
+  <string name="module_author">Автор</string>
+  <string name="module_id">Ідентифікатор</string>
+  <string name="module_version_code">Код версії</string>
+  <string name="module_update_json">Оновити JSON</string>
+  <string name="module_update_json_empty">Пусто</string>
+  <string name="enable_developer_options">Увімкнути режим розробника</string>
+  <string name="enable_developer_options_summary">Показувати приховані налаштування і налагоджувальну інформацію, актуально лише для розробників</string>
+  <string name="refresh">Оновити</string>
+  <string name="show_system_apps">Показати системні додатки</string>
+  <string name="hide_system_apps">Сховати системні додатки</string>
+  <string name="export_log">Експорт Логів</string>
+  <string name="safe_mode">Безпечний режим</string>
+  <string name="reboot_to_apply">Перезавантажте для застосування</string>
+  <string name="module_magisk_conflict">Модулі недоступні через конфлікт з Magisk!</string>
+  <string name="unavailable">Недоступно</string>
+  <string name="module_restore">Відновити модуль</string>
+  <string name="module_restore_message">Відновити модулі з резервної копії.</string>
+  <string name="backup_restore">Створити або відновити резервну копію</string>
+  <string name="module_backup">Резервне копіювання модуля</string>
+  <string name="module_backup_message">Резервне копіювання встановлених модулів.</string>
+  <string name="allowlist_restore">Відновити список дозволів</string>
+  <string name="allowlist_restore_message">Відновити дозволені списки з резервної копії.</string>
+  <string name="allowlist_backup">Резервне копіювання списку дозволів</string>
+  <string name="allowlist_backup_message">Резервне копіювання поточного списку дозволів.</string>
+  <string name="proceed">Продовжити</string>
+  <string name="cancel">Скасувати</string>
+  <string name="about_source_code">Переглянути вихідний код</string>
+  <string name="profile">Профіль додатку</string>
+  <string name="profile_default">Типово</string>
+  <string name="profile_template">Шаблон</string>
+  <string name="profile_custom">Користувацький</string>
+  <string name="profile_name">Ім’я профілю</string>
+  <string name="profile_namespace">Простір монтування імен</string>
+  <string name="profile_namespace_inherited">Успадковано</string>
+  <string name="profile_namespace_global">Глобальний</string>
+  <string name="profile_namespace_individual">Індивідуальний</string>
+  <string name="profile_groups">Групи</string>
+  <string name="profile_capabilities">Можливості</string>
+  <string name="profile_selinux_context">Контекст SELinux</string>
+  <string name="profile_umount_modules">Розмонтувати модулі</string>
+  <string name="failed_to_update_app_profile">Не вдалося оновити профіль додатку для %s</string>
+  <string name="settings_umount_modules_default">Розмонтувати модулі</string>
+  <string name="settings_umount_modules_default_summary">Глобальне значення за замовчуванням для “відмонтування модулів” у профілі застосунку. Якщо ввімкнено, система буде прибирати всі зміни, внесені модулями, для застосунків, які не мають окремо налаштованого профілю.</string>
+  <string name="profile_selinux_domain">Домен</string>
+  <string name="profile_selinux_rules">Правила</string>
+  <string name="module_update">Оновити</string>
+  <string name="module_update_available">Оновити</string>
+  <string name="module_updated">Оновлено</string>
+  <string name="module_downloading">Завантаження модуля: %s</string>
+  <string name="module_start_downloading">Початок завантаження: %s</string>
+  <string name="new_version_available">Доступна нова версія %1$s, натисніть для оновлення!</string>
+  <string name="launch_app">Запустити</string>
+  <string name="close">Закрити</string>
+  <string name="force_stop_app">Примусово зупинити</string>
+  <string name="restart_app">Перезапустити</string>
+  <string name="settings_amoled_mode">AMOLED-режим</string>
+  <string name="settings_amoled_mode_summary">Увімкніть чисту чорну тему, корисну для екранів AMOLED, щоб зменшити навантаження на очі та заощадити заряд батареї.</string>
+  <string name="restart_required">Потрібно перезавантажити</string>
+  <string name="restart_app_message">Щоб ця зміна набула чинності, потрібно перезапустити програму.</string>
+  <string name="failed_to_update_sepolicy">Не вдалося оновити правила SELinux для: %s</string>
+  <string name="su_not_allowed">Не вдалося надати права Суперкористувача %s</string>
+  <string name="module_changelog">Журнал змін</string>
+  <string name="settings_profile_template">Шаблон Профілю додатка</string>
+  <string name="settings_profile_template_summary">Керування локальними та онлайн-шаблонами профілю додатка.</string>
+  <string name="app_profile_template_create">Створити шаблон</string>
+  <string name="app_profile_template_edit">Редагувати шаблон</string>
+  <string name="app_profile_template_id">Ідентифікатор</string>
+  <string name="app_profile_template_id_invalid">Неправильний ідентифікатор шаблону</string>
+  <string name="app_profile_template_name">Ім’я</string>
+  <string name="app_profile_template_description">Опис</string>
+  <string name="app_profile_template_save">Зберегти</string>
+  <string name="app_profile_template_delete">Видалити</string>
+  <string name="app_profile_template_view">Перегляд шаблону</string>
+  <string name="app_profile_template_readonly">Тільки для читання</string>
+  <string name="app_profile_template_id_exist">Ідентифікатор шаблону вже існує!</string>
+  <string name="app_profile_import_export">Імпорт/Експорт</string>
+  <string name="app_profile_import_from_clipboard">Імпорт із буфера обміну</string>
+  <string name="app_profile_export_to_clipboard">Експорт у буфер обміну</string>
+  <string name="app_profile_template_export_empty">Не вдалося знайти локальний шаблон для експорту!</string>
+  <string name="app_profile_template_import_success">Успішно імпортовано</string>
+  <string name="app_profile_template_sync">Синхронізувати онлайн-шаблони</string>
+  <string name="app_profile_template_save_failed">Не вдалося зберегти шаблон</string>
+  <string name="app_profile_template_import_empty">Буфер обміну порожній!</string>
+  <string name="module_changelog_failed">Не вдалося отримати журнал змін: %s</string>
+  <string name="settings_check_update">Перевірити оновлення</string>
+  <string name="settings_check_update_summary">Автоматично перевіряти оновлення при відкритті додатка.</string>
+  <string name="grant_root_failed">Не вдалося надати root-доступ! Натисніть для перезапуску менеджера.</string>
+  <string name="action">Дія</string>
+  <string name="webui">WebUI</string>
+  <string name="open">Відкрити</string>
+  <string name="enable_web_debugging">Увімкнути налагодження WebView</string>
+  <string name="enable_web_debugging_summary">Можна використовувати для налагодження WebUI. Увімкніть лише при необхідності.</string>
+  <string name="direct_install">Пряме встановлення (Рекомендовано)</string>
+  <string name="select_file">Виберіть файл</string>
+  <string name="flash_module">Прошити Модуль</string>
+  <string name="flash_anykernel">Прошити AnyKernel (.zip)</string>
+  <string name="install_inactive_slot">Встановити в неактивний слот (після OTA)</string>
+  <string name="install_inactive_slot_warning">Після перезавантаження ваш пристрій буде ПРИМУСОВО завантажено в поточний неактивний слот!
+Використовуйте цю опцію лише після завершення OTA-оновлення.
+Продовжити?</string>
+  <string name="install_next">Далі</string>
+  <string name="select_file_tip">Рекомендовано образ розділу %1$s!</string>
+  <string name="select_kmi">Виберіть KMI</string>
+  <string name="settings_uninstall">Видалення</string>
+  <string name="settings_uninstall_temporary">Тимчасове видалення</string>
+  <string name="settings_uninstall_permanent">Повне видалення</string>
+  <string name="settings_restore_stock_image">Відновити стандартний образ</string>
+  <string name="flashing">Прошивка</string>
+  <string name="flash_success">Прошивка виконана успішно</string>
+  <string name="flash_failed">Помилка прошивки</string>
+  <string name="selected_lkm">Вибрано LKM: %s</string>
+  <string name="save_log">Зберегти журнали</string>
+  <string name="log_saved">Журнали збережено</string>
+  <string name="send_log">Поділитися журналами</string>
+  <string name="settings_language">Мова</string>
+  <string name="system_default">Налаштування за замовчуванням</string>
+  <string name="settings_banner">Увімкнути банери</string>
+  <string name="settings_banner_summary">Показувати фонові банери для модулів.</string>
+  <string name="customization">Персоналізація</string>
+  <string name="developer">Для Розробників</string>
+  <string name="sucompat_disabled">SUCOMPAT ВИМКНЕНО</string>
+  <string name="zygisk_required">Потрібен Zygisk</string>
+  <string name="zygisk_status">Ін\'єкція Zygisk</string>
+  <string name="zygisk">Zygisk</string>
+  <string name="home_superuser_count_singular">Суперкористувач</string>
+  <string name="home_superuser_count_plural">Видано прав</string>
+  <string name="home_module_count_singular">Модуль</string>
+  <string name="home_module_count_plural">Модулі</string>
+  <string name="module_sort_enabled_first">Сортувати (спочатку ввімкнено)</string>
+  <string name="module_sort_action_first">Сортувати (Спочатку дія)</string>
+  <string name="module_sort_webui_first">Сортувати (спочатку WebUI)</string>
+  <string name="meta_module">Мета</string>
+  <string name="donate">Підтримати</string>
+  <string name="meta_module_screen">Мета модуль</string>
+  <string name="latest_version">Остання версія</string>
+  <string name="module_repo_screen">Репозиторій модулів</string>
+  <string name="loading">Завантаження...</string>
+  <string name="retry">Повторити</string>
+  <string name="error_loading_modules">Помилка завантаження модулів</string>
+  <string name="module_shortcut_title">Створити ярлик</string>
+  <string name="module_shortcut_name_label">Назва ярлика</string>
+  <string name="module_shortcut_icon_pick">Вибрати власну іконку</string>
+  <string name="module_shortcut_add">Додати ярлик</string>
+  <string name="module_shortcut_not_supported">Лаунчер не підтримує ярлики на робочому столі.</string>
+  <string name="module_shortcut_created">Ярлик створено на робочому столі.</string>
+  <string name="module_shortcut_updated">Ярлик оновлено.</string>
+  <string name="module_shortcut">Ярлик модуля</string>
+  <string name="create_webui_shortcut">Створити ярлик WebUI</string>
+  <string name="create_action_shortcut">Створити ярлик дії</string>
+  <string name="customize_your_module_shortcut">Налаштуйте ярлик модуля</string>
+  <string name="module_shortcut_icon_label">Іконка</string>
+  <string name="module_shortcut_icon_changed">Змінити іконку</string>
+  <string name="module_shortcut_icon_tap_to_replace">Торкніться, щоб замінити</string>
+  <string name="module_shortcut_icon_select_from_gallery">Вибрати з Галереї</string>
+  <string name="module_shortcut_pick_icon">Вибрати іконку</string>
+  <string name="set_selinux">SELinux Дозволений</string>
+  <string name="set_selinux_summary">Встановити SELinux в дозвільний режим</string>
+  <string name="main">Головна</string>
+  <string name="spoofed">Підмінити</string>
+  <string name="select_build_type">Виберіть тип збірки</string>
+  <string name="home_module_update_available">Оновити!</string>
+  <string name="non_free_repo">Non-Free Репо</string>
+  <string name="non_free_repo_summary">Включати модулі з non-free ліцензіями.</string>
+  <string name="no_repositories_configured">Не сконфігуровано жодного репозиторію. Додайте його нижче.</string>
+  <string name="add_repository">Додати репозиторій</string>
+  <string name="reset_to_default">Відновити налаштування за замовчанням</string>
+  <string name="supported">Підтримка</string>
+  <string name="home_susfs_version">Версія SuSFS</string>
+  <string name="settings_enable_su">Сумісність SU</string>
+  <string name="settings_enable_su_summary">Дозволити будь-якому додатку отримувати root-права за допомогою команди su (це не вплине на вже запущені root-процеси)</string>
+  <string name="settings_enable_kernel_umount">Розмонтувати на рівні ядра</string>
+  <string name="settings_enable_kernel_umount_summary">Розмонтувати модулі на рівні ядра</string>
+  <string name="settings_enable_avc_spoof">AVC Підміна</string>
+  <string name="settings_enable_avc_spoof_summary">Виправити витік контексту selinux викликаний відхиленням avc в журналі аудиту.</string>
+  <string name="manage_repositories">Керування репозиторіями</string>
+  <string name="app_name">KernelSU-Next</string>
+  <string name="require_kernel_version">Поточна версія KernelSU Next %1$d надто низька для коректної роботи менеджера. Будь ласка, оновіться до версії %2$d або вище!</string>
+  <string name="profile_umount_modules_summary">Увімкнення цієї опції дозволить KernelSU-Next відновлювати для цього додатка будь-які файли, змінені модулями.</string>
+  <string name="settings_uninstall_temporary_message">Тимчасово видалити KernelSU-Next, відновити початковий стан після наступного перезавантаження.</string>
+  <string name="settings_uninstall_permanent_message">Повне та остаточне видалення KernelSU Next (Root та всіх модулів).</string>
+  <string name="settings_restore_stock_image_message">Відновити стоковий заводський образ (якщо існує резервна копія), зазвичай використовується перед OTA; якщо вам потрібно видалити KernelSU-Next, будь ласка, використовуйте «Видалити назавжди».</string>
+  <string name="backup_success">Резервне копіювання успішно завершене</string>
+  <string name="backup_failed">Помилка резервного копіювання</string>
+  <string name="restore_success">Відновлення успішно завершено</string>
+  <string name="restore_failed">Не вдалося відновити</string>
+  <string name="jailbreak_mode">Режим Jailbreak</string>
+  <string name="contributors">Співавтори</string>
+  <string name="support">ПІДТРИМКА</string>
+  <string name="home_metamodule_status">Статус Мета Модуля</string>
+  <string name="home_seccomp_status">Стан Seccomp</string>
+  <string name="seccomp_status_not_supported">Не підтримується</string>
+  <string name="seccomp_status_strict">Суворий</string>
+  <string name="seccomp_status_filter">Фільтр</string>
+  <string name="seccomp_status_disabled">Вимкнено</string>
+  <string name="seccomp_status_unknown">Невідомо</string>
+  <string name="module_sort_stars_low_to_high">Сортувати (Менший → Більший)</string>
+  <string name="module_sort_stars_high_to_low">Сортувати (Більший → Менший)</string>
+  <string name="settings_adb_root">ADB Root</string>
+  <string name="settings_adb_root_summary">Запускати демон adbd з правами root</string>
+  <string name="settings_selinux_hide">Приховати зміни SELinux</string>
+  <string name="settings_selinux_hide_summary">Запобігти виявленню застосунками змін SELinux</string>
+  <string name="settings_selinux_hide_reboot_required">Перезавантажте для застосування</string>
+  <string name="settings_selinux_hide_failed">Помилка: %d</string>
+  <string name="allow_shell">Завжди дозволяти Root</string>
+  <string name="allow_shell_summary">Завжди дозволяти adb shell, завершувати виклик su. Не вмикати їх, якщо це не потрібно.</string>
+  <string name="enable_adb">Примусово увімкнути adb при завантаженні</string>
+  <string name="enable_adb_summary">Примусово увімкнути налагодження USB та вимкнути автентифікацію adb. Не викайте це без крайньої потреби.</string>
+  <string name="advanced_options">Розширені опції</string>
+  <string name="expand">Розгорнути</string>
+  <string name="feature_status_unsupported_summary">Ядро не підтримує цю функцію</string>
+  <string name="feature_status_managed_summary">Ця функція керується модулем</string>
+  <string name="sulog_log_files">Файл журналу</string>
+  <string name="sulog_failed_to_load">Не вдалося завантажити журнал Su</string>
+  <string name="sulog_disabled_title">Журнал SU не увімкнено</string>
+  <string name="sulog_unsupported_title">Журнал SU не підтримується</string>
+  <string name="sulog_enable_action">Увімкнути</string>
+  <string name="sulog_filter_title">Фільтрувати за типом</string>
+  <string name="sulog_clean_title">Очистити журнал</string>
+  <string name="sulog_filter_root_execve">Виконання root-прав</string>
+  <string name="sulog_filter_sucompat">Класичний SU</string>
+  <string name="sulog_filter_ioctl_grant_root">Надати права Root</string>
+  <string name="sulog_filter_daemon_restart">Перезавантаження служби</string>
+  <string name="sulog_entry_unknown_event">Невідома подія</string>
+  <string name="sulog_entry_description_sucompat">Перехоплено запит /system/bin/SU</string>
+  <string name="sulog_entry_title_root_grant_request">Запит надання Root</string>
+  <string name="sulog_entry_description_ioctl_grant_root">Дозволений root доступ через KernelSU ioctl</string>
+  <string name="sulog_entry_title_daemon_restarted">Службу перезавантажено</string>
+  <string name="sulog_entry_title_dropped_events">Втрачені події</string>
+  <string name="require_manager_version">Поточна версія менеджера KernelSU %1$d є занадто низькою для коректної роботи KernelSU. Будь ласка, оновіть менеджер до версії %2$d або вище!</string>
+  <string name="profile_flags">Прапорці</string>
+  <string name="profile_flags_desc_no_new_privs">Запобігти подальшому підвищенню привілеїв через KernelSU в контексті цього root-профілю.</string>
+  <string name="settings_sulog">Журнал SU</string>
+  <string name="settings_sulog_summary">Запис кореневих запитів до файлів KernelSU.</string>
+  <string name="home_working_version">Версія %1$s (%2$s)</string>
+  <string name="sulog_no_log_entries">Журнал відсутній</string>
+  <string name="sulog_dropped">Відхилено</string>
+  <string name="sulog_unknown">Невідомо</string>
+  <string name="sulog_boot_id">Ідентифікатор завантаження: %1$s</string>
+  <string name="sulog_timestamp">Часова мітка: %1$s</string>
+  <string name="sulog_restart_number">Перезапустити #%1$s</string>
+  <string name="sulog_daemon_restarted">Службу перезавантажено</string>
+  <string name="sulog_lost_count">Втрачено %1$s</string>
+  <string name="sulog_pid">PID %1$s</string>
+  <string name="sulog_uid">UID %1$s</string>
+  <string name="sulog_status_success">Успішно</string>
+  <string name="sulog_status_exit">Вийти з %1$d</string>
+  <string name="home_lkm_update_available">A newer bundled LKM is available. Tap to update.</string>
+  <string name="home_lkm_custom">Custom</string>
+  <string name="require_kernel_version_gki">Kernel update required</string>
+  <string name="select_language">Виберіть мову</string>
+  <string name="export_log_unrooted">Export logs (non-root)</string>
+  <string name="settings_navbar">Navigation bar</string>
+  <string name="settings_navbar_summary">Enable the bottom navigation bar.</string>
+  <string name="settings_app_lock">App lock</string>
+  <string name="settings_app_lock_summary">Require authentication when opening the app.</string>
+  <string name="settings_app_lock_timeout">Grace period</string>
+  <string name="settings_app_lock_timeout_immediate">Immediate</string>
+  <string name="settings_app_lock_timeout_1m">1 minute</string>
+  <string name="settings_app_lock_timeout_5m">5 minutes</string>
+  <string name="biometric_prompt_subtitle">Unlock Manager</string>
+  <string name="biometric_prompt_subtitle_module">Unlock %1$s</string>
+  <string name="settings_app_lock_no_credential">Secure screen lock required.</string>
+  <string name="enable_risk">Enable risk detection</string>
+  <string name="enable_risk_summary">Enable install-time risk detection for modules.</string>
+  <string name="feature_status_forced_summary">This feature is forced by boot config</string>
+  <string name="susfs_load_action">Load SUSFS LKM</string>
+  <string name="susfs_load_button">Load</string>
+  <string name="susfs_load_in_progress">Loading SUSFS LKM</string>
+  <string name="susfs_already_loaded">SUSFS already loaded</string>
+  <string name="susfs_load_summary">Load the SUSFS guard kernel module.</string>
+  <string name="susfs_load_summary_loading">Loading the SUSFS guard module.</string>
+  <string name="susfs_auto_load">Enable auto load</string>
+  <string name="susfs_auto_load_summary">Automatically load the SUSFS module during startup.</string>
+  <string name="susfs_auto_load_enabled">SUSFS auto-load enabled</string>
+  <string name="susfs_auto_load_disabled">SUSFS auto-load disabled</string>
+  <string name="susfs_auto_load_failed">Failed to update SUSFS auto-load</string>
+  <string name="susfs_load_success">SUSFS LKM loaded</string>
+  <string name="susfs_load_failed">Failed to load SUSFS LKM</string>
+  <string name="settings_shell_su_adb_only">Restrict shell root to ADB</string>
+  <string name="settings_shell_su_adb_only_summary">Extra check when Shell is granted root: only processes spawned by adbd or a KernelSU root process (e.g. an ADB module) can use it, preventing apps that obtain shell privileges from escalating to root</string>
+  <string name="install_block_modules">Block kernel modules (risky)</string>
+  <string name="install_block_modules_warning">Stop the listed kernel modules from loading at boot. Blocking a module the system depends on can make the device hang on the boot logo or bootloop (e.g. MediaTek mkp on some devices). Only enable this if you know the modules are safe to block on your device. To recover, flash the stock boot / init_boot image with fastboot.</string>
+  <string name="install_block_modules_list">Modules to block</string>
+  <string name="install_block_modules_summary">Comma-separated module names to stop from loading at boot, e.g. oplus_secure_guard. Leave empty to block nothing.</string>
+  <string name="install_block_modules_invalid">Module names may contain only letters, digits and underscores, each at most 64 characters.</string>
+  <string name="repo_edit_title">Edit Repository</string>
+  <string name="repo_enter_json_url">Enter the module repository JSON URL:</string>
+  <string name="repo_apply">Apply</string>
+  <string name="repo_download">Download</string>
+  <string name="repo_download_error">Error downloading module: %1$s</string>
+  <string name="repo_download_progress">Downloading %1$s</string>
+  <string name="webui_invalid_data_url">Invalid data URL</string>
+  <string name="auth_failed">Authentication failed: %1$s</string>
+  <string name="module_invalid_donate_url">Invalid donation URL</string>
+  <string name="log_saved_to">Log saved to %1$s</string>
+  <string name="feature_not_implemented">Not implemented yet</string>
+  <string name="flash_error_output">Error code: %1$d.\n %2$s Please save and check the log.\n</string>
+  <string name="contributor_lead_developer">Lead Developer</string>
+  <string name="contributor_kernel_author">KernelSU Author</string>
+  <string name="contributor_frontend_maintainer">Frontend Maintainer</string>
+  <string name="contributor_backend_maintainer">Backend Maintainer</string>
+  <string name="contributor_legacy_maintainer">Legacy Maintainer</string>
+  <string name="metamodule_load_failed">Failed to load module list</string>
+  <string name="unknown_error">Unknown error</string>
+  <string name="repo_no_modules">No modules found across all repositories</string>
+  <string name="webui_file_prepare_failed">Error preparing file: %1$s</string>
+  <string name="profile_selinux_domain_invalid">Domain must be in the format of user:role:type:level</string>
+  <string name="profile_selinux_rules_invalid">SELinux rules are invalid!</string>
+  <string name="module_unknown">Unknown Module</string>
+  <string name="template_example_title">Example</string>
+  <string name="template_example_description">This is an example template</string>
+  <string name="susfs_builtin_loaded">SUSFS is built into the kernel</string>
+  <string name="susfs_unload_button">Unload</string>
+  <string name="susfs_unload_in_progress">Unloading SUSFS LKM</string>
+  <string name="susfs_unload_success">SUSFS LKM unloaded</string>
+  <string name="susfs_unload_failed">Failed to unload SUSFS LKM</string>
+
+    <!-- LiptonSU Workbench localization. Automatic translation draft; keep indexed format arguments and technical terms. -->
+    <string name="workbench_completed" formatted="false">"Виконано"</string>
+    <string name="workbench_not_completed" formatted="false">"Не завершено"</string>
+    <string name="workbench_no_completion_confirmation" formatted="false">"Немає підтвердження завершення"</string>
+    <string name="workbench_failed_to_check_result" formatted="false">"Не вдалося перевірити результат"</string>
+    <string name="workbench_configuration_accepted" formatted="false">"Конфігурація прийнята"</string>
+    <string name="workbench_previous_configuration_restored" formatted="false">"Попередню конфігурацію відновлено"</string>
+    <string name="workbench_mounting" formatted="false">"Монтаж"</string>
+    <string name="workbench_unmount" formatted="false">"Розмонтувати"</string>
+    <string name="workbench_system_properties" formatted="false">"Властивості системи"</string>
+    <string name="workbench_android_settings" formatted="false">"Налаштування Android"</string>
+    <string name="workbench_network_commands" formatted="false">"Мережеві команди"</string>
+    <string name="workbench_starting_su" formatted="false">"Починаючи з su"</string>
+    <string name="workbench_deleting_files" formatted="false">"Видалення файлів"</string>
+    <string name="workbench_raw_writes" formatted="false">"Raw пише"</string>
+    <string name="workbench_loading_a_kernel_module" formatted="false">"Завантаження модуля ядра"</string>
+    <string name="workbench_selinux_changes" formatted="false">"Зміни SELinux"</string>
+    <string name="workbench_dynamic_execution" formatted="false">"Динамічне виконання"</string>
+    <string name="workbench_files_changed_after_the_preview_the_task_was" formatted="false">"Файли змінено після попереднього перегляду. Завдання не виконано. Перегляньте зміни ще раз."</string>
+    <string name="workbench_the_files_have_already_changed_since_the_session" formatted="false">"Файли вже змінено після сеансу. Щоб уникнути перезапису нових даних, відновлення було скасовано."</string>
+    <string name="workbench_the_liptonsu_service_update_is_incomplete_select_finish" formatted="false">"Оновлення служби LiptonSU не завершено. Виберіть «Завершити оновлення», а потім повторіть спробу."</string>
+    <string name="workbench_there_are_no_changes_to_revert_in_this" formatted="false">"У цьому сеансі немає змін для повернення."</string>
+    <string name="workbench_the_file_was_not_found_in_the_selected" formatted="false">"Файл не знайдено у вибраній робочій папці. Виберіть існуючий файл або спочатку створіть його."</string>
+    <string name="workbench_required_isolation_could_not_be_established_on_this" formatted="false">"Не вдалося встановити необхідну ізоляцію на цьому пристрої. Завдання не було запущено з необмеженим root. Подробиці див. у звіті."</string>
+    <string name="workbench_zip_data_failed_the_integrity_check_no_module" formatted="false">"Дані ZIP не пройшли перевірку цілісності. Не було виконано файлів модуля. Завантажте іншу копію архіву."</string>
+    <string name="workbench_zip_does_not_contain_a_valid_module_description" formatted="false">"ZIP не містить дійсного опису модуля. Переконайтеся, що вибрано інсталяційний архів модуля, а не вихідний архів."</string>
+    <string name="workbench_the_zip_contains_unsupported_paths_links_or_duplicate" formatted="false">"ZIP містить непідтримувані шляхи, посилання або повторювані імена. Відмовлено в обробці; жодного файлу не було виконано."</string>
+    <string name="workbench_the_task_has_timed_out_the_executor_is" formatted="false">"Час очікування завдання минув. Виконавець зупинено; вже внесені зміни відображаються в історії."</string>
+    <string name="workbench_a_module_includes_custom_init_commands_this_version" formatted="false">"Модуль містить спеціальні команди ініціалізації. Ця версія не може безпечно перемикати набори модулів, що містять ці команди."</string>
+    <string name="workbench_first_complete_the_already_prepared_installation_update_or" formatted="false">"Спочатку виконайте вже підготовлену установку, оновлення або видалення модулів."</string>
+    <string name="workbench_a_module_set_switch_is_already_scheduled_wait" formatted="false">"Перемикання набору модулів уже заплановано. Зачекайте, доки це закінчиться, або скасуйте очікуваний перемикач."</string>
+    <string name="workbench_the_installed_modules_have_changed_reopen_the_module" formatted="false">"Встановлені модулі змінилися. Знову відкрийте набір модулів і перегляньте його."</string>
+    <string name="workbench_storage_limit_reached_nothing_was_deleted_automatically_save" formatted="false">"Досягнуто обмеження пам’яті. Нічого не було видалено автоматично; збережіть історію, перш ніж архівувати її вручну."</string>
+    <string name="workbench_the_file_was_created_outside_of_this_tool" formatted="false">"Файл створено поза цим інструментом і має непідтримувані дозволи. Його зміст не змінився."</string>
+    <string name="workbench_the_operation_was_not_completed">"Операцію не завершено. %1$s"</string>
+    <string name="workbench_no_time_specified" formatted="false">"Час не вказано"</string>
+    <string name="workbench_file_does_not_exist" formatted="false">"Файл не існує"</string>
+    <string name="workbench_empty_file" formatted="false">"Порожній файл"</string>
+    <string name="workbench_collapse_content" formatted="false">"Згорнути вміст"</string>
+    <string name="workbench_show_in_full_characters">"Показати повністю (%1$s символів)"</string>
+    <string name="workbench_error_code">"Код помилки %1$s"</string>
+    <string name="workbench_hide_technical_data" formatted="false">"Приховати технічні дані"</string>
+    <string name="workbench_technical_data" formatted="false">"Технічні дані"</string>
+    <string name="workbench_before" formatted="false">"Раніше"</string>
+    <string name="workbench_after" formatted="false">"Після"</string>
+    <string name="workbench_static_analysis_is_complete_the_module_itself_was" formatted="false">"Статичний аналіз завершено. Сам модуль не був виконаний."</string>
+    <string name="workbench_files_read_size_after_unpacking_mb">"Прочитані файли: %1$s. Розмір після розпакування: %2$s МБ."</string>
+    <string name="workbench_archive_data_was_read_and_checked_for_zip" formatted="false">"✓ Дані архіву було прочитано та перевірено на наявність помилок ZIP."</string>
+    <string name="workbench_no_overlapping_files_with_enabled_modules_were_found" formatted="false">"Під час виконаних перевірок файлів, що перекриваються, із увімкненими модулями не виявлено."</string>
+    <string name="workbench_overlapping_files_with_enabled_modules_review_them_before">"Перекриваються файли з увімкненими модулями: %1$s. Перегляньте їх перед встановленням."</string>
+    <string name="workbench_this_is_not_a_guarantee_of_compatibility_or" formatted="false">"Це не є гарантією сумісності чи заявою про безпеку."</string>
+    <string name="workbench_save_report" formatted="false">"Зберегти звіт"</string>
+    <string name="workbench_what_commands_were_found" formatted="false">"Які команди знайдено"</string>
+    <string name="workbench_these_are_commands_in_the_text_of_the" formatted="false">"Це команди в тексті скриптів, неспостережувані дії або список вразливостей."</string>
+    <string name="workbench_no_known_commands_found_unknown_methods_of_execution" formatted="false">"Відомих команд не знайдено. Невідомі способи страти все ще можливі."</string>
+    <string name="workbench_scripts_containing_variables_or_dynamic_constructs_their_results">"Сценарії, що містять змінні або динамічні конструкції: %1$s. Їхні результати не оцінювалися."</string>
+    <string name="workbench_contains_selinux_rules" formatted="false">"• Містить правила SELinux."</string>
+    <string name="workbench_contains_custom_init_commands" formatted="false">"• Містить спеціальні команди ініціалізації."</string>
+    <string name="workbench_native_files" formatted="false">"Власні файли: "</string>
+    <string name="workbench_hide_script_lines" formatted="false">"Приховати рядки сценарію"</string>
+    <string name="workbench_show_where_it_was_found" formatted="false">"Покажіть, де це було знайдено"</string>
+    <string name="workbench_scripts_in_the_archive">"Скрипти в архіві: %1$s."</string>
+    <string name="workbench_overlapping_files" formatted="false">"Перекриваються файли"</string>
+    <string name="workbench_enabled" formatted="false">"увімкнено"</string>
+    <string name="workbench_disabled" formatted="false">"вимкнено"</string>
+    <string name="workbench_additional_file_overlaps_are_listed_in_the_full" formatted="false">"Додаткові збіги файлів наведено в повному звіті."</string>
+    <string name="workbench_test_run" formatted="false">"Тестовий запуск"</string>
+    <string name="workbench_the_module_includes_a_supported_test_only_that" formatted="false">"Модуль містить підтримуваний тест. Тільки цей тест виконуватиметься в окремій порожній робочій папці, без доступу до мережі, виконання shell або встановлення модуля."</string>
+    <string name="workbench_run_isolated_test" formatted="false">"Запустити ізольований тест"</string>
+    <string name="workbench_only_static_analysis_is_available_for_this_zip" formatted="false">"Для цього ZIP доступний лише статичний аналіз."</string>
+    <string name="workbench_ordinary_shell_scripts_require_an_android_environment_this" formatted="false">"Звичайні сценарії shell потребують середовища Android. Це тестове середовище не виконує їх."</string>
+    <string name="workbench_the_author_did_not_include_a_supported_lipton" formatted="false">"Автор не включив підтримуваний тестовий маніфест lipton-lab.json."</string>
+    <string name="workbench_the_attached_test_contains_unsupported_or_incorrect_operations" formatted="false">"Доданий тест містить непідтримувані або неправильні операції."</string>
+    <string name="workbench_unrestricted_root_was_not_used_as_a_fallback" formatted="false">"Необмежений root не використовувався як запасний варіант для ізоляції."</string>
+    <string name="workbench_games" formatted="false">"Ігри"</string>
+    <string name="workbench_report_saved" formatted="false">"Звіт збережено."</string>
+    <string name="workbench_failed_to_save_report" formatted="false">"Не вдалося зберегти звіт."</string>
+    <string name="workbench_the_operation_finished_but_the_list_could_not" formatted="false">"Операцію завершено, але список не вдалося оновити. Виберіть «Оновити»."</string>
+    <string name="workbench_unknown_error" formatted="false">"Невідома помилка"</string>
+    <string name="workbench_task_completed_the_result_is_saved_in_history" formatted="false">"Завдання виконано. Результат зберігається в історії."</string>
+    <string name="workbench_result_not_confirmed" formatted="false">"Результат не підтверджено"</string>
+    <string name="workbench_cannot_communicate_with_lsud" formatted="false">"Неможливо зв’язатися з lsud"</string>
+    <string name="workbench_failed_to_read_history" formatted="false">"Не вдалося прочитати історію"</string>
+    <string name="workbench_the_selected_file_could_not_be_opened" formatted="false">"Вибраний файл не вдалося відкрити"</string>
+    <string name="workbench_zip_size_exceeds_64_mb" formatted="false">"Розмір ZIP перевищує 64 Мб"</string>
+    <string name="workbench_selected_zip" formatted="false">"Вибрано ZIP"</string>
+    <string name="workbench_failed_to_check_zip" formatted="false">"Не вдалося перевірити ZIP"</string>
+    <string name="workbench_back" formatted="false">"Назад"</string>
+    <string name="workbench_updated" formatted="false">"Оновлено."</string>
+    <string name="workbench_refresh" formatted="false">"Оновити"</string>
+    <string name="workbench_module_sets" formatted="false">"Набори модулів"</string>
+    <string name="workbench_tasks" formatted="false">"Завдання"</string>
+    <string name="workbench_check_zip" formatted="false">"Перевірте ZIP"</string>
+    <string name="workbench_history" formatted="false">"Історія"</string>
+    <string name="workbench_could_not_complete_the_operation" formatted="false">"Не вдалося завершити операцію"</string>
+    <string name="workbench_finish_updating_liptonsu" formatted="false">"Завершити оновлення LiptonSU"</string>
+    <string name="workbench_to_switch_sets_on_boot_the_installed_service" formatted="false">"Для перемикання наборів під час завантаження встановлена служба має відповідати цій збірці програми. Ядро і модулі не прошиті."</string>
+    <string name="workbench_service_has_been_updated_no_reboot_was_performed" formatted="false">"Сервіс оновлено. Перезавантаження не проводилося."</string>
+    <string name="workbench_finish_updating" formatted="false">"Завершити оновлення"</string>
+    <string name="workbench_recovery_needs_attention" formatted="false">"Відновлення потребує уваги"</string>
+    <string name="workbench_previous_activation_has_not_been_fully_restored_the" formatted="false">"Попередня активація не була повністю відновлена. Запуск скриптів модуля заблоковано, щоб не використовувати частково змінений набір."</string>
+    <string name="workbench_switchover_scheduled" formatted="false">"Перемикання заплановано"</string>
+    <string name="workbench_the_module_set_is_being_checked_during_boot" formatted="false">"Набір модулів перевіряється під час завантаження"</string>
+    <string name="workbench_module_set" formatted="false">"Набір модулів"</string>
+    <string name="workbench_the_app_does_not_reboot_your_phone_an" formatted="false">"Програма не перезавантажує телефон. Непідтверджена активація відкочується під час наступного завантаження, якщо демон може запуститися."</string>
+    <string name="workbench_delayed_switching_cancelled" formatted="false">"Затримку перемикання скасовано."</string>
+    <string name="workbench_cancel_switching" formatted="false">"Скасувати перемикання"</string>
+    <string name="workbench_select_set" formatted="false">"Виберіть набір"</string>
+    <string name="workbench_work" formatted="false">"Робота"</string>
+    <string name="workbench_no_modules" formatted="false">"Немає модулів"</string>
+    <string name="workbench_select_modules_for_the_next_boot_module_data" formatted="false">"Виберіть модулі для наступного завантаження. Дані модуля не видаляються і не відновлюються."</string>
+    <string name="workbench_there_are_no_installed_modules_yet" formatted="false">"Ще немає встановлених модулів."</string>
+    <string name="workbench_currently_enabled" formatted="false">"Наразі ввімкнено"</string>
+    <string name="workbench_currently_disabled" formatted="false">"Наразі вимкнено"</string>
+    <string name="workbench_set_name" formatted="false">"Встановити назву"</string>
+    <string name="workbench_will_be_enabled_disabled">"Буде ввімкнено: %1$s · вимкнено: %2$s"</string>
+    <string name="workbench_apply_after_next_reboot">"Застосувати \"%1$s\" після наступного перезавантаження?\n\n"</string>
+    <string name="workbench_enable">"Увімкнути: %1$s\n"</string>
+    <string name="workbench_disable">"Вимкнути: %1$s\n"</string>
+    <string name="workbench_the_states_of_the_modules_will_not_change" formatted="false">"Стани модулів не зміняться.\n"</string>
+    <string name="workbench_reboot_manually_when_ready_rollback_restores_enable_disable" formatted="false">"\nПерезавантажте вручну, коли будете готові. Відкат відновлює прапори ввімкнення/вимкнення, а не довільні записи, зроблені модулями."</string>
+    <string name="workbench_the_set_is_saved_and_scheduled_the_phone" formatted="false">"Набір збережено та заплановано. Телефон не перезавантажився."</string>
+    <string name="workbench_apply_after_reboot" formatted="false">"Застосувати після перезавантаження"</string>
+    <string name="workbench_module_set_saved_nothing_has_been_switched" formatted="false">"Набір модулів збережено. Нічого не змінено."</string>
+    <string name="workbench_save_only" formatted="false">"Тільки зберегти"</string>
+    <string name="workbench_saved_module_sets" formatted="false">"Збережені набори модулів"</string>
+    <string name="workbench_modules">"%1$s · модулі: %2$s"</string>
+    <string name="workbench_root_access_only_for_the_selected_task" formatted="false">"Кореневий доступ лише для вибраного завдання"</string>
+    <string name="workbench_works_only_with_files_in_a_managed_working" formatted="false">"Працює лише з файлами в керованій робочій папці. Немає виконання shell, доступу до мережі, монтування чи дочірніх процесів. Системні каталоги та дані інших програм не розкриваються."</string>
+    <string name="workbench_isolation_test_passed_a_separate_worker_created_read" formatted="false">"Тест ізоляції пройдено: окремий робочий файл створив, прочитав і видалив свій тестовий файл. Це не перевіряє звичайні модулі shell."</string>
+    <string name="workbench_check_the_isolation_on_this_phone" formatted="false">"Перевірте ізоляцію цього телефону"</string>
+    <string name="workbench_the_test_uses_only_its_temporary_file_in" formatted="false">"Тест використовує лише свій тимчасовий файл в окремій робочій папці."</string>
+    <string name="workbench_personal_folder" formatted="false">"Особиста папка"</string>
+    <string name="workbench_working_folder_a_new_folder_will_be_created">"Робоча папка: %1$s. Нова папка буде створена після підтвердження."</string>
+    <string name="workbench_hide_folder_setting" formatted="false">"Приховати налаштування папки"</string>
+    <string name="workbench_another_working_folder" formatted="false">"Ще одна робоча папка"</string>
+    <string name="workbench_new_folder_name" formatted="false">"Нова назва папки"</string>
+    <string name="workbench_use_latin_letters_numbers_and_hyphens_other_apps" formatted="false">"Використовуйте латинські літери, цифри та дефіси. Папки інших програм не відкриваються."</string>
+    <string name="workbench_select_file_from_folder" formatted="false">"Виберіть файл із папки"</string>
+    <string name="workbench_the_folder_is_empty_or_has_not_yet" formatted="false">"Папка порожня або ще не створена."</string>
+    <string name="workbench_some_files_are_of_unsupported_file_type_size" formatted="false">"Деякі файли мають непідтримуваний тип, розмір або дозволи. Програма не змінює їх автоматично."</string>
+    <string name="workbench_bytes">"%1$s · %2$s байт"</string>
+    <string name="workbench_write" formatted="false">"Пишіть"</string>
+    <string name="workbench_read" formatted="false">"Прочитайте"</string>
+    <string name="workbench_delete" formatted="false">"Видалити"</string>
+    <string name="workbench_file_name" formatted="false">"Назва файлу"</string>
+    <string name="workbench_new_content" formatted="false">"Новий вміст"</string>
+    <string name="workbench_16384_bytes">"%1$s / 16384 байти"</string>
+    <string name="workbench_time_limit" formatted="false">"Обмеження часу"</string>
+    <string name="workbench_s">"%1$s с"</string>
+    <string name="workbench_review_task" formatted="false">"Повторне завдання"</string>
+    <string name="workbench_check_and_execute" formatted="false">"Перевірте та виконайте"</string>
+    <string name="workbench_nothing_runs_until_you_confirm_expiry_does_not" formatted="false">"Нічого не запускається, доки ви не підтвердите. Термін дії не скасовує вже виконані записи."</string>
+    <string name="workbench_the_session_has_been_saved_in_history" formatted="false">"Сеанс збережено в історії."</string>
+    <string name="workbench_written_bytes">"Записано: %1$s · %2$s байт"</string>
+    <string name="workbench_delete_2">"Видалити: %1$s"</string>
+    <string name="workbench_open_history" formatted="false">"Відкрити історію"</string>
+    <string name="workbench_check_module_before_installation" formatted="false">"Перевірте модуль перед встановленням"</string>
+    <string name="workbench_choose_a_zip_the_app_checks_its_archive" formatted="false">"Виберіть ZIP. Програма перевіряє свої архівні дані, шукає відомі команди сценарію та порівнює файли, що накладаються."</string>
+    <string name="workbench_select_zip" formatted="false">"Виберіть ZIP"</string>
+    <string name="workbench_select_another_zip" formatted="false">"Виберіть інший ZIP"</string>
+    <string name="workbench_to_retest_select_zip_again" formatted="false">"Для повторного тестування знову виберіть ZIP."</string>
+    <string name="workbench_run_only_the_attached_test_in_a_new" formatted="false">"Запустити лише вкладений тест у новій ізольованій папці? Модуль не встановлюється, його сценарії shell не запускаються."</string>
+    <string name="workbench_technical_data_2" formatted="false">"\n\nТехнічні дані\n"</string>
+    <string name="workbench_history_of_root_operations" formatted="false">"Історія операцій root"</string>
+    <string name="workbench_managed_tasks_and_available_root_grant_events_appear" formatted="false">"Керовані завдання та доступні події root-grant відображаються тут. Це не відстежує кожну дію звичайних програм root."</string>
+    <string name="workbench_load_history" formatted="false">"Історія завантаження"</string>
+    <string name="workbench_sessions">"Сеанси: %1$s"</string>
+    <string name="workbench_save_history" formatted="false">"Зберегти історію"</string>
+    <string name="workbench_exports_a_list_of_sessions_not_a_backup" formatted="false">"Експортує список сеансів, а не резервну копію всіх файлів. Вміст конкретної зміни можна зберегти з її картки."</string>
+    <string name="workbench_no_tasks_yet_the_result_of_the_first" formatted="false">"Ще немає завдань. Тут автоматично з’явиться результат першого виконаного завдання."</string>
+    <string name="workbench_folder_operations">"Папка: %1$s · операції: %2$s"</string>
+    <string name="workbench_module_label">"Мітка модуля: %1$s"</string>
+    <string name="workbench_task_label">"Мітка завдання: %1$s"</string>
+    <string name="workbench_these_changes_have_already_been_undone" formatted="false">"Ці зміни вже скасовано."</string>
+    <string name="workbench_nothing_to_undo_file_contents_did_not_change" formatted="false">"Нічого не можна скасовувати: вміст файлу не змінено."</string>
+    <string name="workbench_the_files_changed_later_automatic_rollback_is_not" formatted="false">"Файли змінилися пізніше. Автоматичний відкат недоступний."</string>
+    <string name="workbench_no_full_snapshot_of_the_result_automatic_rollback" formatted="false">"Немає повного знімка результату. Автоматичний відкат недоступний."</string>
+    <string name="workbench_supported_changes_can_be_reverted" formatted="false">"Підтримувані зміни можна скасувати."</string>
+    <string name="workbench_what_has_changed" formatted="false">"Що змінилося"</string>
+    <string name="workbench_restore_preview" formatted="false">"Відновити попередній перегляд"</string>
+    <string name="workbench_revert_changes" formatted="false">"Скасувати зміни"</string>
+    <string name="workbench_show_more_now_of">"Показати більше · зараз %1$s з %2$s"</string>
+    <string name="workbench_root_grants_kernel_events" formatted="false">"Кореневі права · події ядра"</string>
+    <string name="workbench_pid_code">"%1$s · PID %2$s · код %3$s"</string>
+    <string name="workbench_kernel_events_require_the_existing_sulog_feature_the" formatted="false">"Для подій ядра потрібна наявна функція sulog. Додаток не вмикає його без вашого відома."</string>
+    <string name="workbench_working_folder">"Робоча папка: %1$s"</string>
+    <string name="workbench_a_new_empty_working_folder_will_be_created" formatted="false">"Буде створено нову порожню робочу папку."</string>
+    <string name="workbench_now" formatted="false">"Зараз"</string>
+    <string name="workbench_restore" formatted="false">"Відновити"</string>
+    <string name="workbench_the_file_will_be_read">"Файл \"%1$s\" буде прочитано."</string>
+    <string name="workbench_planned" formatted="false">"Планується"</string>
+    <string name="workbench_time_limit_s_no_network_shell_execution_or">"Ліміт часу: %1$s с. Немає мережі, виконання shell або дочірніх процесів."</string>
+    <string name="workbench_files_are_checked_again_before_writing_changes_made" formatted="false">"Файли ще раз перевіряються перед записом. Зміни, внесені після попереднього перегляду, не перезаписуються."</string>
+    <string name="workbench_restore_2" formatted="false">"Відновити"</string>
+    <string name="workbench_execute" formatted="false">"Виконати"</string>
+    <string name="workbench_cancel" formatted="false">"Скасувати"</string>
+    <string name="workbench_what_happened" formatted="false">"Що сталося"</string>
+    <string name="workbench_no_file_content_changes_were_recorded" formatted="false">"Жодних змін у вмісті файлу не зареєстровано."</string>
+    <string name="workbench_there_is_no_confirmed_result_for">"Немає підтверджених результатів для %1$s."</string>
+    <string name="workbench_liptonsu_session_information" formatted="false">"LiptonSU · інформація про сеанс\n"</string>
+    <string name="workbench_save_change_details" formatted="false">"Зберегти деталі змін"</string>
+    <string name="workbench_close" formatted="false">"Закрити"</string>
+    <string name="workbench_confirmation" formatted="false">"Підтвердження"</string>
+    <string name="workbench_continue" formatted="false">"Продовжуйте"</string>
+    <string name="workbench_liptonsu_checking_module">"LiptonSU · перевірка модуля %1$s"</string>
+    <string name="workbench_the_module_was_not_executed_or_installed" formatted="false">"Модуль не було виконано або встановлено."</string>
+    <string name="workbench_files_size_bytes">"Файли: %1$s; розмір: %2$s байт."</string>
+    <string name="workbench_commands_found_by_heuristics_not_observed_actions" formatted="false">"Команди, знайдені евристикою, не спостережувані дії:"</string>
+    <string name="workbench_overlapping_files_2">"Файли, що накладаються: %1$s."</string>
+    <string name="workbench_a_supported_isolated_test_is_available" formatted="false">"Доступний підтримуваний ізольований тест."</string>
+    <string name="workbench_a_full_trial_run_of_this_module_is" formatted="false">"Повний пробний запуск цього модуля не підтримується."</string>
+    <string name="workbench_liptonsu_history_of_managed_root_tasks" formatted="false">"LiptonSU · історія керованих завдань root"</string>
+    <string name="workbench_this_is_not_a_complete_log_of_all" formatted="false">"Це не повний журнал усіх змін Android."</string>
+    <string name="workbench_folder_session">"Папка: %1$s; сеанс: %2$s"</string>
+    <string name="flight_recorder_general_script" formatted="false">"Загальний сценарій"</string>
+    <string name="flight_recorder_script_started">"%1$s: скрипт запущено%2$s"</string>
+    <string name="flight_recorder_background_launch_completion_was_not_tracked">"%1$s: фоновий запуск%2$s; завершення не відстежувалося"</string>
+    <string name="flight_recorder_script_exited">"%1$s: вихід із сценарію · %2$s"</string>
+    <string name="flight_recorder_launch_or_wait_error">"%1$s: помилка запуску або очікування · %2$s"</string>
+    <string name="flight_recorder_timed_out_this_does_not_confirm_that_the">"%1$s: минув час очікування; це не підтверджує, що сценарій зупинено"</string>
+    <string name="flight_recorder_stage_error">"Помилка етапу %1$s · %2$s"</string>
+    <string name="flight_recorder_stage">"Етап %1$s: "</string>
+    <string name="flight_recorder_new_processes">"нові процеси %1$s, "</string>
+    <string name="flight_recorder_mounts_added">"монтування додано %1$s, "</string>
+    <string name="flight_recorder_removed">"видалив %1$s."</string>
+    <string name="flight_recorder_this_is_a_general_snapshot_not_proof_of" formatted="false">"\nЦе загальний знімок, а не доказ дій конкретного модуля."</string>
+    <string name="flight_recorder_added" formatted="false">"Додано"</string>
+    <string name="flight_recorder_removed_2" formatted="false">"Видалено"</string>
+    <string name="flight_recorder_limited_task_started_folder">"Розпочато обмежене завдання · папка %1$s"</string>
+    <string name="flight_recorder_limited_task_ended">"Обмежене завдання завершено %1$s"</string>
+    <string name="flight_recorder_module_set">"Набір модулів: %1$s"</string>
+    <string name="flight_recorder_module_set_switch_scheduled" formatted="false">"Заплановано перемикання набору модулів"</string>
+    <string name="flight_recorder_workbench_event">"Подія Workbench · %1$s"</string>
+    <string name="flight_recorder_log_unavailable_perhaps_the_daemon_has_not_yet" formatted="false">"Журнал недоступний. Можливо, демон ще не оновлено."</string>
+    <string name="flight_recorder_failed_to_read_log" formatted="false">"Не вдалося прочитати журнал"</string>
+    <string name="flight_recorder_what_the_modules_did" formatted="false">"Що зробили модулі"</string>
+    <string name="flight_recorder_script_launches_errors_and_boot_observations_recording_is" formatted="false">"Запуски сценаріїв, помилки та спостереження завантаження. Запис є за бажанням і не фіксує кожну дію модуля."</string>
+    <string name="flight_recorder_reading" formatted="false">"Читання..."</string>
+    <string name="flight_recorder_recording_enabled" formatted="false">"Запис увімкнено"</string>
+    <string name="flight_recorder_recording_disabled" formatted="false">"Запис вимкнено"</string>
+    <string name="flight_recorder_events">"%1$s · події: %2$s"</string>
+    <string name="flight_recorder_log_unavailable" formatted="false">"Журнал недоступний"</string>
+    <string name="flight_recorder_failed_to_change_recording_setting" formatted="false">"Не вдалося змінити налаштування запису"</string>
+    <string name="flight_recorder_see_what_happened" formatted="false">"Подивіться, що сталося"</string>
+    <string name="flight_recorder_what_happened" formatted="false">"Що сталося"</string>
+    <string name="flight_recorder_these_are_available_observations_not_complete_change_tracing" formatted="false">"Це доступні спостереження, а не повне відстеження змін. Список може включати події з кількох завантажень."</string>
+    <string name="flight_recorder_no_events_yet_enable_recording_to_capture_future" formatted="false">"Подій ще немає. Увімкніть запис, щоб зафіксувати майбутні операції та етапи завантаження."</string>
+    <string name="flight_recorder_the_last_50_events_are_shown_the_rest" formatted="false">"Показано останні 50 подій. Решту можна зберегти у звіті."</string>
+    <string name="flight_recorder_liptonsu_module_monitoring_not_a_complete_log_of" formatted="false">"LiptonSU · моніторинг модуля\nНе повний журнал усіх змін.\n\n"</string>
+    <string name="workbench_liptonsu_tools" formatted="false">"Інструменти LiptonSU"</string>
+    <string name="settings_theme_style" formatted="false">Стиль інтерфейсу</string>
+    <string name="theme_material3_expressive" formatted="false">Material 3 Expressive</string>
+    <string name="theme_material3_summary" formatted="false">Динамічні кольори пристрою та виразні форми</string>
+    <string name="theme_liquid_glass" formatted="false">Liquid Glass</string>
+    <string name="theme_glass_summary" formatted="false">Живе матове скло з розмиттям та акцентом пристрою</string>
+    <string name="theme_miui" formatted="false">MIUI / HyperOS</string>
+    <string name="theme_miui_summary" formatted="false">Пласкі згруповані картки та нижня панель MIUI</string>
+    <string name="workbench_title">Інструменти</string>
+    <string name="overlay_status_title_builtin" formatted="false">Вбудований OverlayFS LiptonSU</string>
+    <string name="overlay_status_title_metamodule" formatted="false">Активний зовнішній метамодуль</string>
+    <string name="overlay_status_title_disabled" formatted="false">Вбудований OverlayFS вимкнено</string>
+    <string name="overlay_status_title_checking" formatted="false">Перевірка OverlayFS…</string>
+    <string name="overlay_status_title_pending" formatted="false">Вбудований OverlayFS (потрібне оновлення)</string>
+    <string name="overlay_status_sub_active">Активно • модулів: %1$d, монтувань: %2$d — meta-overlayfs не потрібен</string>
+    <string name="overlay_status_sub_ready" formatted="false">Готово • Немає модулів для монтування</string>
+    <string name="overlay_status_sub_metamodule" formatted="false">Використовується встановлений метамодуль</string>
+    <string name="overlay_status_sub_disabled" formatted="false">Вимкнено через /data/adb/ksu/.disable_builtin_mount</string>
+    <string name="overlay_status_sub_checking" formatted="false">Читання стану монтування…</string>
+    <string name="overlay_status_sub_pending" formatted="false">Відкрийте «Інструменти LiptonSU» і завершіть оновлення</string>
+    <string name="flight_recorder_clear" formatted="false">Очистити журнал</string>
+    <string name="flight_recorder_cleared" formatted="false">Журнал очищено</string>
+    <string name="flight_recorder_toggled_on" formatted="false">Запис Flight Recorder увімкнено</string>
+    <string name="flight_recorder_root_event">Root-подія: %1$s · PID %2$d</string>
+    <string name="workbench_delete_set" formatted="false">Видалити набір модулів</string>
+    <string name="workbench_set_deleted" formatted="false">Набір модулів видалено</string>
+    <string name="workbench_contains_symlinks">Містить симлінків: %1$d (ізольований тест вимкнено).</string>
+    <string name="theme_style_miui">HyperOS / MIUI</string>
+    <string name="theme_style_miui_summary">Чистий фон HyperOS, щит Безпеки, плитки 2×2 та кольорові іконки</string>
+    <string name="hyper_tile_active">Активно</string>
+    <string name="hyper_tile_builtin">Вбудовано в ядро</string>
+    <string name="wb_tab_guard">Захист</string>
+    <string name="wb_tab_verify">Перевірка</string>
+    <string name="wb_tab_rollback">Відкат</string>
+    <string name="wb_daemon_sync_needed">Оновіть демон lsud для роботи під час завантаження</string>
+    <string name="wb_bp_status_line">Збоїв завантаження: %1$d з %2$d</string>
+    <string name="wb_bp_quarantined">Вимкнено захистом: %1$s</string>
+    <string name="wb_bp_restore_btn">Відновити</string>
+    <string name="wb_bp_restored">Модулі знову увімкнено</string>
+    <string name="wb_bp_mode_smart">Розумна ізоляція</string>
+    <string name="wb_bp_mode_all">Вимикати всі</string>
+    <string name="wb_bp_threshold">Поріг збоїв</string>
+    <string name="wb_bp_timeout">Таймаут завантаження</string>
+    <string name="wb_oneshot_sub">Одноразова видача root з автовідкликанням</string>
+    <string name="wb_oneshot_grant_btn">Видати 1 раз</string>
+    <string name="wb_idcheck_sub">SHA-256, CRC32, підпис, ELF arm64 та скрипти</string>
+    <string name="wb_idcheck_expected_hint">Очікуваний SHA-256 (необов\'язково)</string>
+    <string name="wb_idcheck_pick_zip">Перевірити ZIP-модуль</string>
+    <string name="wb_verdict_verified">Підтверджено</string>
+    <string name="wb_verdict_clean">Чистий</string>
+    <string name="wb_verdict_warning">Увага</string>
+    <string name="wb_verdict_failed">Помилка</string>
+    <string name="wb_warn_author_changed">Автор відрізняється від встановленого модуля</string>
+    <string name="wb_warn_downgrade">Версія нижча за встановлену</string>
+    <string name="wb_installed_check_title">Цілісність встановлених</string>
+    <string name="wb_check_btn">Перевірити</string>
+    <string name="wb_baseline_btn">Зберегти еталон</string>
+    <string name="wb_rollback_sub">Історія версій для швидкого відкату</string>
+    <string name="wb_snapshot_btn">Знімок усіх</string>
+    <string name="wb_snapshot_saved">Точки відкату збережено</string>
+    <string name="wb_no_snapshots_yet">Збережених версій ще немає</string>
+    <string name="wb_current_badge">Поточна</string>
+    <string name="wb_rollback_btn">Відкотити</string>
+    <string name="wb_rollback_staged_reboot">Відкат на %1$s підготовлено (перезавантажте)</string>
+    <string name="workbench_no_modules_installed">Модулі не встановлені</string>
+    <string name="workbench_set_saved">Набір модулів збережено</string>
+    <string name="workbench_save_set">Зберегти</string>
+    <string name="workbench_done_the_set_will_activate_on_the">Набір активується після перезавантаження</string>
+    <string name="workbench_apply_on_next_boot">Застосувати</string>
+    <string name="workbench_no_recorded_operations_yet">Записів ще немає</string>
+    <string name="workbench_changes_reverted">Зміни скасовано</string>
+    <string name="workbench_undo">Скасувати</string>
+</resources>
