@@ -164,5 +164,5 @@ dependencies {
 
     implementation(libs.mmrl.ui)
     implementation(libs.haze)
-    implementation("androidx.biometric:biometric:1.2.0-alpha05")
+    implementation("androidx.biometric:biometric:1.4.0")
 }
